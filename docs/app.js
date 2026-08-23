@@ -277,7 +277,7 @@ function renderPapers() {
   state.page = Math.min(Math.max(1, state.page), totalPages);
   const start = (state.page - 1) * PAGE_SIZE;
   const pageItems = visible.slice(start, start + PAGE_SIZE);
-  elements.resultCount.textContent = `${visible.toLocaleString()} ${visible.length === 1 ? "paper" : "papers"}`;
+  elements.resultCount.textContent = `${visible.length.toLocaleString()} ${visible.length === 1 ? "paper" : "papers"}`;
   elements.paperGrid.innerHTML = pageItems.length ? pageItems.map(paperCard).join("") : `<div class="empty"><strong>No papers match these filters.</strong><span>Try clearing a topic or availability filter.</span></div>`;
   renderPagination(visible.length);
   renderActiveFilter();
