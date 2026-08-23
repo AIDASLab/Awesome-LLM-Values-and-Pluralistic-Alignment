@@ -3,17 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>LLM Values &amp; Pluralistic Alignment — Research Atlas</title>
+    <title>LLM Values &amp; Pluralistic Alignment — Paper Board</title>
     <meta
       name="description"
-      content="Explore research on human values in large language models through a searchable research map, topical filters, and publication trends."
+      content="A searchable collection of research on human values in LLMs and pluralistic alignment."
     />
-    <meta name="theme-color" content="#14213d" />
-    <meta property="og:title" content="LLM Values &amp; Pluralistic Alignment — Research Atlas" />
-    <meta
-      property="og:description"
-      content="A research map and searchable index of work on human values in LLMs and pluralistic alignment."
-    />
+    <meta name="theme-color" content="#172033" />
     <link rel="preconnect" href="https://cdn.jsdelivr.net" />
     <link
       rel="stylesheet"
@@ -24,157 +19,102 @@
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="#top" aria-label="Research atlas home">
+      <a class="brand" href="./" aria-label="Paper Board home">
         <span class="brand-mark" aria-hidden="true"></span>
-        <span>LLM Values Atlas</span>
+        <span>LLM Values &amp; Pluralistic Alignment</span>
       </a>
-      <nav class="topnav" aria-label="Page navigation">
-        <a href="#research-map">Research map</a>
-        <a href="#trends">Trends</a>
-        <a href="#explore">Explore</a>
-      </nav>
       <a
         class="repo-link"
         href="https://github.com/AIDASLab/Awesome-LLM-Values-and-Pluralistic-Alignment"
         target="_blank"
         rel="noopener noreferrer"
-        >GitHub <span aria-hidden="true">↗</span></a
+        >GitHub ↗</a
       >
     </header>
 
-    <main id="top">
+    <main>
       <section class="hero" aria-labelledby="page-title">
         <div class="hero-copy">
-          <p class="eyebrow">Open research atlas · maintained by AIDAS Lab</p>
-          <h1 id="page-title">How do language models represent what people value?</h1>
-          <p class="hero-intro">
-            Explore the field by research goal, social scope, and contribution type—from value
-            theory and measurement to pluralistic alignment and social simulation.
+          <p class="eyebrow">Awesome list · research paper board</p>
+          <h1 id="page-title">LLM Values &amp; Pluralistic Alignment</h1>
+          <p>
+            Search and browse research on how language models represent, measure, and align with
+            human values—across individuals, cultures, and societies.
           </p>
-          <label class="hero-search" for="searchInput">
+        </div>
+        <div class="collection-stats" aria-label="Collection summary">
+          <div><strong id="paperTotal">—</strong><span>Papers</span></div>
+          <div><strong id="summaryTotal">—</strong><span>TL;DRs</span></div>
+          <div><strong id="codeTotal">—</strong><span>Code links</span></div>
+        </div>
+      </section>
+
+      <section class="focus-overview" aria-labelledby="focus-title">
+        <div class="overview-copy">
+          <p class="eyebrow">Collection overview</p>
+          <h2 id="focus-title">Browse by focus</h2>
+          <p>Artifact types and research topics are grouped separately so the field is easier to scan.</p>
+        </div>
+        <div class="focus-visual" id="focusOverview" aria-label="Papers by research focus"></div>
+      </section>
+
+      <div class="board-shell" id="board">
+        <aside class="controls" aria-label="Paper board controls">
+          <label class="search-wrap" for="searchInput">
             <span aria-hidden="true">⌕</span>
             <input
               id="searchInput"
               type="search"
               autocomplete="off"
-              placeholder="Search papers, authors, venues, frameworks…"
+              placeholder="Search title, venue, author, tag…"
             />
-            <kbd>/</kbd>
           </label>
-        </div>
-        <div class="hero-stats" aria-label="Collection summary">
-          <div><strong id="paperTotal">—</strong><span>Papers indexed</span></div>
-          <div><strong id="summaryTotal">—</strong><span>With TL;DRs</span></div>
-          <div><strong id="codeTotal">—</strong><span>With code</span></div>
-          <div><strong id="latestYear">—</strong><span>Latest research</span></div>
-        </div>
-      </section>
 
-      <section class="atlas-section" id="research-map" aria-labelledby="map-title">
-        <div class="section-heading">
-          <div>
-            <p class="section-kicker">Field overview</p>
-            <h2 id="map-title">Research map</h2>
-            <p>Choose a cell to explore a research goal at a particular social scale.</p>
-          </div>
-          <div class="area-legend" id="areaLegend" aria-label="Research area legend"></div>
-        </div>
-        <div class="research-map-wrap">
-          <div class="research-map" id="researchMap" aria-live="polite"></div>
-        </div>
-      </section>
+          <div class="control-heading">Research areas</div>
+          <div class="filter-groups" id="categoryTabs" aria-label="Paper categories"></div>
 
-      <section class="insight-grid" id="trends" aria-labelledby="trend-title">
-        <article class="insight-card trend-card">
-          <div class="section-heading compact">
+          <label class="sort-field">
+            <span>Detailed topic</span>
+            <select id="subSelect"><option value="all">All topics</option></select>
+          </label>
+
+          <label class="sort-field">
+            <span>Sort papers</span>
+            <select id="sortSelect">
+              <option value="newest">Newest</option>
+              <option value="oldest">Oldest</option>
+              <option value="venue">Venue</option>
+              <option value="title">Title</option>
+            </select>
+          </label>
+
+          <fieldset class="availability">
+            <legend>Availability</legend>
+            <label><input type="checkbox" id="summaryOnly" /> Has TL;DR</label>
+            <label><input type="checkbox" id="codeOnly" /> Has code</label>
+            <label><input type="checkbox" id="savedOnly" /> Saved</label>
+          </fieldset>
+
+          <button class="clear-filters" id="clearFilters" type="button">Clear filters</button>
+        </aside>
+
+        <div class="results-column">
+          <div class="results-head">
             <div>
-              <p class="section-kicker">Publication landscape</p>
-              <h2 id="trend-title">Research growth</h2>
-              <p>Recent publications by research goal. Foundational work is counted separately.</p>
+              <span class="results-kicker">Paper collection</span>
+              <strong id="resultCount">Loading…</strong>
             </div>
+            <div class="active-filter" id="activeFilter"></div>
           </div>
-          <div class="trend-chart" id="trendChart" aria-label="Papers by year and research area"></div>
-        </article>
-        <article class="insight-card modes-card">
-          <div class="section-heading compact">
-            <div>
-              <p class="section-kicker">Pluralism lens</p>
-              <h2>Ways of representing many</h2>
-              <p>These modes overlap. Select one to filter the collection.</p>
-            </div>
-          </div>
-          <div class="mode-list" id="modeList"></div>
-        </article>
-      </section>
-
-      <section class="explore-section" id="explore" aria-labelledby="explore-title">
-        <div class="explore-heading">
-          <div>
-            <p class="section-kicker">Paper collection</p>
-            <h2 id="explore-title">Explore the literature</h2>
-            <p id="resultSummary">Loading the collection…</p>
-          </div>
-          <div class="view-actions" aria-label="Result view">
-            <button class="view-button is-active" type="button" data-view="list" aria-pressed="true">List</button>
-            <button class="view-button" type="button" data-view="grid" aria-pressed="false">Grid</button>
-          </div>
+          <section class="paper-grid" id="paperGrid" aria-live="polite"></section>
+          <nav class="pagination" id="pagination" aria-label="Paper pages"></nav>
         </div>
-
-        <div class="active-filters" id="activeFilters" aria-label="Active filters"></div>
-
-        <div class="explore-layout">
-          <aside class="filter-panel" aria-label="Paper filters">
-            <div class="filter-group">
-              <div class="filter-label">Research goal</div>
-              <div class="area-filters" id="areaFilters"></div>
-            </div>
-
-            <div class="filter-group">
-              <label class="filter-label" for="topicSelect">Detailed topic</label>
-              <select id="topicSelect"><option value="all">All topics</option></select>
-            </div>
-
-            <div class="filter-group split-fields">
-              <label><span class="filter-label">Social scope</span><select id="scopeSelect"></select></label>
-              <label><span class="filter-label">Contribution</span><select id="artifactSelect"></select></label>
-            </div>
-
-            <div class="filter-group">
-              <label class="filter-label" for="frameworkSelect">Value framework</label>
-              <select id="frameworkSelect"><option value="all">All frameworks</option></select>
-            </div>
-
-            <fieldset class="filter-group availability-filter">
-              <legend class="filter-label">Availability</legend>
-              <label><input id="codeOnly" type="checkbox" /> Code available</label>
-              <label><input id="summaryOnly" type="checkbox" /> TL;DR available</label>
-              <label><input id="savedOnly" type="checkbox" /> Saved papers</label>
-            </fieldset>
-
-            <div class="filter-group">
-              <label class="filter-label" for="sortSelect">Sort results</label>
-              <select id="sortSelect">
-                <option value="newest">Newest first</option>
-                <option value="oldest">Oldest first</option>
-                <option value="venue">Venue</option>
-                <option value="title">Title</option>
-              </select>
-            </div>
-
-            <button class="clear-button" id="clearFilters" type="button">Clear all filters</button>
-          </aside>
-
-          <div class="results-column">
-            <section class="paper-list" id="paperGrid" aria-live="polite"></section>
-            <nav class="pagination" id="pagination" aria-label="Paper pages"></nav>
-          </div>
-        </div>
-      </section>
+      </div>
     </main>
 
     <footer>
-      <p>Curated by AIDAS Lab. Paper metadata is generated from the project’s public collection.</p>
-      <a href="#top">Back to top ↑</a>
+      <span>Curated by AIDAS Lab</span>
+      <a href="https://github.com/AIDASLab/Awesome-LLM-Values-and-Pluralistic-Alignment" target="_blank" rel="noopener noreferrer">Contribute on GitHub ↗</a>
     </footer>
   </body>
 </html>

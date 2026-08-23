@@ -63,13 +63,8 @@ function firstLink(row) {
 
 function parseYear(row) {
   const m = row.match(/`(\d{4})\.(\d{2})`/);
-  if (m) return { year: m[1] + "." + m[2], pubKey: Number(m[1]) * 100 + Number(m[2]) };
-
-  // Foundational-theory tables use a plain four-digit year rather than YYYY.MM.
-  const cells = row.split("|").map((cell) => cell.trim());
-  const plain = cells.find((cell) => /^(18|19|20)\d{2}$/.test(cell));
-  if (!plain) return { year: "", pubKey: 0 };
-  return { year: plain, pubKey: Number(plain) * 100 };
+  if (!m) return { year: "", pubKey: 0 };
+  return { year: m[1] + "." + m[2], pubKey: Number(m[1]) * 100 + Number(m[2]) };
 }
 
 function parseVenue(row) {
@@ -88,7 +83,7 @@ function extraTags(row) {
     if (/https?:/i.test(c)) continue;
     if (/badge\//i.test(c)) continue;
     if (/^[:\- ]+$/.test(c)) continue;
-    if (/^`?(18|19|20)\d{2}(?:\.\d{2})?`?$/.test(c)) continue;
+    if (/`\d{4}\.\d{2}`/.test(c)) continue;
     const clean = stripEmoji(c.replace(/\*\*/g, ""));
     if (clean && clean.length <= 40 && !/^Survey$/i.test(clean)) tags.push(clean);
   }
@@ -191,7 +186,6 @@ function main() {
       tags: extraTags(line),
       categories: [category],
       subcategories: subcategory ? [subcategory] : [],
-      paths: [{ category, subcategory }],
     };
 
     const key = link.url.replace(/\/$/, "");
@@ -200,8 +194,6 @@ function main() {
       if (ex.categories.indexOf(category) === -1) ex.categories.push(category);
       if (subcategory && ex.subcategories.indexOf(subcategory) === -1)
         ex.subcategories.push(subcategory);
-      if (!ex.paths.some((path) => path.category === category && path.subcategory === subcategory))
-        ex.paths.push({ category, subcategory });
       for (const t of rec.tags) if (ex.tags.indexOf(t) === -1) ex.tags.push(t);
       if (!ex.year && rec.year) {
         ex.year = rec.year;
