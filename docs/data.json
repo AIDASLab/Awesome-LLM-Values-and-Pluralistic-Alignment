@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-08-23T01:49:27.363Z",
+  "generatedAt": "2026-08-23T02:25:07.622Z",
   "count": 406,
   "categories": [
     "Surveys & Resources",
@@ -40,6 +40,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -60,6 +66,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -80,6 +92,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -100,6 +118,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -123,6 +147,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -145,6 +175,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -165,6 +201,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -187,6 +229,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -207,6 +255,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -227,6 +281,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -247,6 +307,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -270,6 +336,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -290,6 +362,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -310,6 +388,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -330,6 +414,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -350,6 +440,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -370,6 +466,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -392,6 +494,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -412,6 +520,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -432,6 +546,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -452,6 +572,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -472,6 +598,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -492,6 +624,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -512,6 +650,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -532,6 +676,12 @@
       ],
       "subcategories": [
         "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Steerable Pluralism — Steerable Alignment & Persona Steering"
+        }
       ]
     },
     {
@@ -552,6 +702,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -572,6 +728,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -592,6 +754,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -612,6 +780,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -632,6 +806,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -652,6 +832,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -672,6 +858,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -692,6 +884,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -714,6 +912,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -734,6 +938,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -756,6 +966,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -776,6 +992,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -799,6 +1021,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -819,6 +1047,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -839,6 +1073,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -859,6 +1099,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -879,6 +1125,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -899,6 +1151,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -921,6 +1179,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -941,6 +1205,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -961,6 +1231,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -981,6 +1257,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -1001,6 +1283,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -1021,6 +1309,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -1041,6 +1335,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -1061,6 +1361,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -1081,6 +1387,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -1101,6 +1413,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -1121,6 +1439,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -1143,6 +1467,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -1163,6 +1493,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1185,6 +1521,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -1205,6 +1547,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -1225,6 +1573,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1245,6 +1599,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -1265,6 +1625,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1285,6 +1651,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -1305,6 +1677,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -1327,6 +1705,12 @@
       ],
       "subcategories": [
         "Other Related Works"
+      ],
+      "paths": [
+        {
+          "category": "Other Related Works",
+          "subcategory": "Other Related Works"
+        }
       ]
     },
     {
@@ -1349,6 +1733,12 @@
       ],
       "subcategories": [
         "Other Related Works"
+      ],
+      "paths": [
+        {
+          "category": "Other Related Works",
+          "subcategory": "Other Related Works"
+        }
       ]
     },
     {
@@ -1369,6 +1759,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -1389,6 +1785,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1409,6 +1811,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -1429,6 +1837,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -1449,6 +1863,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -1469,6 +1889,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -1489,6 +1915,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -1509,6 +1941,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -1529,6 +1967,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -1549,6 +1993,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -1571,6 +2021,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -1591,6 +2047,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -1611,6 +2073,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1631,6 +2099,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -1651,6 +2125,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -1671,6 +2151,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -1691,6 +2177,12 @@
       ],
       "subcategories": [
         "Value Representation and Embedding"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        }
       ]
     },
     {
@@ -1711,6 +2203,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -1731,6 +2229,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -1751,6 +2255,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -1771,6 +2281,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -1791,6 +2307,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -1811,6 +2333,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -1831,6 +2359,12 @@
       ],
       "subcategories": [
         "Evaluation, Psychometrics & Representativeness"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Evaluation, Psychometrics & Representativeness"
+        }
       ]
     },
     {
@@ -1851,6 +2385,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -1871,6 +2411,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -1891,6 +2437,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -1911,6 +2463,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -1933,6 +2491,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -1953,6 +2517,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -1973,6 +2543,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -1993,6 +2569,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -2013,6 +2595,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -2033,6 +2621,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -2053,6 +2647,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -2073,6 +2673,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -2096,6 +2702,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -2118,6 +2730,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -2138,6 +2756,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -2160,6 +2784,12 @@
       ],
       "subcategories": [
         "Other Related Works"
+      ],
+      "paths": [
+        {
+          "category": "Other Related Works",
+          "subcategory": "Other Related Works"
+        }
       ]
     },
     {
@@ -2180,6 +2810,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -2203,6 +2839,20 @@
         "Value Representation and Embedding",
         "Value Profiling",
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        },
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        },
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -2223,6 +2873,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -2243,6 +2899,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -2263,6 +2925,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -2283,6 +2951,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -2303,6 +2977,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -2323,6 +3003,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -2345,6 +3031,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -2370,6 +3062,16 @@
       "subcategories": [
         "Value Annotation Datasets",
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        },
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -2390,6 +3092,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -2410,6 +3118,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -2430,6 +3144,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -2450,6 +3170,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -2470,6 +3196,12 @@
       ],
       "subcategories": [
         "Value Representation and Embedding"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        }
       ]
     },
     {
@@ -2490,6 +3222,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -2510,6 +3248,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -2533,6 +3277,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -2553,6 +3303,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -2573,6 +3329,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -2593,6 +3355,12 @@
       ],
       "subcategories": [
         "Value Representation and Embedding"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        }
       ]
     },
     {
@@ -2615,6 +3383,16 @@
       "subcategories": [
         "Pluralistic Alignment & Social Choice",
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        },
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -2637,6 +3415,12 @@
       ],
       "subcategories": [
         "Other Related Works"
+      ],
+      "paths": [
+        {
+          "category": "Other Related Works",
+          "subcategory": "Other Related Works"
+        }
       ]
     },
     {
@@ -2657,6 +3441,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -2677,6 +3467,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -2697,6 +3493,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -2717,6 +3519,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -2737,6 +3545,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -2757,6 +3571,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -2777,6 +3597,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -2797,6 +3623,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -2817,6 +3649,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -2837,6 +3675,12 @@
       ],
       "subcategories": [
         "Evaluation, Psychometrics & Representativeness"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Evaluation, Psychometrics & Representativeness"
+        }
       ]
     },
     {
@@ -2857,6 +3701,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -2877,6 +3727,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -2897,6 +3753,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -2917,6 +3779,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -2937,6 +3805,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -2957,6 +3831,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -2979,6 +3859,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -3002,6 +3888,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -3022,6 +3914,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -3042,6 +3940,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -3062,6 +3966,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -3082,6 +3992,12 @@
       ],
       "subcategories": [
         "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Steerable Pluralism — Steerable Alignment & Persona Steering"
+        }
       ]
     },
     {
@@ -3102,6 +4018,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -3122,6 +4044,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -3142,6 +4070,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -3165,6 +4099,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -3187,6 +4127,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -3207,6 +4153,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -3227,6 +4179,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -3247,6 +4205,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -3269,6 +4233,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -3289,6 +4259,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -3309,6 +4285,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -3329,6 +4311,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -3349,6 +4337,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -3369,6 +4363,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -3389,6 +4389,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -3409,6 +4415,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -3429,6 +4441,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -3449,6 +4467,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -3469,6 +4493,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -3489,6 +4519,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -3509,6 +4545,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -3529,6 +4571,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -3549,6 +4597,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -3569,6 +4623,12 @@
       ],
       "subcategories": [
         "Evaluation, Psychometrics & Representativeness"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Evaluation, Psychometrics & Representativeness"
+        }
       ]
     },
     {
@@ -3589,6 +4649,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -3609,6 +4675,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -3629,6 +4701,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -3653,6 +4731,16 @@
       "subcategories": [
         "Public Opinion & Cultural Datasets",
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -3673,6 +4761,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -3693,6 +4787,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -3713,6 +4813,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -3733,6 +4839,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -3753,6 +4865,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -3773,6 +4891,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -3793,6 +4917,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -3813,6 +4943,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -3833,6 +4969,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -3853,6 +4995,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -3873,6 +5021,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -3896,6 +5050,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -3916,6 +5076,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -3936,6 +5102,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -3956,6 +5128,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -3979,6 +5157,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -3999,6 +5183,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -4019,6 +5209,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -4039,6 +5235,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -4059,6 +5261,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -4079,6 +5287,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4099,6 +5313,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -4119,6 +5339,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -4139,6 +5365,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4159,6 +5391,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4179,6 +5417,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -4201,6 +5445,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -4221,6 +5471,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4241,6 +5497,12 @@
       ],
       "subcategories": [
         "Evaluation, Psychometrics & Representativeness"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Evaluation, Psychometrics & Representativeness"
+        }
       ]
     },
     {
@@ -4264,6 +5526,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -4284,6 +5552,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4306,6 +5580,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -4326,6 +5606,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -4346,6 +5632,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -4368,6 +5660,16 @@
       "subcategories": [
         "Value Profiling",
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -4388,6 +5690,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -4412,6 +5720,16 @@
       "subcategories": [
         "Value Annotation Datasets",
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        },
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -4432,6 +5750,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -4452,6 +5776,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4472,6 +5802,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4492,6 +5828,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4512,6 +5854,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4535,6 +5883,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -4555,6 +5909,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4575,6 +5935,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -4595,6 +5961,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -4615,6 +5987,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -4635,6 +6013,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -4655,6 +6039,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -4675,6 +6065,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -4695,6 +6091,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -4715,6 +6117,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -4729,9 +6137,7 @@
       "code": "https://github.com/ariba-k/llm-cultural-alignment-evaluation",
       "project": "",
       "summary": "Survey-based methods for evaluating LLM cultural alignment are shown to be unreliable: results vary substantially with presentation format, fail to generalize across cultural dimensions, and behave erratically under prompt steering. The paper argues that robust red-teaming of evaluation pipelines is necessary before drawing conclusions about LLM cultural values.",
-      "tags": [
-        "`2025`"
-      ],
+      "tags": [],
       "categories": [
         "Surveys & Resources",
         "Pluralistic Alignment"
@@ -4739,6 +6145,16 @@
       "subcategories": [
         "Cultural Alignment",
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Cultural Alignment"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4759,6 +6175,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -4779,6 +6201,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -4799,6 +6227,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -4822,6 +6256,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -4842,6 +6282,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4862,6 +6308,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -4882,6 +6334,12 @@
       ],
       "subcategories": [
         "Value System Construction and Discovery"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        }
       ]
     },
     {
@@ -4902,6 +6360,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -4922,6 +6386,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -4942,6 +6412,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -4962,6 +6438,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -4982,6 +6464,12 @@
       ],
       "subcategories": [
         "Distributional Pluralism — Distributional Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Distributional Pluralism — Distributional Alignment"
+        }
       ]
     },
     {
@@ -5004,6 +6492,16 @@
       "subcategories": [
         "Value System Construction and Discovery",
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        },
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -5026,6 +6524,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -5046,6 +6550,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -5068,6 +6578,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -5088,6 +6604,40 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
+      ]
+    },
+    {
+      "id": "2510.20020",
+      "title": "Optimized Distortion in Linear Social Choice",
+      "url": "https://arxiv.org/abs/2510.20020",
+      "year": "2025",
+      "pubKey": 202500,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "Ge et al."
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
       ]
     },
     {
@@ -5108,6 +6658,12 @@
       ],
       "subcategories": [
         "Value–Action Alignment, Behavior, and Interpretability"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value–Action Alignment, Behavior, and Interpretability"
+        }
       ]
     },
     {
@@ -5128,6 +6684,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -5148,6 +6710,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -5170,6 +6738,12 @@
       ],
       "subcategories": [
         "Public Opinion & Cultural Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        }
       ]
     },
     {
@@ -5190,6 +6764,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -5212,6 +6792,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -5232,6 +6818,12 @@
       ],
       "subcategories": [
         "Social Simulation — Opinion & Population Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Social Simulation — Opinion & Population Simulation"
+        }
       ]
     },
     {
@@ -5252,6 +6844,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5274,6 +6872,16 @@
       "subcategories": [
         "Cultural Alignment",
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Cultural Alignment"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -5294,6 +6902,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5314,6 +6928,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -5334,6 +6954,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5357,6 +6983,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -5377,6 +7009,12 @@
       ],
       "subcategories": [
         "Social Simulation"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Social Simulation"
+        }
       ]
     },
     {
@@ -5397,6 +7035,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -5417,6 +7061,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -5437,6 +7087,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -5457,6 +7113,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -5477,6 +7139,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5497,6 +7165,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -5517,6 +7191,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -5537,6 +7217,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -5557,6 +7243,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -5577,6 +7269,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5597,6 +7295,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -5617,6 +7321,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5637,6 +7347,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5657,6 +7373,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -5677,6 +7399,12 @@
       ],
       "subcategories": [
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -5697,6 +7425,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5720,6 +7454,20 @@
         "Training-based Alignment and Value Injection",
         "Multicultural Alignment — Methods: Training, Steering & Adaptation",
         "Overton Pluralism — Overton: Named & Direct"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Overton: Named & Direct"
+        }
       ]
     },
     {
@@ -5740,6 +7488,12 @@
       ],
       "subcategories": [
         "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Steerable Pluralism — Steerable Alignment & Persona Steering"
+        }
       ]
     },
     {
@@ -5760,6 +7514,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -5780,6 +7540,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -5800,6 +7566,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5820,6 +7592,12 @@
       ],
       "subcategories": [
         "Evaluation, Psychometrics & Representativeness"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Evaluation, Psychometrics & Representativeness"
+        }
       ]
     },
     {
@@ -5845,6 +7623,16 @@
       "subcategories": [
         "Value Annotation Datasets",
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        },
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -5865,6 +7653,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -5887,6 +7681,12 @@
       ],
       "subcategories": [
         "Public Opinion & Cultural Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        }
       ]
     },
     {
@@ -5907,6 +7707,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -5927,6 +7733,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5947,6 +7759,12 @@
       ],
       "subcategories": [
         "Value Representation and Embedding"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        }
       ]
     },
     {
@@ -5967,6 +7785,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -5987,6 +7811,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -6009,6 +7839,12 @@
       ],
       "subcategories": [
         "Public Opinion & Cultural Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        }
       ]
     },
     {
@@ -6029,6 +7865,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6051,6 +7893,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -6073,6 +7921,16 @@
       "subcategories": [
         "Cultural Alignment",
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Cultural Alignment"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -6095,6 +7953,16 @@
       "subcategories": [
         "General LLM Alignment Surveys",
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        },
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -6117,6 +7985,16 @@
       "subcategories": [
         "Pluralistic Alignment & Social Choice",
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        },
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -6137,6 +8015,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -6157,6 +8041,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -6177,6 +8067,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6199,6 +8095,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -6219,6 +8121,12 @@
       ],
       "subcategories": [
         "Robustness, Stability, and Consistency"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Robustness, Stability, and Consistency"
+        }
       ]
     },
     {
@@ -6239,6 +8147,68 @@
       ],
       "subcategories": [
         "Value Representation and Embedding"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Representation and Embedding"
+        }
+      ]
+    },
+    {
+      "id": "2405.14758",
+      "title": "Axioms for AI Alignment from Human Feedback",
+      "url": "https://arxiv.org/abs/2405.14758",
+      "year": "2024",
+      "pubKey": 202400,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "Ge et al."
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "2410.23953",
+      "title": "Representative Social Choice: From Learning Theory to AI Alignment",
+      "url": "https://arxiv.org/abs/2410.23953",
+      "year": "2024",
+      "pubKey": 202400,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "Qiu"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
       ]
     },
     {
@@ -6259,6 +8229,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6279,6 +8255,12 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Inference-time and Representation-level Steering"
+        }
       ]
     },
     {
@@ -6299,6 +8281,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6319,6 +8307,12 @@
       ],
       "subcategories": [
         "Cultural Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Cultural Alignment"
+        }
       ]
     },
     {
@@ -6339,6 +8333,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -6359,6 +8359,12 @@
       ],
       "subcategories": [
         "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Steerable Pluralism — Steerable Alignment & Persona Steering"
+        }
       ]
     },
     {
@@ -6383,6 +8389,16 @@
       "subcategories": [
         "Value Identification and Classification",
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        },
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -6403,6 +8419,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -6423,6 +8445,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -6443,6 +8471,12 @@
       ],
       "subcategories": [
         "Value Profiling"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Profiling"
+        }
       ]
     },
     {
@@ -6465,6 +8499,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -6485,6 +8525,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6512,6 +8558,20 @@
         "Value Annotation Datasets",
         "Value System Construction and Discovery",
         "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        },
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value System Construction and Discovery"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Overton Pluralism — Similar View: Covering the Full Spectrum"
+        }
       ]
     },
     {
@@ -6532,6 +8592,12 @@
       ],
       "subcategories": [
         "Value Understanding and Reasoning"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Understanding and Reasoning"
+        }
       ]
     },
     {
@@ -6554,6 +8620,16 @@
       "subcategories": [
         "Cultural Alignment",
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Cultural Alignment"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6574,6 +8650,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -6594,6 +8676,12 @@
       ],
       "subcategories": [
         "Training-based Alignment and Value Injection"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Training-based Alignment and Value Injection"
+        }
       ]
     },
     {
@@ -6614,6 +8702,12 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ],
+      "paths": [
+        {
+          "category": "Alignment & Steering",
+          "subcategory": "Foundations and Pluralistic Alignment"
+        }
       ]
     },
     {
@@ -6634,6 +8728,12 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "General LLM Alignment Surveys"
+        }
       ]
     },
     {
@@ -6654,6 +8754,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6676,6 +8782,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -6698,6 +8810,12 @@
       ],
       "subcategories": [
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -6722,6 +8840,16 @@
       "subcategories": [
         "Public Opinion & Cultural Datasets",
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        },
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6745,6 +8873,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -6765,6 +8899,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6785,6 +8925,12 @@
       ],
       "subcategories": [
         "Value Orientation and Psychometric Measurement"
+      ],
+      "paths": [
+        {
+          "category": "Measurement & Evaluation",
+          "subcategory": "Value Orientation and Psychometric Measurement"
+        }
       ]
     },
     {
@@ -6808,6 +8954,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -6830,6 +8982,12 @@
       ],
       "subcategories": [
         "Public Opinion & Cultural Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Public Opinion & Cultural Datasets"
+        }
       ]
     },
     {
@@ -6850,6 +9008,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
       ]
     },
     {
@@ -6870,6 +9034,12 @@
       ],
       "subcategories": [
         "Pluralistic Alignment & Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Pluralistic Alignment & Social Choice"
+        }
       ]
     },
     {
@@ -6893,6 +9063,68 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
+      ]
+    },
+    {
+      "id": "2312.08358",
+      "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF",
+      "url": "https://arxiv.org/abs/2312.08358",
+      "year": "2023",
+      "pubKey": 202300,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "Siththaranjan et al."
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "value-pluralism-in-stanford-encyclopedia-of-philosophy",
+      "title": "Value Pluralism (in Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/value-pluralism/",
+      "year": "2023",
+      "pubKey": 202300,
+      "venue": "",
+      "authors": "Mason",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Stanford Encyclopedia of Philosophy entry by Elinor Mason surveying value pluralism — the view that there are multiple irreducible moral values — and the challenges this poses for rational choice between incommensurable values.",
+      "tags": [
+        "Mason"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
       ]
     },
     {
@@ -6916,6 +9148,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -6939,6 +9177,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -6962,6 +9206,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -6982,6 +9232,12 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Surveys, Taxonomies & Position Papers"
+        }
       ]
     },
     {
@@ -7002,6 +9258,40 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Evaluation & Benchmarks"
+        }
+      ]
+    },
+    {
+      "id": "social-choice-theory-in-stanford-encyclopedia-of-philosophy",
+      "title": "Social Choice Theory (in Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/social-choice/",
+      "year": "2022",
+      "pubKey": 202200,
+      "venue": "",
+      "authors": "List",
+      "org": "London School of Economics",
+      "code": "",
+      "project": "",
+      "summary": "Christian List's Stanford Encyclopedia of Philosophy entry surveys social choice theory — from Condorcet and Arrow's impossibility results to escape routes via restricted domains, interpersonal welfare comparisons, and judgment aggregation — as a framework for collective decision-making.",
+      "tags": [
+        "List"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
       ]
     },
     {
@@ -7027,6 +9317,16 @@
       "subcategories": [
         "Value Annotation Datasets",
         "Value Identification and Classification"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        },
+        {
+          "category": "Representation & Extraction",
+          "subcategory": "Value Identification and Classification"
+        }
       ]
     },
     {
@@ -7050,6 +9350,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -7073,6 +9379,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -7096,6 +9408,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -7119,6 +9437,12 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
@@ -7142,60 +9466,468 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Value Annotation Datasets"
+        }
       ]
     },
     {
-      "id": "a-30-year-struggle-the-sustained-efforts-to-give-force-of-la",
-      "title": "A 30-year struggle; the sustained efforts to give force of law to the Universal Declaration of Human Rights",
-      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000048063",
-      "year": "",
-      "pubKey": 0,
+      "id": "the-theory-of-dyadic-morality-reinventing-moral-judgment-by-",
+      "title": "The theory of dyadic morality: Reinventing moral judgment by redefining harm.",
+      "url": "https://psycnet.apa.org/record/2018-02142-002",
+      "year": "2018",
+      "pubKey": 201800,
       "venue": "",
-      "authors": "Vasak",
+      "authors": "Schein, Gray",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "Karel Vasak's 1977 essay chronicles the thirty-year campaign to transform the Universal Declaration of Human Rights from a non-binding declaration into enforceable international law, introducing his influential three-generations framework for human rights.",
+      "summary": "Schein and Gray propose the Theory of Dyadic Morality, which redefines harm as an intuitively perceived continuum involving an agent causing damage to a patient, and argues this dyadic structure underlies moral condemnation and explains phenomena like moral acquisition and polarization.",
       "tags": [
-        "1977",
-        "UN"
+        "TDM"
       ],
       "categories": [
         "Value Theory"
       ],
       "subcategories": [
-        "Political, Civic Values and Human Rights"
+        "Moral Values and Moral Foundations"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Moral Values and Moral Foundations"
+        }
       ]
     },
     {
-      "id": "a-theory-of-justice",
-      "title": "A theory of justice.",
-      "url": "https://www.jstor.org/stable/j.ctvjf9z6v",
-      "year": "",
-      "pubKey": 0,
+      "id": "value-instantiations-the-missing-link-between-values-and-beh",
+      "title": "Value Instantiations: The Missing Link Between Values and Behavior?",
+      "url": "https://link.springer.com/chapter/10.1007/978-3-319-56352-7_8",
+      "year": "2017",
+      "pubKey": 201700,
       "venue": "",
-      "authors": "Rawls",
-      "org": "Harvard University",
+      "authors": "",
+      "org": "",
       "code": "",
       "project": "",
-      "summary": "John Rawls' foundational 1971 work develops a theory of justice as fairness, arguing that principles of justice are those rational agents would choose from behind a 'veil of ignorance', offering a Kantian alternative to utilitarianism.",
+      "summary": "",
       "tags": [
-        "1971",
-        "Rawls"
+        "Hanel"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "handbook-of-computational-social-choice",
+      "title": "Handbook of Computational Social Choice",
+      "url": "https://www.cambridge.org/core/books/handbook-of-computational-social-choice/8AF63E87F76A5FC974D5E73536C52BD6",
+      "year": "2016",
+      "pubKey": 201600,
+      "venue": "",
+      "authors": "Brandt, Conitzer, Endriss et al.",
+      "org": "Technische Universität München",
+      "code": "",
+      "project": "",
+      "summary": "A comprehensive reference covering the intersection of computer science and economics in collective decision-making, including voting theory, fair allocation, coalition formation, and judgment aggregation, contributed by 36 leading researchers.",
+      "tags": [
+        "Brandt et al."
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "functional-theory-of-human-values",
+      "title": "Functional theory of human values",
+      "url": "https://www.researchgate.net/publication/259486885",
+      "year": "2013",
+      "pubKey": 201300,
+      "venue": "",
+      "authors": "Gouveia, Milfont, Guerra",
+      "org": "Federal University of Paraíba",
+      "code": "",
+      "project": "",
+      "summary": "Gouveia et al. propose and empirically test a functional theory of human values organized around a 3×2 framework of six subfunctions (personal, central, and social goals crossed with survival and thriving needs), validating content and structure hypotheses in a large Brazilian sample (N=13,414).",
+      "tags": [
+        "Gouveia"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "moral-foundations-theory-the-pragmatic-validity-of-moral-plu",
+      "title": "Moral Foundations Theory: The Pragmatic Validity of Moral Pluralism",
+      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2184440",
+      "year": "2013",
+      "pubKey": 201300,
+      "venue": "",
+      "authors": "Graham, Haidt, Koleva et al.",
+      "org": "University of Southern California",
+      "code": "",
+      "project": "",
+      "summary": "Presents and defends Moral Foundations Theory (MFT), arguing that human moral psychology is built on multiple innate foundations shaped by culture, and that this moral pluralism produces pragmatically valid and empirically productive research across political and social psychology.",
+      "tags": [
+        "MFT"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Moral Values and Moral Foundations"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Moral Values and Moral Foundations"
+        }
+      ]
+    },
+    {
+      "id": "an-overview-of-the-schwartz-theory-of-basic-values",
+      "title": "An Overview of the Schwartz Theory of Basic Values",
+      "url": "https://scholarworks.gvsu.edu/orpc/vol2/iss1/11/",
+      "year": "2012",
+      "pubKey": 201200,
+      "venue": "",
+      "authors": "Schwartz",
+      "org": "The Hebrew University of Jerusalem",
+      "code": "",
+      "project": "",
+      "summary": "An overview of Schwartz's theory identifying ten universal basic human values organized in a circular motivational structure, validated across 82 countries using two measurement instruments (Schwartz Value Survey and Portrait Values Questionnaire).",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "refining-the-theory-of-basic-individual-values",
+      "title": "Refining the theory of basic individual values",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22823292/",
+      "year": "2012",
+      "pubKey": 201200,
+      "venue": "",
+      "authors": "Schwartz et al.",
+      "org": "Hebrew University of Jerusalem",
+      "code": "",
+      "project": "",
+      "summary": "Schwartz et al. refine the classic theory of basic human values by expanding the original 10-value model to 19 more finely differentiated values, validating the updated circular motivational continuum across 15 samples from 10 countries.",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "the-righteous-mind",
+      "title": "The Righteous Mind",
+      "url": "https://righteousmind.com/",
+      "year": "2012",
+      "pubKey": 201200,
+      "venue": "",
+      "authors": "Haidt",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Jonathan Haidt's book argues that moral judgments are primarily driven by intuition rather than reasoning, and that differing moral foundations — across care, fairness, loyalty, authority, and purity — explain political and religious divisions.",
+      "tags": [
+        "MFT"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Moral Values and Moral Foundations"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Moral Values and Moral Foundations"
+        }
+      ]
+    },
+    {
+      "id": "cultures-and-organizations-software-of-the-mind",
+      "title": "Cultures and organizations: software of the mind",
+      "url": "https://books.google.co.kr/books?id=o4OqTgV3V00C",
+      "year": "2010",
+      "pubKey": 201000,
+      "venue": "",
+      "authors": "Hofstede, Hofstede, Minkov",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "A foundational cross-cultural psychology book proposing dimensional frameworks (such as power distance and individualism) derived from four decades of survey research across 70+ countries to explain how national culture shapes values, thinking, and behavior. It distinguishes national from organizational culture and provides tools for cross-cultural management and communication.",
+      "tags": [
+        "Hofstede"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
+      ]
+    },
+    {
+      "id": "mental-representations-of-social-values",
+      "title": "Mental representations of social values.",
+      "url": "https://psycnet.apa.org/record/2012-14612-001",
+      "year": "2010",
+      "pubKey": 201000,
+      "venue": "",
+      "authors": "Maio",
+      "org": "University of Bath",
+      "code": "",
+      "project": "",
+      "summary": "Reviews the psychological functioning of social values by conceptualizing them as mental representations operating at system, abstract, and instantiation levels, clarifying how values influence attitudes and behavior.",
+      "tags": [
+        "Maio"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "creating-capabilities-the-human-development-approach-and-its",
+      "title": "Creating Capabilities: The Human Development Approach and Its Implementation",
+      "url": "https://www.cambridge.org/core/journals/hypatia/article/abs/creating-capabilities-the-human-development-approach-and-its-implementation/6774FAF6E6CEC38018F9733B188A1A6C",
+      "year": "2009",
+      "pubKey": 200900,
+      "venue": "",
+      "authors": "Nussbaum",
+      "org": "University of Chicago Law School",
+      "code": "",
+      "project": "",
+      "summary": "Nussbaum presents her Capabilities Approach as an alternative framework for human development, arguing that standard economic theories fail to capture what people are actually able to do and be, and proposes a list of central human capabilities as a basis for political principles and social justice.",
+      "tags": [
+        "Nussbaum"
       ],
       "categories": [
         "Value Theory"
       ],
       "subcategories": [
         "Political, Civic Values and Human Rights"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Political, Civic Values and Human Rights"
+        }
+      ]
+    },
+    {
+      "id": "liberals-and-conservatives-rely-on-different-sets-of-moral-f",
+      "title": "Liberals and conservatives rely on different sets of moral foundations",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19379034/",
+      "year": "2009",
+      "pubKey": 200900,
+      "venue": "",
+      "authors": "Graham, Haidt, Nosek",
+      "org": "University of Virginia",
+      "code": "",
+      "project": "",
+      "summary": "Across four studies, liberals were found to prioritize harm and fairness moral foundations while conservatives drew more equally on all five foundations (harm, fairness, loyalty, authority, sanctity), explaining the intractability of political moral disagreements.",
+      "tags": [
+        "MFT"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Moral Values and Moral Foundations"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Moral Values and Moral Foundations"
+        }
+      ]
+    },
+    {
+      "id": "cultural-value-orientations",
+      "title": "Cultural Value Orientations",
+      "url": "https://www.researchgate.net/publication/265997557",
+      "year": "2008",
+      "pubKey": 200800,
+      "venue": "",
+      "authors": "Schwartz",
+      "org": "Hebrew University of Jerusalem",
+      "code": "",
+      "project": "",
+      "summary": "Schwartz proposes a theory of seven cultural value orientations (e.g., Embeddedness, Hierarchy, Mastery, Harmony) derived from cross-national survey data, and examines how these orientations correlate with national policies, economic systems, and societal outcomes.",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
+      ]
+    },
+    {
+      "id": "basic-human-values-theory-measurement-and-applications",
+      "title": "Basic human values: Theory, measurement, and applications",
+      "url": "https://www.researchgate.net/publication/286951722_Basic_human_values_Theory_measurement_and_applications",
+      "year": "2006",
+      "pubKey": 200600,
+      "venue": "",
+      "authors": "Schwartz",
+      "org": "Hebrew University of Jerusalem",
+      "code": "",
+      "project": "",
+      "summary": "Schwartz presents a cross-culturally validated theory of 10 motivationally distinct basic human values, with measurement instruments tested across 70+ countries, revealing a universal structure of value conflict and congruence.",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "modernization-cultural-change-and-democracy",
+      "title": "Modernization, Cultural Change, and Democracy",
+      "url": "https://www.researchgate.net/publication/230557603",
+      "year": "2005",
+      "pubKey": 200500,
+      "venue": "",
+      "authors": "Inglehart, Welzel",
+      "org": "University of Michigan",
+      "code": "",
+      "project": "",
+      "summary": "Presents a revised modernization theory showing that socioeconomic development systematically shifts populations from survival to self-expression values, and that this cultural change is a key driver of democratization, tested across 85% of the world's population via the World Values Survey.",
+      "tags": [
+        "Inglehart"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
+      ]
+    },
+    {
+      "id": "mapping-and-interpreting-cultural-differences-around-the-wor",
+      "title": "Mapping and interpreting cultural differences around the world",
+      "url": "https://www.researchgate.net/publication/265596552",
+      "year": "2004",
+      "pubKey": 200400,
+      "venue": "",
+      "authors": "Inglehart, Welzel",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Inglehart and Welzel map global cultural variation along two dimensions — traditional vs. secular-rational values and survival vs. self-expression values — using World Values Survey data to show systematic cross-national patterns in human belief systems.",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
       ]
     },
     {
       "id": "aggregating-sets-of-judgments-an-impossibility-result",
       "title": "Aggregating Sets of Judgments: An Impossibility Result",
       "url": "https://www.cambridge.org/core/journals/economics-and-philosophy/article/abs/aggregating-sets-of-judgments-an-impossibility-result/35BB2A979DC8D2548B3040A1757B058B",
-      "year": "",
-      "pubKey": 0,
+      "year": "2002",
+      "pubKey": 200200,
       "venue": "",
       "authors": "List, Pettit",
       "org": "University of Oxford",
@@ -7203,7 +9935,6 @@
       "project": "",
       "summary": "List and Pettit prove a general impossibility theorem showing that no aggregation procedure can consistently combine individually coherent sets of judgments on logically interconnected questions into a coherent group judgment, paralleling Arrow's impossibility theorem.",
       "tags": [
-        "2002",
         "List & Pettit"
       ],
       "categories": [
@@ -7211,6 +9942,600 @@
       ],
       "subcategories": [
         "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "liberal-pluralism-the-implications-of-value-pluralism-for-po",
+      "title": "Liberal Pluralism: The Implications of Value Pluralism for Political Theory and Practice",
+      "url": "https://www.cambridge.org/core/books/liberal-pluralism/B7B1CC377F1E093457A525CDC14EA008",
+      "year": "2002",
+      "pubKey": 200200,
+      "venue": "",
+      "authors": "Galston",
+      "org": "University of Maryland, College Park",
+      "code": "",
+      "project": "",
+      "summary": "Galston argues that liberalism is compatible with Isaiah Berlin's value pluralism, developing a 'liberal pluralism' framework that allows diverse conceptions of human flourishing to coexist within liberal political institutions.",
+      "tags": [
+        "Galston"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "the-morals-of-modernity",
+      "title": "The Morals of Modernity",
+      "url": "https://www.cambridge.org/core/books/morals-of-modernity/2D52EFBB271F119438B8B4DA753079D3",
+      "year": "1998",
+      "pubKey": 199800,
+      "venue": "",
+      "authors": "Larmore",
+      "org": "Columbia University",
+      "code": "",
+      "project": "",
+      "summary": "Larmore examines how modern moral philosophy should be shaped by the conditions of modernity, critiquing attempts to revive ancient virtue ethics and developing foundations for political liberalism that rest on moral pluralism and the limits of reason.",
+      "tags": [
+        "Larmore"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "modernization-and-postmodernization-cultural-economic-and-po",
+      "title": "Modernization and Postmodernization: Cultural, Economic, and Political Change in 43 Societies",
+      "url": "https://www.jstor.org/stable/j.ctv10vm2ns",
+      "year": "1997",
+      "pubKey": 199700,
+      "venue": "",
+      "authors": "Inglehart",
+      "org": "University of Michigan",
+      "code": "",
+      "project": "",
+      "summary": "Argues using World Values Survey data from 43 societies that economic development, cultural change, and political change co-occur in predictable patterns, tracing a shift from modern to postmodern values as societies industrialize and then advance further.",
+      "tags": [
+        "Inglehart"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
+      ]
+    },
+    {
+      "id": "the-morality-of-pluralism",
+      "title": "The Morality of Pluralism",
+      "url": "https://www.jstor.org/stable/j.ctt7smh7",
+      "year": "1993",
+      "pubKey": 199300,
+      "venue": "",
+      "authors": "Kekes",
+      "org": "SUNY Albany",
+      "code": "",
+      "project": "",
+      "summary": "Kekes defends ethical pluralism — the view that there are many genuinely valid but irreducibly diverse systems of values — against both moral dogmatism and relativism, arguing this provides a better foundation for understanding good lives and political morality.",
+      "tags": [
+        "Kekes"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "universals-in-the-content-and-structure-of-values-theoretica",
+      "title": "Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries.",
+      "url": "https://psycnet.apa.org/record/2003-00370-001",
+      "year": "1992",
+      "pubKey": 199200,
+      "venue": "",
+      "authors": "Schwartz",
+      "org": "Hebrew University of Jerusalem",
+      "code": "",
+      "project": "",
+      "summary": "Schwartz's foundational 1992 theory identifies ten motivationally distinct universal value types and maps their structural relations, validated with empirical data across 20 countries.",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "the-morality-of-freedom",
+      "title": "The Morality of Freedom",
+      "url": "https://academic.oup.com/book/9926",
+      "year": "1988",
+      "pubKey": 198800,
+      "venue": "",
+      "authors": "Raz",
+      "org": "University of Oxford",
+      "code": "",
+      "project": "",
+      "summary": "Raz's influential book argues that personal autonomy is the core of liberal morality and that the state has a duty to promote conditions for autonomous living, examining authority, rights, equality, and value pluralism in a comprehensive theory of political morality.",
+      "tags": [
+        "Raz"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "conflicts-of-values-in-moral-luck",
+      "title": "Conflicts of Values (in *Moral Luck*)",
+      "url": "https://www.cambridge.org/core/books/abs/moral-luck/conflicts-of-values/652C425160A2BC6BA74E049D220E4245",
+      "year": "1981",
+      "pubKey": 198100,
+      "venue": "",
+      "authors": "Williams",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Williams examines Berlin's value pluralism—the view that multiple irreducibly conflicting values exist—and argues that defending plurality itself becomes a necessary political task requiring active engagement rather than passive observation.",
+      "tags": [
+        "Williams"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "the-theory-of-communicative-action",
+      "title": "The Theory of Communicative Action",
+      "url": "https://philpapers.org/rec/HABTTO",
+      "year": "1981",
+      "pubKey": 198100,
+      "venue": "",
+      "authors": "Habermas",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Jürgen Habermas's 1984 two-volume work develops a theory of communicative rationality, arguing that social coordination and modernity are best understood through the intersubjective structure of communicative action rather than purely instrumental reason.",
+      "tags": [
+        "Habermas"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Political, Civic Values and Human Rights"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Political, Civic Values and Human Rights"
+        }
+      ]
+    },
+    {
+      "id": "culture-s-consequences-international-differences-in-work-rel",
+      "title": "Culture's consequences: International differences in work-related values",
+      "url": "https://philpapers.org/rec/HOFCCI-2",
+      "year": "1980",
+      "pubKey": 198000,
+      "venue": "",
+      "authors": "Hofstede",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Hofstede's landmark cross-national study of IBM employees in 50+ countries identifies four dimensions of national culture (Power Distance, Individualism, Uncertainty Avoidance, Masculinity) and demonstrates how these dimensions predict systematic differences in work-related values and behavior across societies.",
+      "tags": [
+        "Hofstede"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Cultural and Cross-Cultural Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Cultural and Cross-Cultural Values"
+        }
+      ]
+    },
+    {
+      "id": "a-30-year-struggle-the-sustained-efforts-to-give-force-of-la",
+      "title": "A 30-year struggle; the sustained efforts to give force of law to the Universal Declaration of Human Rights",
+      "url": "https://unesdoc.unesco.org/ark:/48223/pf0000048063",
+      "year": "1977",
+      "pubKey": 197700,
+      "venue": "",
+      "authors": "Vasak",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Karel Vasak's 1977 essay chronicles the thirty-year campaign to transform the Universal Declaration of Human Rights from a non-binding declaration into enforceable international law, introducing his influential three-generations framework for human rights.",
+      "tags": [
+        "UN"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Political, Civic Values and Human Rights"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Political, Civic Values and Human Rights"
+        }
+      ]
+    },
+    {
+      "id": "strategy-proofness-and-arrow-s-conditions",
+      "title": "Strategy-proofness and Arrow's Conditions",
+      "url": "https://www.sciencedirect.com/science/article/pii/0022053175900502",
+      "year": "1975",
+      "pubKey": 197500,
+      "venue": "",
+      "authors": "Satterthwaite",
+      "org": "Northwestern University",
+      "code": "",
+      "project": "",
+      "summary": "Satterthwaite proves that any strategy-proof voting procedure over three or more alternatives must be dictatorial, establishing a formal correspondence between strategy-proofness in voting and Arrow's conditions for social welfare functions.",
+      "tags": [
+        "Satterthwaite"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "manipulation-of-voting-schemes-a-general-result",
+      "title": "Manipulation of Voting Schemes: A General Result",
+      "url": "https://www.jstor.org/stable/1914083",
+      "year": "1973",
+      "pubKey": 197300,
+      "venue": "",
+      "authors": "Gibbard",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Gibbard proves that any non-trivial voting scheme without chance elements can be strategically manipulated — a voter can secure a preferred outcome by misrepresenting their preferences — establishing a foundational impossibility result in social choice theory.",
+      "tags": [
+        "Gibbard"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "the-nature-of-human-values",
+      "title": "The nature of human values.",
+      "url": "https://psycnet.apa.org/record/2011-15663-000",
+      "year": "1973",
+      "pubKey": 197300,
+      "venue": "",
+      "authors": "Rokeach",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Milton Rokeach's foundational 1973 book proposes that a small set of terminal and instrumental values serve as internal reference points guiding attitudes and behavior, and introduces the Rokeach Value Survey to measure their relative rankings.",
+      "tags": [
+        "Rokeach"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Basic Human Values"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Basic Human Values"
+        }
+      ]
+    },
+    {
+      "id": "a-theory-of-justice",
+      "title": "A theory of justice.",
+      "url": "https://www.jstor.org/stable/j.ctvjf9z6v",
+      "year": "1971",
+      "pubKey": 197100,
+      "venue": "",
+      "authors": "Rawls",
+      "org": "Harvard University",
+      "code": "",
+      "project": "",
+      "summary": "John Rawls' foundational 1971 work develops a theory of justice as fairness, arguing that principles of justice are those rational agents would choose from behind a 'veil of ignorance', offering a Kantian alternative to utilitarianism.",
+      "tags": [
+        "Rawls"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Political, Civic Values and Human Rights"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Political, Civic Values and Human Rights"
+        }
+      ]
+    },
+    {
+      "id": "collective-choice-and-social-welfare",
+      "title": "Collective Choice and Social Welfare",
+      "url": "https://www.jstor.org/stable/j.ctv2sp3dqx",
+      "year": "1970",
+      "pubKey": 197000,
+      "venue": "",
+      "authors": "Sen",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Sen's foundational work examines the ethical and mathematical foundations of collective decision-making and social welfare, arguing that Arrow's impossibility theorems do not preclude reasoned democratic social choice.",
+      "tags": [
+        "Sen"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "the-impossibility-of-a-paretian-liberal",
+      "title": "The Impossibility of a Paretian Liberal",
+      "url": "https://www.jstor.org/stable/1829633",
+      "year": "1970",
+      "pubKey": 197000,
+      "venue": "",
+      "authors": "Sen",
+      "org": "Harvard University",
+      "code": "",
+      "project": "",
+      "summary": "Sen demonstrates a fundamental impossibility: no social choice rule can simultaneously satisfy even a minimal condition of individual liberty (liberalism) and the Pareto principle, showing a deep tension between freedom and welfare-based social choice.",
+      "tags": [
+        "Sen"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "two-concepts-of-liberty",
+      "title": "Two Concepts of Liberty",
+      "url": "https://academic.oup.com/book/7968/chapter-abstract/153281672",
+      "year": "1958",
+      "pubKey": 195800,
+      "venue": "",
+      "authors": "Berlin",
+      "org": "University of Oxford",
+      "code": "",
+      "project": "",
+      "summary": "Isaiah Berlin's landmark 1958 Oxford lecture distinguishes negative liberty (freedom from interference) from positive liberty (self-mastery), arguing that conflating the two enables authoritarian justifications for coercion and that irreducible value pluralism is central to political philosophy.",
+      "tags": [
+        "Berlin"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
+      ]
+    },
+    {
+      "id": "social-choice-and-individual-values",
+      "title": "Social Choice and Individual Values",
+      "url": "https://www.jstor.org/stable/j.ctt1nqb90",
+      "year": "1951",
+      "pubKey": 195100,
+      "venue": "",
+      "authors": "Arrow",
+      "org": "Cowles Foundation / Yale University",
+      "code": "",
+      "project": "",
+      "summary": "Kenneth Arrow's landmark monograph proves the impossibility theorem: no method of aggregating individual preference orderings into a social choice can simultaneously satisfy a minimal set of fairness conditions (Pareto, independence of irrelevant alternatives, non-dictatorship) when there are three or more alternatives.",
+      "tags": [
+        "Arrow"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "citizenship-and-social-class",
+      "title": "Citizenship and Social Class",
+      "url": "https://books.google.co.kr/books?id=99v4JQAACAAJ",
+      "year": "1950",
+      "pubKey": 195000,
+      "venue": "",
+      "authors": "Marshall, Bottomore",
+      "org": "London School of Economics",
+      "code": "",
+      "project": "",
+      "summary": "Marshall's seminal sociological essay analyzes citizenship as comprising civil, political, and social rights, tracing their historical development in postwar Britain; Bottomore's accompanying essay revisits these themes in contemporary contexts.",
+      "tags": [
+        "Marshall"
+      ],
+      "categories": [
+        "Value Theory"
+      ],
+      "subcategories": [
+        "Political, Civic Values and Human Rights"
+      ],
+      "paths": [
+        {
+          "category": "Value Theory",
+          "subcategory": "Political, Civic Values and Human Rights"
+        }
+      ]
+    },
+    {
+      "id": "on-the-rationale-of-group-decision-making",
+      "title": "On the Rationale of Group Decision-making",
+      "url": "https://www.jstor.org/stable/1825026",
+      "year": "1948",
+      "pubKey": 194800,
+      "venue": "",
+      "authors": "Black",
+      "org": "University of Glasgow",
+      "code": "",
+      "project": "",
+      "summary": "Duncan Black's 1948 foundational paper introduces the median voter theorem and single-peaked preferences to show how majority voting can yield consistent collective decisions when individual preferences are suitably structured.",
+      "tags": [
+        "Black"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Social Choice"
+        }
+      ]
+    },
+    {
+      "id": "the-right-and-the-good",
+      "title": "The Right and the Good",
+      "url": "https://academic.oup.com/book/27608",
+      "year": "1930",
+      "pubKey": 193000,
+      "venue": "",
+      "authors": "Ross",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "W.D. Ross's 1930 classic in analytic ethics develops a pluralist deontological theory of prima facie duties, arguing that rightness cannot be reduced to promoting goodness and that multiple irreducible moral obligations coexist.",
+      "tags": [
+        "Ross"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Value Pluralism"
+      ],
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Theoretical Foundations — Value Pluralism"
+        }
       ]
     },
     {
@@ -7233,29 +10558,12 @@
       ],
       "subcategories": [
         "Github Repos"
-      ]
-    },
-    {
-      "id": "an-overview-of-the-schwartz-theory-of-basic-values",
-      "title": "An Overview of the Schwartz Theory of Basic Values",
-      "url": "https://scholarworks.gvsu.edu/orpc/vol2/iss1/11/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schwartz",
-      "org": "The Hebrew University of Jerusalem",
-      "code": "",
-      "project": "",
-      "summary": "An overview of Schwartz's theory identifying ten universal basic human values organized in a circular motivational structure, validated across 82 countries using two measurement instruments (Schwartz Value Survey and Portrait Values Questionnaire).",
-      "tags": [
-        "2012",
-        "Schwartz"
       ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7278,6 +10586,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     },
     {
@@ -7300,6 +10614,12 @@
       ],
       "subcategories": [
         "Github Repos"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7322,6 +10642,12 @@
       ],
       "subcategories": [
         "Github Repos"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7344,6 +10670,12 @@
       ],
       "subcategories": [
         "Github Repos"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7366,6 +10698,12 @@
       ],
       "subcategories": [
         "Github Repos"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7388,167 +10726,12 @@
       ],
       "subcategories": [
         "Github Repos"
-      ]
-    },
-    {
-      "id": "2405.14758",
-      "title": "Axioms for AI Alignment from Human Feedback",
-      "url": "https://arxiv.org/abs/2405.14758",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "2024",
-        "Ge et al."
       ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "basic-human-values-theory-measurement-and-applications",
-      "title": "Basic human values: Theory, measurement, and applications",
-      "url": "https://www.researchgate.net/publication/286951722_Basic_human_values_Theory_measurement_and_applications",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schwartz",
-      "org": "Hebrew University of Jerusalem",
-      "code": "",
-      "project": "",
-      "summary": "Schwartz presents a cross-culturally validated theory of 10 motivationally distinct basic human values, with measurement instruments tested across 70+ countries, revealing a universal structure of value conflict and congruence.",
-      "tags": [
-        "2006",
-        "Schwartz"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "citizenship-and-social-class",
-      "title": "Citizenship and Social Class",
-      "url": "https://books.google.co.kr/books?id=99v4JQAACAAJ",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Marshall, Bottomore",
-      "org": "London School of Economics",
-      "code": "",
-      "project": "",
-      "summary": "Marshall's seminal sociological essay analyzes citizenship as comprising civil, political, and social rights, tracing their historical development in postwar Britain; Bottomore's accompanying essay revisits these themes in contemporary contexts.",
-      "tags": [
-        "1950",
-        "Marshall"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Political, Civic Values and Human Rights"
-      ]
-    },
-    {
-      "id": "collective-choice-and-social-welfare",
-      "title": "Collective Choice and Social Welfare",
-      "url": "https://www.jstor.org/stable/j.ctv2sp3dqx",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Sen",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Sen's foundational work examines the ethical and mathematical foundations of collective decision-making and social welfare, arguing that Arrow's impossibility theorems do not preclude reasoned democratic social choice.",
-      "tags": [
-        "1970",
-        "Sen"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "conflicts-of-values-in-moral-luck",
-      "title": "Conflicts of Values (in *Moral Luck*)",
-      "url": "https://www.cambridge.org/core/books/abs/moral-luck/conflicts-of-values/652C425160A2BC6BA74E049D220E4245",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Williams",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Williams examines Berlin's value pluralism—the view that multiple irreducibly conflicting values exist—and argues that defending plurality itself becomes a necessary political task requiring active engagement rather than passive observation.",
-      "tags": [
-        "1981",
-        "Williams"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "creating-capabilities-the-human-development-approach-and-its",
-      "title": "Creating Capabilities: The Human Development Approach and Its Implementation",
-      "url": "https://www.cambridge.org/core/journals/hypatia/article/abs/creating-capabilities-the-human-development-approach-and-its-implementation/6774FAF6E6CEC38018F9733B188A1A6C",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Nussbaum",
-      "org": "University of Chicago Law School",
-      "code": "",
-      "project": "",
-      "summary": "Nussbaum presents her Capabilities Approach as an alternative framework for human development, arguing that standard economic theories fail to capture what people are actually able to do and be, and proposes a list of central human capabilities as a basis for political principles and social justice.",
-      "tags": [
-        "2009",
-        "Nussbaum"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Political, Civic Values and Human Rights"
-      ]
-    },
-    {
-      "id": "cultural-value-orientations",
-      "title": "Cultural Value Orientations",
-      "url": "https://www.researchgate.net/publication/265997557",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schwartz",
-      "org": "Hebrew University of Jerusalem",
-      "code": "",
-      "project": "",
-      "summary": "Schwartz proposes a theory of seven cultural value orientations (e.g., Embeddedness, Hierarchy, Mastery, Harmony) derived from cross-national survey data, and examines how these orientations correlate with national policies, economic systems, and societal outcomes.",
-      "tags": [
-        "2008",
-        "Schwartz"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7571,6 +10754,12 @@
       ],
       "subcategories": [
         "Github Repos"
+      ],
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7593,75 +10782,12 @@
       ],
       "subcategories": [
         "Github Repos"
-      ]
-    },
-    {
-      "id": "culture-s-consequences-international-differences-in-work-rel",
-      "title": "Culture's consequences: International differences in work-related values",
-      "url": "https://philpapers.org/rec/HOFCCI-2",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Hofstede",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Hofstede's landmark cross-national study of IBM employees in 50+ countries identifies four dimensions of national culture (Power Distance, Individualism, Uncertainty Avoidance, Masculinity) and demonstrates how these dimensions predict systematic differences in work-related values and behavior across societies.",
-      "tags": [
-        "1980",
-        "Hofstede"
       ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
-      ]
-    },
-    {
-      "id": "cultures-and-organizations-software-of-the-mind",
-      "title": "Cultures and organizations: software of the mind",
-      "url": "https://books.google.co.kr/books?id=o4OqTgV3V00C",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Hofstede, Hofstede, Minkov",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "A foundational cross-cultural psychology book proposing dimensional frameworks (such as power distance and individualism) derived from four decades of survey research across 70+ countries to explain how national culture shapes values, thinking, and behavior. It distinguishes national from organizational culture and provides tools for cross-cultural management and communication.",
-      "tags": [
-        "2010",
-        "Hofstede"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
-      ]
-    },
-    {
-      "id": "2312.08358",
-      "title": "Distributional Preference Learning: Understanding and Accounting for Hidden Context in RLHF",
-      "url": "https://arxiv.org/abs/2312.08358",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "2023",
-        "Siththaranjan et al."
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -7684,6 +10810,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     },
     {
@@ -7706,29 +10838,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
-      ]
-    },
-    {
-      "id": "functional-theory-of-human-values",
-      "title": "Functional theory of human values",
-      "url": "https://www.researchgate.net/publication/259486885",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Gouveia, Milfont, Guerra",
-      "org": "Federal University of Paraíba",
-      "code": "",
-      "project": "",
-      "summary": "Gouveia et al. propose and empirically test a functional theory of human values organized around a 3×2 framework of six subfunctions (personal, central, and social goals crossed with survival and thriving needs), validating content and structure hypotheses in a large Brazilian sample (N=13,414).",
-      "tags": [
-        "2013",
-        "Gouveia"
       ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     },
     {
@@ -7751,213 +10866,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
-      ]
-    },
-    {
-      "id": "handbook-of-computational-social-choice",
-      "title": "Handbook of Computational Social Choice",
-      "url": "https://www.cambridge.org/core/books/handbook-of-computational-social-choice/8AF63E87F76A5FC974D5E73536C52BD6",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Brandt, Conitzer, Endriss et al.",
-      "org": "Technische Universität München",
-      "code": "",
-      "project": "",
-      "summary": "A comprehensive reference covering the intersection of computer science and economics in collective decision-making, including voting theory, fair allocation, coalition formation, and judgment aggregation, contributed by 36 leading researchers.",
-      "tags": [
-        "2016",
-        "Brandt et al."
       ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "liberal-pluralism-the-implications-of-value-pluralism-for-po",
-      "title": "Liberal Pluralism: The Implications of Value Pluralism for Political Theory and Practice",
-      "url": "https://www.cambridge.org/core/books/liberal-pluralism/B7B1CC377F1E093457A525CDC14EA008",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Galston",
-      "org": "University of Maryland, College Park",
-      "code": "",
-      "project": "",
-      "summary": "Galston argues that liberalism is compatible with Isaiah Berlin's value pluralism, developing a 'liberal pluralism' framework that allows diverse conceptions of human flourishing to coexist within liberal political institutions.",
-      "tags": [
-        "2002",
-        "Galston"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "liberals-and-conservatives-rely-on-different-sets-of-moral-f",
-      "title": "Liberals and conservatives rely on different sets of moral foundations",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/19379034/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Graham, Haidt, Nosek",
-      "org": "University of Virginia",
-      "code": "",
-      "project": "",
-      "summary": "Across four studies, liberals were found to prioritize harm and fairness moral foundations while conservatives drew more equally on all five foundations (harm, fairness, loyalty, authority, sanctity), explaining the intractability of political moral disagreements.",
-      "tags": [
-        "2009",
-        "MFT"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Moral Values and Moral Foundations"
-      ]
-    },
-    {
-      "id": "manipulation-of-voting-schemes-a-general-result",
-      "title": "Manipulation of Voting Schemes: A General Result",
-      "url": "https://www.jstor.org/stable/1914083",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Gibbard",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Gibbard proves that any non-trivial voting scheme without chance elements can be strategically manipulated — a voter can secure a preferred outcome by misrepresenting their preferences — establishing a foundational impossibility result in social choice theory.",
-      "tags": [
-        "1973",
-        "Gibbard"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "mapping-and-interpreting-cultural-differences-around-the-wor",
-      "title": "Mapping and interpreting cultural differences around the world",
-      "url": "https://www.researchgate.net/publication/265596552",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Inglehart, Welzel",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Inglehart and Welzel map global cultural variation along two dimensions — traditional vs. secular-rational values and survival vs. self-expression values — using World Values Survey data to show systematic cross-national patterns in human belief systems.",
-      "tags": [
-        "2004",
-        "Schwartz"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
-      ]
-    },
-    {
-      "id": "mental-representations-of-social-values",
-      "title": "Mental representations of social values.",
-      "url": "https://psycnet.apa.org/record/2012-14612-001",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Maio",
-      "org": "University of Bath",
-      "code": "",
-      "project": "",
-      "summary": "Reviews the psychological functioning of social values by conceptualizing them as mental representations operating at system, abstract, and instantiation levels, clarifying how values influence attitudes and behavior.",
-      "tags": [
-        "2010",
-        "Maio"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "modernization-and-postmodernization-cultural-economic-and-po",
-      "title": "Modernization and Postmodernization: Cultural, Economic, and Political Change in 43 Societies",
-      "url": "https://www.jstor.org/stable/j.ctv10vm2ns",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Inglehart",
-      "org": "University of Michigan",
-      "code": "",
-      "project": "",
-      "summary": "Argues using World Values Survey data from 43 societies that economic development, cultural change, and political change co-occur in predictable patterns, tracing a shift from modern to postmodern values as societies industrialize and then advance further.",
-      "tags": [
-        "1997",
-        "Inglehart"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
-      ]
-    },
-    {
-      "id": "modernization-cultural-change-and-democracy",
-      "title": "Modernization, Cultural Change, and Democracy",
-      "url": "https://www.researchgate.net/publication/230557603",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Inglehart, Welzel",
-      "org": "University of Michigan",
-      "code": "",
-      "project": "",
-      "summary": "Presents a revised modernization theory showing that socioeconomic development systematically shifts populations from survival to self-expression values, and that this cultural change is a key driver of democratization, tested across 85% of the world's population via the World Values Survey.",
-      "tags": [
-        "2005",
-        "Inglehart"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Cultural and Cross-Cultural Values"
-      ]
-    },
-    {
-      "id": "moral-foundations-theory-the-pragmatic-validity-of-moral-plu",
-      "title": "Moral Foundations Theory: The Pragmatic Validity of Moral Pluralism",
-      "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=2184440",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Graham, Haidt, Koleva et al.",
-      "org": "University of Southern California",
-      "code": "",
-      "project": "",
-      "summary": "Presents and defends Moral Foundations Theory (MFT), arguing that human moral psychology is built on multiple innate foundations shaped by culture, and that this moral pluralism produces pragmatically valid and empirically productive research across political and social psychology.",
-      "tags": [
-        "2013",
-        "MFT"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Moral Values and Moral Foundations"
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     },
     {
@@ -7980,144 +10894,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
-      ]
-    },
-    {
-      "id": "on-the-rationale-of-group-decision-making",
-      "title": "On the Rationale of Group Decision-making",
-      "url": "https://www.jstor.org/stable/1825026",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Black",
-      "org": "University of Glasgow",
-      "code": "",
-      "project": "",
-      "summary": "Duncan Black's 1948 foundational paper introduces the median voter theorem and single-peaked preferences to show how majority voting can yield consistent collective decisions when individual preferences are suitably structured.",
-      "tags": [
-        "1948",
-        "Black"
       ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "2510.20020",
-      "title": "Optimized Distortion in Linear Social Choice",
-      "url": "https://arxiv.org/abs/2510.20020",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "2025",
-        "Ge et al."
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "refining-the-theory-of-basic-individual-values",
-      "title": "Refining the theory of basic individual values",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/22823292/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schwartz et al.",
-      "org": "Hebrew University of Jerusalem",
-      "code": "",
-      "project": "",
-      "summary": "Schwartz et al. refine the classic theory of basic human values by expanding the original 10-value model to 19 more finely differentiated values, validating the updated circular motivational continuum across 15 samples from 10 countries.",
-      "tags": [
-        "2012",
-        "Schwartz"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "2410.23953",
-      "title": "Representative Social Choice: From Learning Theory to AI Alignment",
-      "url": "https://arxiv.org/abs/2410.23953",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "2024",
-        "Qiu"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "social-choice-and-individual-values",
-      "title": "Social Choice and Individual Values",
-      "url": "https://www.jstor.org/stable/j.ctt1nqb90",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Arrow",
-      "org": "Cowles Foundation / Yale University",
-      "code": "",
-      "project": "",
-      "summary": "Kenneth Arrow's landmark monograph proves the impossibility theorem: no method of aggregating individual preference orderings into a social choice can simultaneously satisfy a minimal set of fairness conditions (Pareto, independence of irrelevant alternatives, non-dictatorship) when there are three or more alternatives.",
-      "tags": [
-        "1951",
-        "Arrow"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "social-choice-theory-in-stanford-encyclopedia-of-philosophy",
-      "title": "Social Choice Theory (in Stanford Encyclopedia of Philosophy)",
-      "url": "https://plato.stanford.edu/entries/social-choice/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "List",
-      "org": "London School of Economics",
-      "code": "",
-      "project": "",
-      "summary": "Christian List's Stanford Encyclopedia of Philosophy entry surveys social choice theory — from Condorcet and Arrow's impossibility results to escape routes via restricted domains, interpersonal welfare comparisons, and judgment aggregation — as a framework for collective decision-making.",
-      "tags": [
-        "2022",
-        "List"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     },
     {
@@ -8140,236 +10922,12 @@
       ],
       "subcategories": [
         "Github Repos"
-      ]
-    },
-    {
-      "id": "strategy-proofness-and-arrow-s-conditions",
-      "title": "Strategy-proofness and Arrow's Conditions",
-      "url": "https://www.sciencedirect.com/science/article/pii/0022053175900502",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Satterthwaite",
-      "org": "Northwestern University",
-      "code": "",
-      "project": "",
-      "summary": "Satterthwaite proves that any strategy-proof voting procedure over three or more alternatives must be dictatorial, establishing a formal correspondence between strategy-proofness in voting and Arrow's conditions for social welfare functions.",
-      "tags": [
-        "1975",
-        "Satterthwaite"
       ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "the-impossibility-of-a-paretian-liberal",
-      "title": "The Impossibility of a Paretian Liberal",
-      "url": "https://www.jstor.org/stable/1829633",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Sen",
-      "org": "Harvard University",
-      "code": "",
-      "project": "",
-      "summary": "Sen demonstrates a fundamental impossibility: no social choice rule can simultaneously satisfy even a minimal condition of individual liberty (liberalism) and the Pareto principle, showing a deep tension between freedom and welfare-based social choice.",
-      "tags": [
-        "1970",
-        "Sen"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Social Choice"
-      ]
-    },
-    {
-      "id": "the-morality-of-freedom",
-      "title": "The Morality of Freedom",
-      "url": "https://academic.oup.com/book/9926",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Raz",
-      "org": "University of Oxford",
-      "code": "",
-      "project": "",
-      "summary": "Raz's influential book argues that personal autonomy is the core of liberal morality and that the state has a duty to promote conditions for autonomous living, examining authority, rights, equality, and value pluralism in a comprehensive theory of political morality.",
-      "tags": [
-        "1988",
-        "Raz"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "the-morality-of-pluralism",
-      "title": "The Morality of Pluralism",
-      "url": "https://www.jstor.org/stable/j.ctt7smh7",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Kekes",
-      "org": "SUNY Albany",
-      "code": "",
-      "project": "",
-      "summary": "Kekes defends ethical pluralism — the view that there are many genuinely valid but irreducibly diverse systems of values — against both moral dogmatism and relativism, arguing this provides a better foundation for understanding good lives and political morality.",
-      "tags": [
-        "1993",
-        "Kekes"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "the-morals-of-modernity",
-      "title": "The Morals of Modernity",
-      "url": "https://www.cambridge.org/core/books/morals-of-modernity/2D52EFBB271F119438B8B4DA753079D3",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Larmore",
-      "org": "Columbia University",
-      "code": "",
-      "project": "",
-      "summary": "Larmore examines how modern moral philosophy should be shaped by the conditions of modernity, critiquing attempts to revive ancient virtue ethics and developing foundations for political liberalism that rest on moral pluralism and the limits of reason.",
-      "tags": [
-        "1998",
-        "Larmore"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "the-nature-of-human-values",
-      "title": "The nature of human values.",
-      "url": "https://psycnet.apa.org/record/2011-15663-000",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Rokeach",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Milton Rokeach's foundational 1973 book proposes that a small set of terminal and instrumental values serve as internal reference points guiding attitudes and behavior, and introduces the Rokeach Value Survey to measure their relative rankings.",
-      "tags": [
-        "1973",
-        "Rokeach"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "the-right-and-the-good",
-      "title": "The Right and the Good",
-      "url": "https://academic.oup.com/book/27608",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Ross",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "W.D. Ross's 1930 classic in analytic ethics develops a pluralist deontological theory of prima facie duties, arguing that rightness cannot be reduced to promoting goodness and that multiple irreducible moral obligations coexist.",
-      "tags": [
-        "1930",
-        "Ross"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "the-righteous-mind",
-      "title": "The Righteous Mind",
-      "url": "https://righteousmind.com/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Haidt",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Jonathan Haidt's book argues that moral judgments are primarily driven by intuition rather than reasoning, and that differing moral foundations — across care, fairness, loyalty, authority, and purity — explain political and religious divisions.",
-      "tags": [
-        "2012",
-        "MFT"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Moral Values and Moral Foundations"
-      ]
-    },
-    {
-      "id": "the-theory-of-communicative-action",
-      "title": "The Theory of Communicative Action",
-      "url": "https://philpapers.org/rec/HABTTO",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Habermas",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Jürgen Habermas's 1984 two-volume work develops a theory of communicative rationality, arguing that social coordination and modernity are best understood through the intersubjective structure of communicative action rather than purely instrumental reason.",
-      "tags": [
-        "1981",
-        "Habermas"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Political, Civic Values and Human Rights"
-      ]
-    },
-    {
-      "id": "the-theory-of-dyadic-morality-reinventing-moral-judgment-by-",
-      "title": "The theory of dyadic morality: Reinventing moral judgment by redefining harm.",
-      "url": "https://psycnet.apa.org/record/2018-02142-002",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schein, Gray",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Schein and Gray propose the Theory of Dyadic Morality, which redefines harm as an intuitively perceived continuum involving an agent causing damage to a patient, and argues this dyadic structure underlies moral condemnation and explains phenomena like moral acquisition and polarization.",
-      "tags": [
-        "2018",
-        "TDM"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Moral Values and Moral Foundations"
+      "paths": [
+        {
+          "category": "Surveys & Resources",
+          "subcategory": "Github Repos"
+        }
       ]
     },
     {
@@ -8384,106 +10942,18 @@
       "code": "https://github.com/alexc-l/DEF-Survey-Sim",
       "project": "",
       "summary": "Proposes a diversity-enhancement framework with a memory simulation mechanism to more realistically evaluate how well LLMs align with cultural values by simulating sociological survey responses; reveals divergence and preference biases across models in US and Chinese contexts.",
-      "tags": [
-        "`2025`"
-      ],
+      "tags": [],
       "categories": [
         "Pluralistic Alignment"
       ],
       "subcategories": [
         "Multicultural Alignment — Methods: Training, Steering & Adaptation"
-      ]
-    },
-    {
-      "id": "two-concepts-of-liberty",
-      "title": "Two Concepts of Liberty",
-      "url": "https://academic.oup.com/book/7968/chapter-abstract/153281672",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Berlin",
-      "org": "University of Oxford",
-      "code": "",
-      "project": "",
-      "summary": "Isaiah Berlin's landmark 1958 Oxford lecture distinguishes negative liberty (freedom from interference) from positive liberty (self-mastery), arguing that conflating the two enables authoritarian justifications for coercion and that irreducible value pluralism is central to political philosophy.",
-      "tags": [
-        "1958",
-        "Berlin"
       ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
-      ]
-    },
-    {
-      "id": "universals-in-the-content-and-structure-of-values-theoretica",
-      "title": "Universals in the content and structure of values: Theoretical advances and empirical tests in 20 countries.",
-      "url": "https://psycnet.apa.org/record/2003-00370-001",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Schwartz",
-      "org": "Hebrew University of Jerusalem",
-      "code": "",
-      "project": "",
-      "summary": "Schwartz's foundational 1992 theory identifies ten motivationally distinct universal value types and maps their structural relations, validated with empirical data across 20 countries.",
-      "tags": [
-        "1992",
-        "Schwartz"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "value-instantiations-the-missing-link-between-values-and-beh",
-      "title": "Value Instantiations: The Missing Link Between Values and Behavior?",
-      "url": "https://link.springer.com/chapter/10.1007/978-3-319-56352-7_8",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "2017",
-        "Hanel"
-      ],
-      "categories": [
-        "Value Theory"
-      ],
-      "subcategories": [
-        "Basic Human Values"
-      ]
-    },
-    {
-      "id": "value-pluralism-in-stanford-encyclopedia-of-philosophy",
-      "title": "Value Pluralism (in Stanford Encyclopedia of Philosophy)",
-      "url": "https://plato.stanford.edu/entries/value-pluralism/",
-      "year": "",
-      "pubKey": 0,
-      "venue": "",
-      "authors": "Mason",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "Stanford Encyclopedia of Philosophy entry by Elinor Mason surveying value pluralism — the view that there are multiple irreducible moral values — and the challenges this poses for rational choice between incommensurable values.",
-      "tags": [
-        "2023",
-        "Mason"
-      ],
-      "categories": [
-        "Pluralistic Alignment"
-      ],
-      "subcategories": [
-        "Theoretical Foundations — Value Pluralism"
+      "paths": [
+        {
+          "category": "Pluralistic Alignment",
+          "subcategory": "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+        }
       ]
     },
     {
@@ -8506,6 +10976,12 @@
       ],
       "subcategories": [
         "Survey Datasets"
+      ],
+      "paths": [
+        {
+          "category": "Datasets & Benchmarks",
+          "subcategory": "Survey Datasets"
+        }
       ]
     }
   ]
