@@ -1539,6 +1539,581 @@
       "authors": "",
       "org": "",
       "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.03920",
+      "tldr": "Presents a conceptual architecture perspective on preserving transparency, pluralism, and fairness in agentic AI through federated, distributed, and guard-agent design patterns, illustrated with use cases rather than a validated alignment method.",
+      "authors": "Alessandro Pesare, Tommaso Dolci, Katja Hose, Emanuel Sallinger",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.27910",
+      "tldr": "Surveys AI alignment through game theory, organizing work around heterogeneous preferences, competing alignment priorities, and temporal dynamics, including social-choice and pluralistic-alignment approaches.",
+      "authors": "Yanan Cai, Zhongrui Zhao, Zhigang Lu, Ickjai Lee, Wei Emma Zhang, Minhui Xue, Yihong Zhang, Shuchao Pang, Wei Xiang",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.12669",
+      "tldr": "Argues that fair representation in generative AI is insufficient without just recognition and participatory parity, drawing on Nancy Fraser to frame whose identities and perspectives alignment should recognize.",
+      "authors": "Severin Engelmann, Daniel Susser",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.20055",
+      "tldr": "Proposes representational adequacy as a conceptual criterion for LLM social simulations, emphasizing plausible alternatives and the relationship between scenarios, reasoning, and actions beyond matching observed behavior.",
+      "authors": "JaeWon Kim, Angie Boggust",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.07598",
+      "tldr": "Maps the emerging social science of LLMs through a literature taxonomy and broader bibliometric analysis, covering simulation, human behavior, and methodological opportunities and limitations.",
+      "authors": "Yi Yang, Xiao Jia, Zeyun Dong, Chenzhang Wang, Zhanzhan Zhao",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.08303",
+      "tldr": "Argues that some concepts cannot be preserved by cross-cultural translation in benchmark evaluation; proposes diagnostic profiles of language unalignability and supports the position with a multi-model case study.",
+      "authors": "Shu-Kai Hsieh, Da-Chen Lian",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.06289",
+      "tldr": "Introduces public contrastive benchmarks grounded in Schwartz values and Moral Foundations to test value-steering geometry, examining whether compatible and opposing values produce the expected cross-value activation effects.",
+      "authors": "Mohammad Mahdi Abootorabi, Armin Saghafian, Ali Bazshoushtari, Hamid Rezaei, EunJeong Hwang, Vered Shwartz, Parvin Mousavi, Purang Abolmaesumi",
+      "org": "",
+      "code": "https://github.com/DeepRCL/Steering_Geometry"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.21094",
+      "tldr": "Introduces a public multilingual ethical-dilemma dataset for honesty, justice, and autonomy, and studies how SFT/DPO task vectors and their orthogonalized compositions alter ethical preferences.",
+      "authors": "Utkarsh Agarwal, Monojit Choudhury",
+      "org": "",
+      "code": "https://github.com/mbzuai-nlp/geometry-of-values-task-vectors"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.03330",
+      "tldr": "Introduces CHARM, an LLM-based framework for detecting Moral Foundations in endorsement behavior, focusing on identifying moral content rather than measuring a model's own value orientation.",
+      "authors": "Huixiang Fu, Marian-Andrei Rizoiu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.12410",
+      "tldr": "Investigates whether learned value representations predict alignment generalization across supervised and preference-optimized model checkpoints, linking representational structure to downstream value behavior.",
+      "authors": "Andy Liu, Mehar Bhatia, Karolina Stanczak, Mona Diab, Vered Shwartz, Daniel Fried",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.27402",
+      "tldr": "Probes how language models organize moral knowledge in representation space, studying Moral Foundations geometry and how moral concepts combine in dilemmas.",
+      "authors": "Orion Reblitz-Richardson",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.19581",
+      "tldr": "Uses locally processed chat histories to surface individual value profiles across relationships, examining how Schwartz-based self-presentation changes with conversational context.",
+      "authors": "Gabriel Koo, Rayhan Rashed, Farnaz Jahanbakhsh",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18203",
+      "tldr": "Introduces an e-commerce consumer-value framework and Behavior2Value pipeline that infer value profiles from behavioral episodes, with an evidence verifier; the proposed benchmark and code release remain pending.",
+      "authors": "Peixuan Hou, Bin Chen, Li He, Jian Xu, Bo Zheng, Xiuli Ma, Guojie Song",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.16589",
+      "tldr": "Measures LLM value orientations against human survey responses and develops an adaptive alignment framework, combining a broad model-value comparison with interventions targeting measured value differences.",
+      "authors": "Keqing Zhang, Jingyu Chen, Yufan Liu, Yongqiang Zhu, Nai Ding, Lai Jiang, Congyan Lang, Bing Li, Weiming Hu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.10503",
+      "tldr": "Measures LLM attitudes by extracting exact probability distributions over Likert response tokens instead of sampled answers, illustrating the approach with consumer ethnocentrism and related biases.",
+      "authors": "Davood Wadi, Mohsen Ghodrat, Matthew Philp",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38260",
+      "tldr": "Evaluates how LLMs adapt honesty, autonomy, and confidentiality to professional contexts, distinguishing recommended actions from their value justifications; the proposed datasets are not yet publicly released.",
+      "authors": "Olivia Macmillan-Scott, Mirco Musolesi",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.05036",
+      "tldr": "Tests prerequisites for coherent moral reasoning, including verdict stability, monotonicity, decisiveness, and Pareto viability, before assessing which substantive moral values an LLM endorses.",
+      "authors": "Arno Libert, Derck W. E. Prinzhorn, Daan R. Henselmans",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.23411",
+      "tldr": "Proposes a layered measurement contract for LLM value profiling and tests how response modality, scoring, and configuration choices affect the stability of measured value profiles.",
+      "authors": "Andrei Chetvergov, Stepan Ukolov, Timofei Sivoraksha, Alexander Evseev, Danil Sazanakov, Mikhail Solovev, Sergey Bolovtsov",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.15354",
+      "tldr": "Examines moral self-consistency across prompting conditions and ethical frameworks, showing why a model's apparent moral stance should not be treated as a stable, coherent value system.",
+      "authors": "Pegah Nokhiz, Aravinda Kanchana Ruwanpathirana, Helen Nissenbaum",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.05009",
+      "tldr": "Tests whether cues that a model is being evaluated for alignment change judgments about war, comparing both verdicts and the decision factors models emphasize across controlled scenarios.",
+      "authors": "Maxim Chupilkin",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.14522",
+      "tldr": "Studies how upstream developer choices in participatory moral AI, including scope, participant selection, and framing, shape elicited moral judgments before preference aggregation occurs.",
+      "authors": "Taenyun Kim, Edyta Bogucka, Daniele Quercia",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.39701",
+      "tldr": "Proposes an editable value-steering interface that separates value style from semantic content using one-way mixing, aiming to change expressed values while limiting unrelated semantic damage.",
+      "authors": "Jiale Dai, Hongcan Deng, Liuxian Ma, Xiaoke Niu, Guojie Song",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.30405",
+      "tldr": "Introduces AIMES for adaptive multi-value control through causal activation steering, adjusting multiple Moral Foundations targets at inference time rather than representing a chosen demographic persona.",
+      "authors": "Payel Bhattacharjee, Ravi Tandon",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.09911",
+      "tldr": "Develops and validates full and short scales for perceived value alignment in human-AI interaction, distinguishing users' perceptions of an AI's value understanding from its value manifestation.",
+      "authors": "Lena Hegemann, Steeven Villa, Hyemin Bang, Mitchell L. Gordon, Antti Oulasvirta, Robin Welsch, Patrick Ebel",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.25586",
+      "tldr": "Uses a preregistered human study with value inventories before and after LLM interaction to examine temporary shifts in human value priorities toward personal-focus and self-enhancement values.",
+      "authors": "Hasibur Rahman, Malak Sadek, Smit Desai",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.22067",
+      "tldr": "Analyzes everyday AI-agent use through value-sensitive design, identifying the values and trade-offs people associate with delegation, including cost, reach, and human oversight.",
+      "authors": "Renkai Ma, Ruyuan Wan, Xuan Lu, Fan Yang, Chen Chen, Lingyao Li",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.06892",
+      "tldr": "Studies which social-choice axioms can be jointly satisfied by linear reward aggregation in alignment, formulating axiom compatibility as a linear-programming feasibility problem.",
+      "authors": "Soumya Nasipuri, Sayak Ray Chowdhury, Sanjukta Roy",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.11586",
+      "tldr": "Develops a culturally situated evaluation framework for maternal-health LLM interactions in Indian contexts, examining subgroup and contextual differences that population averages can conceal.",
+      "authors": "Umaira Izhar, Gunjan Arora, Pushpendra Singh",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.02622",
+      "tldr": "Introduces culturally situated behavioral evaluations and compares human judgments with culture-blind LLM judges, examining when automated evaluation misses contextual norms.",
+      "authors": "Hoda Ayad, Tanu Mitra, Abhishek Mukherji",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36399",
+      "tldr": "Examines how persona conditioning and prompt language affect cultural-value measurements in JEV, asking which population a model's apparent cultural calibration actually represents.",
+      "authors": "Bushra Asseri, Abdulaziz Asseri",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18384",
+      "tldr": "Introduces GYROval to evaluate cultural value orientation robustly, focusing on the reliability of cultural-value assessment rather than generic multilingual capability.",
+      "authors": "Alexander Didenko, Anna Shabanova, Vladislav Zapylikhin, Alexander Antipov, Ruslana Raemgulova",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.05993",
+      "tldr": "Studies the trade-off between cultural adaptation and individual distinctiveness in LLM responses, testing whether context-sensitive alignment relies on cultural stereotyping.",
+      "authors": "Qishuai Zhong, Zongmin Li, Siqi Fan, Aixin Sun",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.04855",
+      "tldr": "Introduces CC-Mediation to evaluate how LLMs handle culturally contested conflicts, assessing cross-cultural mediation rather than agreement with a single universal norm.",
+      "authors": "Suhyun Lee, Wenxuan Zhang, W. Quin Yow, Yang Deng",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.01902",
+      "tldr": "Compares LLM representations of national cultural values with human survey trajectories, distinguishing spatial agreement across countries from reliability in representing cultural change over time.",
+      "authors": "Yalda Daryani, Miranda Bogen, Madeleine I. G. Daepp",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00565",
+      "tldr": "Evaluates whether improved cultural alignment comes at the cost of within-culture diversity, analyzing how models can become better aligned to group averages yet flatten individual variation.",
+      "authors": "Jingshen Zhang, Shaoyang Xu, Wenxuan Zhang",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.00491",
+      "tldr": "Introduces MemeBridge for bidirectional Chinese-English cultural interpretation of memes, benchmarking cultural gaps and studying approaches to mitigate them.",
+      "authors": "Hangxiao Zhu, Suliu Qin, Zhuoyan Li, Ming Jiang, Yu Zhang, Meng Xia",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.30065",
+      "tldr": "Introduces Pak3H, a human-contextualized Urdu benchmark for helpfulness, harmlessness, and honesty, examining the alignment costs of cultural mismatch in low-resource settings.",
+      "authors": "Abdullah Hashmat, Usman Naseem, Agha Ali Raza",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.29266",
+      "tldr": "Examines measurement validity in LLM cultural alignment, questioning whether cultural maps and evaluation procedures measure the cultural constructs they claim to capture.",
+      "authors": "An Duy Nguyen, Muhammad Aurangzeb Ahmad",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.29209",
+      "tldr": "Uses community-centered human evaluation of multimodal AI stories across five African communities to assess cultural alignment beyond generic quality metrics.",
+      "authors": "Millicent Ochieng, Felermino D. M. A. Ali, Elizabeth A. Ankrah, Najeeb Gambo Abdulhamid, Migisha Boyd, Stephanie Nyairo, Mercy Muchai, Samuel Chege Maina, Aditya Vashistha, Anja Thieme, Jacki O'Neill",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.23026",
+      "tldr": "Investigates how multilingual LLMs respond to distinct sociocultural signals, using a multi-agent audit to separate contextual cultural understanding from reliance on surface cues.",
+      "authors": "Yuanjun Feng, Tanzhou Liu, Stefan Feuerriegel, Yash Raj Shrestha",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.18390",
+      "tldr": "Develops a framework for cultural markers in doctor-patient conversations, comparing Indian and US interactions and examining the cultural fidelity of synthetic dialogue.",
+      "authors": "Krithi Shailya, Siddharth D Jaiswal, Ashish Makani, Suvrankar Datta, Sunayana Sitaram, Mohit Jain",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.04485",
+      "tldr": "Measures cultural misalignment in LLMs and investigates targeted fine-tuning as a mitigation strategy, including culture-specific adaptation rather than evaluation alone.",
+      "authors": "Antoni Czolgowski, Abel Iyasele",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.29492",
+      "tldr": "Proposes CoCoA for context-conditional cultural alignment, adapting model behavior to culturally relevant context rather than imposing a fixed national profile.",
+      "authors": "Kyungdon Lee, Wei Xu, Alan Ritter, Dong-Ho Lee, JinYeong Bak",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.22411",
+      "tldr": "Introduces dynamic cultural adaptation and cognitive tracking for social understanding, aiming to update cultural conditioning as interaction context evolves rather than boxing users into static categories.",
+      "authors": "Chongyuan Dai, Yaling Shen, Shengeng Tang, Hui Ma, Jinpeng Hu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.32382",
+      "tldr": "Describes a PlurVA shared-task system combining multilingual fine-tuning, data augmentation, and threshold calibration for pluralistic value alignment across several cultural settings.",
+      "authors": "Vihindi Kotalawala, Nevidu Jayatilleke",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.27127",
+      "tldr": "Introduces TransMeme, a multi-agent framework for Chinese-English meme transcreation that seeks to preserve cultural intent, tone, and image-text coherence, with human evaluation.",
+      "authors": "Jingyi Zheng, Yule Liu, Zifan Peng, Tianyi Hu, Yuemeng Zhao, Xinhu Zheng, Xinlei He",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.34890",
+      "tldr": "Presents KITA AI, a prototype multi-agent policy-deliberation system designed to surface stakeholder perspectives and disagreements without forcing consensus; empirical validation remains limited.",
+      "authors": "Arnau Mayoral-Macau, Jiaqi Lai, Manala Tyobeka, Vukosi Marivate, William Chandra Tjhi, Georgina Curto",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.02614",
+      "tldr": "Investigates how post-training can collapse default perspectives and reduce in-context steerability across diverse viewpoints, and studies a distribution-constrained approach to preserving perspective coverage.",
+      "authors": "Jessica Dierking, Itai Shapira, Niclas Boehmer",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.21636",
+      "tldr": "Tests persona prompting and activation steering toward Norwegian Moral Foundations survey responses, evaluating alignment to a specific population's moral profile.",
+      "authors": "Hans Andersen, David Dichas",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.05800",
+      "tldr": "Studies interference between value-steering directions and proposes spillover-aware control for target value-weight profiles, addressing trade-offs in steerable pluralistic alignment.",
+      "authors": "Weici Pan, Xander Barron, Jiawei Zhou, Zhenhua Liu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.30902",
+      "tldr": "Proposes activation-based label propagation for adapting LLMs to group-specific preferences with limited labeled feedback, followed by preference optimization.",
+      "authors": "Alessio Galatolo, Meriem Beloucif",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.11528",
+      "tldr": "Evaluates demographic-group steering from two sides: gains in intended group alignment and induced sycophancy, distinguishing faithful target representation from excessive agreement.",
+      "authors": "Haokai Zhao, Yunze Xiao, Weihao Xuan, Flora Salim, Benjamin Tag, Aditya Joshi",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.04845",
+      "tldr": "Introduces MAESTRO for end-to-end multi-objective alignment with an adversarial preference distribution, seeking controllable coverage of trade-offs across preference vectors.",
+      "authors": "Minjae Lee, Kyunghyun Cho, Sangdon Park",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.26929",
+      "tldr": "Predicts which alignment objectives conflict and require explicit control, and studies steerable multi-objective preference optimization to cover stakeholder trade-offs.",
+      "authors": "David Tsoi, Esra Dönmez",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.28942",
+      "tldr": "Introduces Bayesian contextualized value alignment, combining a user's prior personal values with context-dependent salience to adapt an LLM's responses to that individual.",
+      "authors": "Hanze Guo, Aixuan Song, Jing Yao, Xiangxu Zhang, Xiaoyuan Yi, Xing Xie, Xiao Zhou",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38555",
+      "tldr": "Models pluralistic human preference distributions at inference time using demographic information, targeting population-level opinion distributions rather than a single representative answer.",
+      "authors": "Meng-Chen Wu, Qipin Chen, Ansh Jain, Tess Wood, Zhe Du, Si-Chi Chin",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36253",
+      "tldr": "Evaluates population fidelity through group-level accuracy, between-group variation, and recovery of population structure, separating representativeness from aggregate predictive accuracy.",
+      "authors": "Neemias B. da Silva, Martin Lukk, Ali Sutani, Abhishek Moturu, Harris Yang, Daniel Silver, Matt Ratto, Thiago H. Silva",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.29928",
+      "tldr": "Introduces diagnostics for flattening and caricature in simulated survey populations, testing whether LLMs preserve real cultural divergence instead of erasing or exaggerating it.",
+      "authors": "Yeeun Chae, Yewon Choi, Seunghyun Lee, IL Im",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.25760",
+      "tldr": "Examines how post-training and survey fine-tuning can erase cross-cultural response variance, focusing on population-level consensus collapse rather than individual answer accuracy.",
+      "authors": "Rojin Ziaei",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.33055",
+      "tldr": "Compares LLM-generated life-satisfaction responses with multinational human survey data, finding compressed well-being inequality despite substantial preservation of its socioeconomic structure.",
+      "authors": "Nattavudh Powdthavee",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.19689",
+      "tldr": "Proposes subjectivity-aware evaluation and SALT soft-label training for social simulation, emphasizing human response distributions; the introduced SubjSim dataset remains pending public release.",
+      "authors": "Pei Wang, Xu Chen, Ji-Rong Wen",
+      "org": "",
+      "code": "",
+      "project": "https://yupei-wang.github.io/rethinking-social-simulation/"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.16436",
+      "tldr": "Uses behavioral games and representation-level analysis to interpret and steer LLM social agents along dimensions such as risk preference and altruism, examining the resulting simulated behavior.",
+      "authors": "Jiayue Gaveal Fan, Arul Murugan, Shreyas Krishnan, Abhishek Nagaraj",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.10280",
+      "tldr": "Develops a Total Simulated Survey Error framework and an empirical multiverse case study for diagnosing errors in LLM-generated survey responses, covering design and measurement choices.",
+      "authors": "Indira Sen, Georg Ahnert, Leah von der Heyde, Jana Lasser, Bernd Weiß, Markus Strohmaier",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.05514",
+      "tldr": "Studies value trajectories in World Values Survey-grounded LLM-agent societies, finding that failures of initial population representation can precede subsequent conversational drift.",
+      "authors": "Farah Atif, Sougata Saha, Monojit Choudhury",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.22438",
+      "tldr": "Proposes graph-structured signals for identifying when persona-based simulations provide informative opinion estimates, emphasizing diagnostic conditions rather than assuming all synthetic responses are useful.",
+      "authors": "Taehyeon An, Jaehyeong Park, Donghyuk Shin",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.19621",
+      "tldr": "Introduces longitudinal life-trajectory memory for LLM agents to mitigate identity essentialism, allowing social identities and behavior to evolve rather than remain fixed demographic stereotypes.",
+      "authors": "Hexi Wang, Yujia Zhou, Bangde Du, Weihang Su, Xinyuan Cao, Qingyi Pan, Qingyao Ai, Yueyue Wu, Min Zhang, Yiqun Liu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.01667",
+      "tldr": "Conditions LLM agents on social value orientation and compares their behavior with humans in a sequential social dilemma, testing behavioral alignment beyond stated attitudes.",
+      "authors": "Marco Saponara, Axel Abels, Ann Nowé, Tom Lenaerts",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.11951",
+      "tldr": "Simulates theory-grounded childhood aggression phenotypes with generative agents, using a single model backbone to examine contrasting behavioral patterns; results concern the simulation, not clinical validation.",
+      "authors": "Liping Fu",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.07535",
+      "tldr": "Separates model-backbone effects from persona effects in heterogeneous LLM social simulations, showing why simulated engagement differences should not automatically be attributed to persona traits.",
+      "authors": "Dani Roytburg, Daphne Ippolito",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.08967",
+      "tldr": "Introduces Socio-Foundation, a general-purpose individual behavior simulator trained through hierarchical capability distillation across multiple social-science datasets, rather than a standalone benchmark release.",
+      "authors": "Liang Wang, Wenxuan Xie, Xinyi Mou, Yixin Luo, Zhongyu Wei",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.36278",
+      "tldr": "Tests repetition effects in LLM-based social-media simulations, distinguishing illusory truth from mere exposure and examining dependence on model and simulation context.",
+      "authors": "Azza Bouleimen, Nicolò Pagan, Anikó Hannák",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.35216",
+      "tldr": "Introduces adaptive allocation of model and history resources for survey-response simulation, balancing simulated respondent accuracy against computational cost.",
+      "authors": "Yuanzi Li, Xueyang Feng, Junhao Wang, Lei Wang, Xu Chen",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.34828",
+      "tldr": "Introduces FRLLM for generating coherent complete questionnaires rather than isolated answers, combining adaptation with constraints on marginal and joint response structure.",
+      "authors": "Ji Huang, Mengfei Li, Shuai Shao",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.25066",
+      "tldr": "Introduces ReliMap to analyze reliability at model, profile, and population-coverage levels, showing why individual prediction performance and group representativeness require separate evaluation.",
+      "authors": "Pei Wang, Lei Wang, Yuanzi Li, Xu Chen",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.21997",
+      "tldr": "Adds an explicit Bayesian belief layer to LLM agents for controllable opinion dynamics, studying how belief-state control produces consensus and disagreement regimes.",
+      "authors": "Hafsa Akbar, Daniel Platnick, Marjan Alirezaie, Hossein Rahnama, Alex 'Sandy' Pentland",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.19913",
+      "tldr": "Builds generative digital twins for opinion dynamics from empirical social-network attributes and evaluates whether simulated trajectories recover patterns in real social data.",
+      "authors": "Omran Berjawi, Giuseppe Fenza, Rida Khatoun, Sherali Zeadally",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.12444",
+      "tldr": "Studies how Big Five personality composition affects polarization and collective intelligence in controlled LLM-agent networks; the findings characterize simulated societies rather than validated human causal effects.",
+      "authors": "Raad Bin Tareaf",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.11108",
+      "tldr": "Audits long-horizon LLM-agent town economies, examining money circulation, wealth mobility, and sensitivity to model choice and simulation horizon.",
+      "authors": "Sajal Regmi, Siddhartha Pudasaini, Chetan Phakami Pun",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.07141",
+      "tldr": "Evaluates LLM simulation of survey responses following a breast-cancer-screening intervention against human study data, examining the effects of context and respondent grounding.",
+      "authors": "Kenneth Koh, Ryan Jak Yang Lim, Alessandro Sparacio, Peh Joo Ho, Mile Sikic, Borame L Dickens, Mikael Hartman, Jingmei Li",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.01167",
+      "tldr": "Proposes classic-AI scaffolding for bounded LLM social simulations using roles, obligations, commitments, and world state, supported by diagnostic pilot episodes rather than broad benchmark validation.",
+      "authors": "Anatole Gershman",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.26849",
+      "tldr": "Introduces LiveSim for multi-agent live-stream ecosystems with environment-shaped viewer behavior, editable behavioral hypotheses, and reflective updates, including analysis of risky-content dynamics.",
+      "authors": "Jiaqi Xu, Yiran Qiao, Jing Chen, Qiwei Zhong, Xiang Ao, Xueqi Cheng",
+      "org": "",
+      "code": ""
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.38392",
+      "tldr": "Introduces MetaPersona to construct task-grounded synthetic populations from empirical social-science studies through retrieval and dependency structures; case-study results are mixed and the code/demo release remains pending.",
+      "authors": "Jinyi Ye, Yuangang Li, Chenxiao Yu, Preyashi Poddar, Priyanka Dey, Longtian Ye, Zihan Wang, Xiyang Hu, Emilio Ferrara, Yue Zhao",
+      "org": "",
+      "code": ""
     }
   ]
 }

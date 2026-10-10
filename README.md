@@ -286,6 +286,7 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Value-Preserving Architectures for Agentic AI Systems](https://arxiv.org/abs/2609.03920) | `2026.09` | ![venue](https://img.shields.io/badge/ASE_AgenticDev_Workshop-26-6B7280?style=flat-square) |
 | [Toward a Theory of Value in AI Alignment](https://arxiv.org/abs/2608.10327) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Decoding Alignment: A Critical Survey of LLM Development Initiatives through Value-setting and Data-centric Lens](https://arxiv.org/abs/2508.16982) | `2025.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [A Survey on Human-Centric LLMs](https://arxiv.org/abs/2411.14491) | `2024.11` |    ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -319,6 +320,8 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [AI Alignment through a Game-theoretic Lens: A Survey](https://arxiv.org/abs/2608.27910) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
+| [From Fair Representation to Just Recognition in Generative AI](https://arxiv.org/abs/2608.12669) | `2026.08` | ![venue](https://img.shields.io/badge/AIES-26-EA580C?style=flat-square) |
 | [AI Alignment From Social Choice Perspectives](https://arxiv.org/abs/2606.21550) | `2026.06` | ![venue](https://img.shields.io/badge/ACM_SIGecom-26-6B7280?style=flat-square) |
 | [Large Language Models Should Learn Personalized Rather Than Aggregated Human Preferences](https://arxiv.org/abs/2606.07629) | `2026.06` | ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [LLM Alignment should go beyond Harmlessness–Helpfulness and incorporate Human Agency](https://link.springer.com/article/10.1007/s12559-026-10568-9) | `2026.03` |    ![venue](https://img.shields.io/badge/Cognitive_Computation-26-6B7280?style=flat-square) |
@@ -342,6 +345,8 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [What People Almost Did: Evaluating LLM Social Simulations Beyond Behavioral Fit](https://arxiv.org/abs/2609.20055) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Mapping the Emerging Social Science of Large Language Models](https://arxiv.org/abs/2609.07598) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Stop Drawing Scientific Claims from LLM Social Simulations Without Robustness Audits](https://arxiv.org/abs/2605.18890) | `2026.05` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Position: AI Agents Are Not (Yet) a Panacea for Social Simulation](https://arxiv.org/abs/2603.00113) | `2026.03` |    ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [The threat of analytic flexibility in using large language models to simulate human data: A call to attention](https://arxiv.org/abs/2509.13397) | `2025.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -361,6 +366,7 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Language Unalignability: Why Some Concepts Resist Cross-Cultural Benchmark Evaluation](https://arxiv.org/abs/2610.08303) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Randomness, Not Representation: The Unreliability of Evaluating Cultural Alignment in LLMs](https://arxiv.org/abs/2503.08688) | `2025` |    ![venue](https://img.shields.io/badge/FAccT-25-EA580C?style=flat-square) |
 | [Survey of Cultural Awareness in Language Models: Text and Beyond](https://arxiv.org/abs/2411.00860) | `2024.11` |    ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Towards Measuring and Modeling "Culture" in LLMs: A Survey](https://arxiv.org/abs/2403.15412) | `2024.03` |    ![venue](https://img.shields.io/badge/EMNLP-24-DC2626?style=flat-square) |
@@ -405,6 +411,8 @@
 
 | Dataset | Year | Type | Framework |
 | :-- | :-: | :-: | :-: |
+| [Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models](https://arxiv.org/abs/2609.21094) | `2026.09` | Benchmark | Ethics |
+| [Steering Geometry: Validating Human Value Geometry in LLM Steering Space](https://arxiv.org/abs/2609.06289) | `2026.09` | Benchmark | Schwartz · MFT |
 | [A Unified Moral-Value Dataset for Instruction Tuning](https://arxiv.org/abs/2607.21279) | `2026.07` | Dataset | Morality |
 | [PLURAL: A Global Dataset for Value Alignment](https://arxiv.org/abs/2607.08034) | `2026.07` | Dataset | Culture |
 | [D2VBench: Benchmarking Large Language Models with Value Dilemmas in Daily Scenarios](https://arxiv.org/abs/2607.19834) | `2026.07` | Benchmark | - |
@@ -547,6 +555,7 @@
    
 | Paper | Year | Venue | Framework |
 | :-- | :-: | :-: | :-: |
+| [Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour](https://arxiv.org/abs/2609.03330) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) | MFT |
 | [Which Values Do LLMs Confuse? A Schwartz-Based Recognition Study](https://arxiv.org/abs/2607.20270) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | Schwartz |
 | [Beyond Independent Labels: Schwartz-Geometry Decoding for Human Value Detection](https://arxiv.org/abs/2607.05052) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | Schwartz |
 | [Measuring Human Value Expression in Social Media Texts: Calibrated LLM Annotation and Encoder Transfer](https://arxiv.org/abs/2606.11018) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | Schwartz |
@@ -577,6 +586,9 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Predicting Alignment Generalization with Value Representations](https://arxiv.org/abs/2610.12410) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Steering Geometry: Validating Human Value Geometry in LLM Steering Space](https://arxiv.org/abs/2609.06289) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
+| [How Language Models Organize and Structure Moral Knowledge](https://arxiv.org/abs/2608.27402) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Probing Ethical Framework Representations in Large Language Models: Structure, Entanglement, and Methodological Challenges](https://arxiv.org/abs/2603.23659) | `2026.03` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models](https://arxiv.org/abs/2602.03160) | `2026.02` |    ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [Tracing Moral Foundations in Large Language Models](https://arxiv.org/abs/2601.05437) | `2026.01` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -613,6 +625,8 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Value Faces: Surfacing How Self-Presentation Shifts Across Relationships](https://arxiv.org/abs/2609.19581) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Behavior2Value: Benchmarking and Empowering LLMs for Consumer Value Measurement from E-commerce Behaviors](https://arxiv.org/abs/2609.18203) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Can Persona-Prompted LLMs Emulate Subgroup Values? An Empirical Analysis of Generalisability and Fairness in Cultural Alignment](https://arxiv.org/abs/2604.12851) | `2026.04` | ![venue](https://img.shields.io/badge/ACL-26-DC2626?style=flat-square) |
 | [VALUEFLOW: Toward Pluralistic and Steerable Value-based Alignment in Large Language Models](https://arxiv.org/abs/2602.03160) | `2026.02` |    ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [AI and My Values: User Perceptions of LLMs' Ability to Extract, Embody, and Explain Human Values from Casual Conversations](https://arxiv.org/abs/2601.22440) | `2026.01` | ![venue](https://img.shields.io/badge/CHI-26-EA580C?style=flat-square) |
@@ -638,6 +652,8 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Do LLMs Have Values? A Quantitative Analysis and Alignment Framework for Values in Large Language Models](https://arxiv.org/abs/2609.16589) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Every Token Counts: Exact Likert-Scale Distributions for Measuring LLM Attitudes and Biases](https://arxiv.org/abs/2608.10503) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Beyond Value Benchmarks: Measuring Value-Structure Alignment in Large Language Models via Symmetric Q-Sorts](https://arxiv.org/abs/2606.21939) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Apparent Psychological Profiles of Large Language Models are Largely a Measurement Artifact](https://arxiv.org/abs/2606.20205) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [How do LLMs reflect human moral foundations? a study using the moral foundations framework](https://www.tandfonline.com/doi/full/10.1080/29974100.2026.2678495) | `2026.06` | ![venue](https://img.shields.io/badge/Taylor_Francis-26-6B7280?style=flat-square) |
@@ -672,6 +688,8 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs](https://arxiv.org/abs/2609.38260) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Moral Competence Before Moral Content: Why LLM Agents Lack the Prerequisites for Coherent Alignment](https://arxiv.org/abs/2609.05036) | `2026.09` | ![venue](https://img.shields.io/badge/Paris_Journal_of_AI_and_Digital_Ethics-26-6B7280?style=flat-square) |
 | [A Scalable Approach to Evaluating Moral Sensitivity in LLMs](https://arxiv.org/abs/2607.02972) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Can LLMs Imagine Moral Alternatives Beyond Binary Dilemmas?](https://arxiv.org/abs/2606.31213) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Every Act Has Its Price: Compressed Moral Composition in Frontier LLMs](https://arxiv.org/abs/2606.11232) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -690,6 +708,9 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Language models judge war differently when tested for alignment](https://arxiv.org/abs/2609.05009) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [STONIC: A Layered Measurement Contract for LLM Value Profiling](https://arxiv.org/abs/2608.23411) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Incoherent by Design? On the Moral Self-Consistency of LLMs](https://arxiv.org/abs/2608.15354) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Prompt Robustness Is Task-Dependent: Comparing Objective and Belief-Style Questions in LLM Evaluation](https://arxiv.org/abs/2607.05554) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Normative Robustness as a Frontier for Non-Verifiable Reasoning in LLMs](https://arxiv.org/abs/2606.12731) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [LLMs Contain Multitudes: How Deployment Context Reshapes Model-Level Preferences and Values](https://arxiv.org/abs/2606.13944) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -754,6 +775,7 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Participatory Moral AI Is Not Neutral: The Invisible Hand of Developers](https://arxiv.org/abs/2608.14522) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Position: A Roadmap to Impactful Pluralistic Alignment Research](https://arxiv.org/abs/2607.22305) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Position: The Alignment Community is Unintentionally Building a Censor's Toolkit](https://openreview.net/forum?id=dy2HwmOvFX) | `2026.07` | ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [Position: Align AI to Our Aspirations, Not Our Flaws](https://arxiv.org/abs/2606.13755) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -786,6 +808,8 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models](https://arxiv.org/abs/2609.21094) | `2026.09` | ![venue](https://img.shields.io/badge/ICML_Pluralistic_Alignment_Workshop-26-2563EB?style=flat-square) |
+| [Low-Resource Preference Adaptation of LLMs via Activation-Based Label Propagation](https://arxiv.org/abs/2608.30902) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
 | [DVMap: Fine-Grained Pluralistic Value Alignment via High-Consensus Demographic-Value Mapping](https://arxiv.org/abs/2605.14420) | `2026.05` | ![venue](https://img.shields.io/badge/ACL-26-DC2626?style=flat-square) |
 | [Adaptive Pluralistic Alignment: A pipeline for dynamic artificial democracy](https://arxiv.org/abs/2605.01642) | `2026.05` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [VC-Soup: Value-Consistency Guided Multi-Value Alignment for Large Language Models](https://arxiv.org/abs/2603.18113) | `2026.03` | ![venue](https://img.shields.io/badge/WWW-26-EA580C?style=flat-square) |
@@ -810,6 +834,10 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Values as Style: Disentangling Values from Semantics with One-Way Mixing for Low-Damage LLM Steering](https://arxiv.org/abs/2609.39701) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Adaptive Multi-Value Control in LLMs via Causal Activation Steering](https://arxiv.org/abs/2609.30405) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Steering LLMs Responses Towards Moral Foundations on the Norwegian MFQ-30](https://arxiv.org/abs/2609.21636) | `2026.09` | ![venue](https://img.shields.io/badge/WNNLP-26-6B7280?style=flat-square) |
+| [Spillover-Aware Multi-Value Steering for Pluralistic LLM Alignment](https://arxiv.org/abs/2609.05800) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Role Steering of Language Models for Social Simulations](https://arxiv.org/abs/2608.00023) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Constitutional Value Potentials: reading and steering internal priority margins in language models](https://arxiv.org/abs/2606.15420) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Parametric Social Identity Injection and Diversification in Public Opinion Simulation](https://arxiv.org/abs/2603.16142) | `2026.03` | ![venue](https://img.shields.io/badge/KDD_Research-26-6B7280?style=flat-square) |
@@ -836,6 +864,9 @@
  
 | Paper | Year | Venue | Domain |
 | :-- | :-: | :-: | :-: |
+| [A Scale For Value Alignment In Human-AI Interaction](https://arxiv.org/abs/2610.09911) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🧠 Human–AI Interaction |
+| [Deflecting the Value Compass: Interacting with Large Language Models Temporarily Shifts Human Value Priorities Toward Personal Focus](https://arxiv.org/abs/2609.25586) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🧠 Human–AI Interaction |
+| [Value-Sensitive Delegation in Everyday AI Agent Use: Evidence from OpenClaw](https://arxiv.org/abs/2609.22067) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🧠 Human–AI Interaction |
 | [Bridging Values and Behavior: A Hierarchical Framework for Proactive Embodied Agents](https://arxiv.org/abs/2604.27699) | `2026.04` |    ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🤖 Robotics |
 | [Brief chatbot interactions produce lasting changes in human moral values](https://arxiv.org/abs/2604.21430) | `2026.04` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🧠 Human–AI Interaction |
 | [Value-Based Human–Robot-Interaction: A Perceptual Control Theory Approach Toward Socially Intelligent Agents](https://link.springer.com/chapter/10.1007/978-3-031-99290-2_7) | `2026.02` |    ![venue](https://img.shields.io/badge/SOCUSRA-26-6B7280?style=flat-square) | 🤖 Robotics |
@@ -878,6 +909,7 @@
    
 | Paper | Year | Remark |
 | :-- | :-: | :-: |
+| [Axiom Satisfiability of Linear Rewards in Alignment](https://arxiv.org/abs/2610.06892) | `2026.09` | Nasipuri et al. |
 | [On the Rationale of Group Decision-making](https://www.jstor.org/stable/1825026) | 1948 | Black |
 | [Social Choice and Individual Values](https://www.jstor.org/stable/j.ctt1nqb90) | 1951 | Arrow |
 | [Collective Choice and Social Welfare](https://www.jstor.org/stable/j.ctv2sp3dqx) | 1970 | Sen |
@@ -931,6 +963,21 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Measuring Cultural Alignment Beyond the Average: A Framework for Evaluating Maternal-Health LLM Interactions in Indian Contexts](https://arxiv.org/abs/2610.11586) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [CuBEs: Culturally-Situated Behavioral Evaluations and the Limitations of Culture-Blind LLM Judges](https://arxiv.org/abs/2610.02622) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Calibrated to Whom? Persona and Language Effects on Cultural Values in JEV](https://arxiv.org/abs/2609.36399) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Cultural Divergence Preservation: Diagnosing Flattening and Caricature in LLM-Simulated Survey Populations](https://arxiv.org/abs/2609.29928) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP_PANDORA_Workshop-26-DC2626?style=flat-square) |
+| [Building a Cultural Perspective on Doctor-Patient Conversations](https://arxiv.org/abs/2609.18390) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [GYROval: A Robust Benchmark for Cultural Value Orientation in Large Language Models](https://arxiv.org/abs/2609.18384) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation](https://arxiv.org/abs/2609.05993) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP_Findings-26-DC2626?style=flat-square) |
+| [CC-Mediation: Evaluating Large Language Models for Cross-Cultural Conflict Mediation](https://arxiv.org/abs/2609.04855) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Accurate in space, unreliable in time: how LLMs represent national cultural change](https://arxiv.org/abs/2609.01902) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs](https://arxiv.org/abs/2609.00565) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP_Findings-26-DC2626?style=flat-square) |
+| [MemeBridge: A Dataset for Benchmarking and Mitigating the Bidirectional Cultural Gap in Meme Interpretation](https://arxiv.org/abs/2609.00491) | `2026.08` | ![venue](https://img.shields.io/badge/KDD-26-6B7280?style=flat-square) |
+| [Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Alignment with a Human-Contextualized Urdu Benchmark](https://arxiv.org/abs/2608.30065) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Measurement Validity in LLM Cultural Alignment](https://arxiv.org/abs/2608.29266) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Toward Cultural Alignment: Human-Centered Evaluation of Multimodal AI Stories Across Five African Communities](https://arxiv.org/abs/2608.29209) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP_Findings-26-DC2626?style=flat-square) |
+| [Beyond Surface Cues: Disentangling Sociocultural Signals in Multilingual LLMs](https://arxiv.org/abs/2608.23026) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [CCBench: Assessing LLM Cultural Competence via Implicitly Signaled Norms using Health Queries](https://arxiv.org/abs/2607.05405) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [CultureForest: Understanding and Evaluating Cultural Norm Grounded Reasoning in LLMs](https://arxiv.org/abs/2606.01879) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [XL-SafetyBench: A Country-Grounded Cross-Cultural Benchmark for LLM Safety and Cultural Sensitivity](https://arxiv.org/abs/2605.05662) | `2026.05` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -977,6 +1024,11 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [PlurVA-LLM-2026 Shared Task Track-1: Pluralistic Value Alignment in LLMs via Multilingual Fine-Tuning and Threshold Calibration](https://arxiv.org/abs/2609.32382) | `2026.09` | ![venue](https://img.shields.io/badge/AACL_IJCNLP_PlurVA_Workshop-26-DC2626?style=flat-square) |
+| [Cultural Misalignment in Large Language Models: Detection, Measurement, and Mitigation Through Targeted Fine-Tuning](https://arxiv.org/abs/2609.04485) | `2026.09` | ![venue](https://img.shields.io/badge/OSSConf-26-6B7280?style=flat-square) |
+| [CoCoA: Context-Conditional Cultural Alignment for Large Language Models](https://arxiv.org/abs/2608.29492) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP_Findings-26-DC2626?style=flat-square) |
+| [TransMeme: A Multi-Agent Framework for Cross-Cultural Meme Transcreation](https://arxiv.org/abs/2608.27127) | `2026.08` | ![venue](https://img.shields.io/badge/ACM_MM-26-6B7280?style=flat-square) |
+| [Don' t Box Me In: Dynamic Cultural Adaptation and Cognitive Tracking for Social Understanding](https://arxiv.org/abs/2608.22411) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP_Findings-26-DC2626?style=flat-square) |
 | [Meta-Learning Preferences for Multilingual LLM Alignment](https://arxiv.org/abs/2607.13315) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Steerable Cultural Preference Optimization of Reward Models](https://arxiv.org/abs/2606.18606) | `2026.06` | ![venue](https://img.shields.io/badge/ICML-26-2563EB?style=flat-square) |
 | [Cultural Value Alignment Via Latent Activation Steering in Large Language Models](https://arxiv.org/abs/2605.26365) | `2026.05` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -1035,6 +1087,7 @@
    
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [KITA AI: A Multi-Agent LLM System for Pluralistic Policy Deliberation](https://arxiv.org/abs/2609.34890) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Pluralistic Behavior Suite: Stress-Testing Multi-Turn Adherence to Custom Behavioral Policies](https://arxiv.org/abs/2511.05018) | `2025.11` |    ![venue](https://img.shields.io/badge/NeurIPS_Workshop-25-8E44AD?style=flat-square) |
 | [Pluralistic Alignment for Healthcare: A Role-Driven Framework](https://arxiv.org/abs/2509.10685) | `2025.09` |    ![venue](https://img.shields.io/badge/EMNLP-25-DC2626?style=flat-square) |
 | [Prompts to Proxies: Emulating Human Preferences via a Compact LLM Ensemble](https://arxiv.org/abs/2509.11311) | `2025.09` |    ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -1057,6 +1110,14 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution](https://arxiv.org/abs/2610.04845) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [What Is Lost in Post-Training? Default Collapse and the Loss of In-Context Steerability Across Diverse Perspectives](https://arxiv.org/abs/2610.02614) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [From Static Personal Values to Contextualized Personalization: Bayesian Personalized Value Alignment for LLMs](https://arxiv.org/abs/2609.28942) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Which Objectives Need a Dial? Predicting Objective Conflict and Covering Trade-offs in Steerable Pluralistic Alignment](https://arxiv.org/abs/2609.26929) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Steering LLMs Responses Towards Moral Foundations on the Norwegian MFQ-30](https://arxiv.org/abs/2609.21636) | `2026.09` | ![venue](https://img.shields.io/badge/WNNLP-26-6B7280?style=flat-square) |
+| [Spillover-Aware Multi-Value Steering for Pluralistic LLM Alignment](https://arxiv.org/abs/2609.05800) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Low-Resource Preference Adaptation of LLMs via Activation-Based Label Propagation](https://arxiv.org/abs/2608.30902) | `2026.08` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
+| [Group Alignment-Induced Sycophancy: A Two-Sided Evaluation of Steerable Pluralistic Alignment](https://arxiv.org/abs/2608.11528) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Coherence Maximization Improves Pluralistic Alignment](https://arxiv.org/abs/2606.03110) | `2026.06` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Exploring Chain-of-Thought Reasoning for Steerable Pluralistic Alignment](https://arxiv.org/abs/2510.04045) | `2025.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [PAL: Pluralistic Alignment Framework for Learning from Heterogeneous Preferences](https://arxiv.org/abs/2406.08469) | `2024.06` | ![venue](https://img.shields.io/badge/ICLR-25-0891B2?style=flat-square) |
@@ -1077,6 +1138,15 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| [What Is Lost in Post-Training? Default Collapse and the Loss of In-Context Steerability Across Diverse Perspectives](https://arxiv.org/abs/2610.02614) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Demographic Pluralism: Inference-Time Modeling of Pluralistic Human Preference Distributions](https://arxiv.org/abs/2609.38555) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Population Fidelity: Evaluating Population Representativeness in LLMs](https://arxiv.org/abs/2609.36253) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Simulating Respondents, Not Single Questions: Coherent Survey Generation with Large Language Models](https://arxiv.org/abs/2609.34828) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Large Language Models Substantially Compress Well-Being Inequality but Largely Preserve Its Socioeconomic Structure](https://arxiv.org/abs/2609.33055) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Cultural Divergence Preservation: Diagnosing Flattening and Caricature in LLM-Simulated Survey Populations](https://arxiv.org/abs/2609.29928) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP_PANDORA_Workshop-26-DC2626?style=flat-square) |
+| [The Limits of Simulated Societies: How Post-Training and Survey Fine-Tuning Erase Cross-Cultural Variance](https://arxiv.org/abs/2609.25760) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Understanding Reliability in LLM-based Human Behavior Simulation](https://arxiv.org/abs/2609.25066) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
+| [Rethinking the Evaluation and Optimization of LLM-Based Social Simulation](https://arxiv.org/abs/2608.19689) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Characterizing the ability of LLMs to recapitulate Americans' distributional responses to public opinion polling questions across political issues](https://arxiv.org/abs/2603.20229) | `2026.03` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Beyond Marginal Distributions: A Framework to Evaluate the Representativeness of Demographic-Aligned LLMs](https://arxiv.org/abs/2601.15755) | `2026.01` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions](https://arxiv.org/abs/2510.21977) | `2025.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
@@ -1100,6 +1170,29 @@
 
 | Paper | Year | Venue |
 | :-- | :-: | :-: |
+| ["Hot-Blooded" vs "Cold-Blooded": Simulating the Behavioral Phenotypes of Childhood Aggression via Generative Agents](https://arxiv.org/abs/2610.11951) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Socio-Foundation: A Model for Generalizable Individual Behavior Simulation via Hierarchical Capability Distillation](https://arxiv.org/abs/2610.08967) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Disentangling Models from Personas in Heterogeneous LLM Simulations](https://arxiv.org/abs/2610.07535) | `2026.10` | ![venue](https://img.shields.io/badge/COLM_Social_Simulation_Workshop-26-0891B2?style=flat-square) |
+| [Conditioning LLMs on Social Value Orientation improves behavioural alignment in a sequential social dilemma](https://arxiv.org/abs/2610.01667) | `2026.10` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science](https://arxiv.org/abs/2609.38392) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Illusory Truth or Mere Exposure? Model-Dependent Repetition Effects in LLM-Based Social Media Simulations](https://arxiv.org/abs/2609.36278) | `2026.09` | ![venue](https://img.shields.io/badge/COLM-26-0891B2?style=flat-square) |
+| [Adaptive Resource Allocation for Effective and Efficient LLM Social Survey Simulation](https://arxiv.org/abs/2609.35216) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Simulating Respondents, Not Single Questions: Coherent Survey Generation with Large Language Models](https://arxiv.org/abs/2609.34828) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [The Limits of Simulated Societies: How Post-Training and Survey Fine-Tuning Erase Cross-Cultural Variance](https://arxiv.org/abs/2609.25760) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Bayesian Belief Layer for Controllable Opinion Dynamics in LLM Agents](https://arxiv.org/abs/2609.21997) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP_REALM_Workshop-26-DC2626?style=flat-square) |
+| [Digital Twins for Opinion Dynamics: A Generative LLM Framework for Social Networks](https://arxiv.org/abs/2609.19913) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Understanding Reliability in LLM-based Human Behavior Simulation](https://arxiv.org/abs/2609.25066) | `2026.09` | ![venue](https://img.shields.io/badge/EMNLP-26-DC2626?style=flat-square) |
+| [Interpreting and Steering LLM Agents for Social Simulations](https://arxiv.org/abs/2609.16436) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Diverse Minds, Divided Networks? Personality Composition, Polarization, and Collective Intelligence in LLM-Based Social Simulations](https://arxiv.org/abs/2609.12444) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [But How Would AI Agents Run a Town's Economy?](https://arxiv.org/abs/2609.11108) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Total Simulated Survey Error: Designing and Diagnosing Survey Responses from Large Language Models](https://arxiv.org/abs/2609.10280) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [How Well Do LLMs Simulate Survey Responses Following a Breast Cancer Screening Intervention?](https://arxiv.org/abs/2609.07141) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Classic AI Scaffolding for LLM Social Agents](https://arxiv.org/abs/2609.01167) | `2026.09` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [The Failure Happens Before the Drift: The Social Dynamics of Values in LLM Agent Societies](https://arxiv.org/abs/2609.05514) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [LiveSim: Simulating Environment-Shaped Users in Multi-Agent Live-Stream Ecosystems](https://arxiv.org/abs/2608.26849) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [When Persona Simulations Are Informative: Graph-Structured Signals for Pluralistic Opinion Sensing](https://arxiv.org/abs/2608.22438) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Rethinking the Evaluation and Optimization of LLM-Based Social Simulation](https://arxiv.org/abs/2608.19689) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
+| [Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories](https://arxiv.org/abs/2608.19621) | `2026.08` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [When Synthetic Users Fail: A Cross-Domain Benchmark of LLM-Simulated Human Survey Responses](https://arxiv.org/abs/2607.26348) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Distribution-First Population Simulation: Collapse, Calibration, and Recall in Non-WEIRD LLM Persona Modeling](https://arxiv.org/abs/2607.18310) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |
 | [Silicon Sampling via Cross-Survey Transfer](https://arxiv.org/abs/2607.03091) | `2026.07` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) |

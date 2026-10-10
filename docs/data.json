@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-08-23T01:49:27.363Z",
-  "count": 406,
+  "generatedAt": "2026-10-10T14:12:22.273Z",
+  "count": 488,
   "categories": [
     "Surveys & Resources",
     "Datasets & Benchmarks",
@@ -12,16 +12,1588 @@
     "Pluralistic Alignment"
   ],
   "counts": {
-    "Surveys & Resources": 49,
-    "Datasets & Benchmarks": 49,
+    "Surveys & Resources": 55,
+    "Datasets & Benchmarks": 51,
     "Value Theory": 23,
-    "Representation & Extraction": 44,
-    "Measurement & Evaluation": 70,
-    "Alignment & Steering": 51,
-    "Other Related Works": 4,
-    "Pluralistic Alignment": 136
+    "Representation & Extraction": 50,
+    "Measurement & Evaluation": 77,
+    "Alignment & Steering": 58,
+    "Other Related Works": 7,
+    "Pluralistic Alignment": 192
   },
   "papers": [
+    {
+      "id": "2610.11951",
+      "title": "\"Hot-Blooded\" vs \"Cold-Blooded\": Simulating the Behavioral Phenotypes of Childhood Aggression via Generative Agents",
+      "url": "https://arxiv.org/abs/2610.11951",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Liping Fu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Simulates theory-grounded childhood aggression phenotypes with generative agents, using a single model backbone to examine contrasting behavioral patterns; results concern the simulation, not clinical validation.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2610.09911",
+      "title": "A Scale For Value Alignment In Human-AI Interaction",
+      "url": "https://arxiv.org/abs/2610.09911",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Lena Hegemann, Steeven Villa, Hyemin Bang, Mitchell L. Gordon, Antti Oulasvirta, Robin Welsch, Patrick Ebel",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Develops and validates full and short scales for perceived value alignment in human-AI interaction, distinguishing users' perceptions of an AI's value understanding from its value manifestation.",
+      "tags": [
+        "Human–AI Interaction"
+      ],
+      "categories": [
+        "Other Related Works"
+      ],
+      "subcategories": [
+        "Other Related Works"
+      ]
+    },
+    {
+      "id": "2610.01667",
+      "title": "Conditioning LLMs on Social Value Orientation improves behavioural alignment in a sequential social dilemma",
+      "url": "https://arxiv.org/abs/2610.01667",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Marco Saponara, Axel Abels, Ann Nowé, Tom Lenaerts",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Conditions LLM agents on social value orientation and compares their behavior with humans in a sequential social dilemma, testing behavioral alignment beyond stated attitudes.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2610.02622",
+      "title": "CuBEs: Culturally-Situated Behavioral Evaluations and the Limitations of Culture-Blind LLM Judges",
+      "url": "https://arxiv.org/abs/2610.02622",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Hoda Ayad, Tanu Mitra, Abhishek Mukherji",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces culturally situated behavioral evaluations and compares human judgments with culture-blind LLM judges, examining when automated evaluation misses contextual norms.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2610.07535",
+      "title": "Disentangling Models from Personas in Heterogeneous LLM Simulations",
+      "url": "https://arxiv.org/abs/2610.07535",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "COLM Social Simulation Workshop 2026",
+      "authors": "Dani Roytburg, Daphne Ippolito",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Separates model-backbone effects from persona effects in heterogeneous LLM social simulations, showing why simulated engagement differences should not automatically be attributed to persona traits.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2610.08303",
+      "title": "Language Unalignability: Why Some Concepts Resist Cross-Cultural Benchmark Evaluation",
+      "url": "https://arxiv.org/abs/2610.08303",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Shu-Kai Hsieh, Da-Chen Lian",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Argues that some concepts cannot be preserved by cross-cultural translation in benchmark evaluation; proposes diagnostic profiles of language unalignability and supports the position with a multi-model case study.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Cultural Alignment"
+      ]
+    },
+    {
+      "id": "2610.11586",
+      "title": "Measuring Cultural Alignment Beyond the Average: A Framework for Evaluating Maternal-Health LLM Interactions in Indian Contexts",
+      "url": "https://arxiv.org/abs/2610.11586",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Umaira Izhar, Gunjan Arora, Pushpendra Singh",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Develops a culturally situated evaluation framework for maternal-health LLM interactions in Indian contexts, examining subgroup and contextual differences that population averages can conceal.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2610.12410",
+      "title": "Predicting Alignment Generalization with Value Representations",
+      "url": "https://arxiv.org/abs/2610.12410",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Andy Liu, Mehar Bhatia, Karolina Stanczak, Mona Diab, Vered Shwartz, Daniel Fried",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Investigates whether learned value representations predict alignment generalization across supervised and preference-optimized model checkpoints, linking representational structure to downstream value behavior.",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Representation and Embedding"
+      ]
+    },
+    {
+      "id": "2610.08967",
+      "title": "Socio-Foundation: A Model for Generalizable Individual Behavior Simulation via Hierarchical Capability Distillation",
+      "url": "https://arxiv.org/abs/2610.08967",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Liang Wang, Wenxuan Xie, Xinyi Mou, Yixin Luo, Zhongyu Wei",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces Socio-Foundation, a general-purpose individual behavior simulator trained through hierarchical capability distillation across multiple social-science datasets, rather than a standalone benchmark release.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2610.02614",
+      "title": "What Is Lost in Post-Training? Default Collapse and the Loss of In-Context Steerability Across Diverse Perspectives",
+      "url": "https://arxiv.org/abs/2610.02614",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Jessica Dierking, Itai Shapira, Niclas Boehmer",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Investigates how post-training can collapse default perspectives and reduce in-context steerability across diverse viewpoints, and studies a distribution-constrained approach to preserving perspective coverage.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering",
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2610.04845",
+      "title": "Which Preferences to Train On? End-to-End Multi-Objective Alignment with an Adversarial Preference Distribution",
+      "url": "https://arxiv.org/abs/2610.04845",
+      "year": "2026.10",
+      "pubKey": 202610,
+      "venue": "arXiv",
+      "authors": "Minjae Lee, Kyunghyun Cho, Sangdon Park",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces MAESTRO for end-to-end multi-objective alignment with an adversarial preference distribution, seeking controllable coverage of trade-offs across preference vectors.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2609.01902",
+      "title": "Accurate in space, unreliable in time: how LLMs represent national cultural change",
+      "url": "https://arxiv.org/abs/2609.01902",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Yalda Daryani, Miranda Bogen, Madeleine I. G. Daepp",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Compares LLM representations of national cultural values with human survey trajectories, distinguishing spatial agreement across countries from reliability in representing cultural change over time.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.30405",
+      "title": "Adaptive Multi-Value Control in LLMs via Causal Activation Steering",
+      "url": "https://arxiv.org/abs/2609.30405",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Payel Bhattacharjee, Ravi Tandon",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces AIMES for adaptive multi-value control through causal activation steering, adjusting multiple Moral Foundations targets at inference time rather than representing a chosen demographic persona.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering"
+      ],
+      "subcategories": [
+        "Inference-time and Representation-level Steering"
+      ]
+    },
+    {
+      "id": "2609.35216",
+      "title": "Adaptive Resource Allocation for Effective and Efficient LLM Social Survey Simulation",
+      "url": "https://arxiv.org/abs/2609.35216",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Yuanzi Li, Xueyang Feng, Junhao Wang, Lei Wang, Xu Chen",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces adaptive allocation of model and history resources for survey-response simulation, balancing simulated respondent accuracy against computational cost.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.00565",
+      "title": "Aligned but Flattened: Analyzing the Trade-off between Cultural Alignment and Diversity in LLMs",
+      "url": "https://arxiv.org/abs/2609.00565",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP Findings 2026",
+      "authors": "Jingshen Zhang, Shaoyang Xu, Wenxuan Zhang",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Evaluates whether improved cultural alignment comes at the cost of within-culture diversity, analyzing how models can become better aligned to group averages yet flatten individual variation.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.05993",
+      "title": "Alignment by Stereotyping: How LLMs Sacrifice Individual Distinctiveness for Cultural Adaptation",
+      "url": "https://arxiv.org/abs/2609.05993",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP Findings 2026",
+      "authors": "Qishuai Zhong, Zongmin Li, Siqi Fan, Aixin Sun",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies the trade-off between cultural adaptation and individual distinctiveness in LLM responses, testing whether context-sensitive alignment relies on cultural stereotyping.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2610.06892",
+      "title": "Axiom Satisfiability of Linear Rewards in Alignment",
+      "url": "https://arxiv.org/abs/2610.06892",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "",
+      "authors": "Soumya Nasipuri, Sayak Ray Chowdhury, Sanjukta Roy",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies which social-choice axioms can be jointly satisfied by linear reward aggregation in alignment, formulating axiom compatibility as a linear-programming feasibility problem.",
+      "tags": [
+        "Nasipuri et al."
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ]
+    },
+    {
+      "id": "2609.21997",
+      "title": "Bayesian Belief Layer for Controllable Opinion Dynamics in LLM Agents",
+      "url": "https://arxiv.org/abs/2609.21997",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP REALM Workshop 2026",
+      "authors": "Hafsa Akbar, Daniel Platnick, Marjan Alirezaie, Hossein Rahnama, Alex 'Sandy' Pentland",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Adds an explicit Bayesian belief layer to LLM agents for controllable opinion dynamics, studying how belief-state control produces consensus and disagreement regimes.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.18203",
+      "title": "Behavior2Value: Benchmarking and Empowering LLMs for Consumer Value Measurement from E-commerce Behaviors",
+      "url": "https://arxiv.org/abs/2609.18203",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Peixuan Hou, Bin Chen, Li He, Jian Xu, Bo Zheng, Xiuli Ma, Guojie Song",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces an e-commerce consumer-value framework and Behavior2Value pipeline that infer value profiles from behavioral episodes, with an evidence verifier; the proposed benchmark and code release remain pending.",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Profiling"
+      ]
+    },
+    {
+      "id": "2609.18390",
+      "title": "Building a Cultural Perspective on Doctor-Patient Conversations",
+      "url": "https://arxiv.org/abs/2609.18390",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Krithi Shailya, Siddharth D Jaiswal, Ashish Makani, Suvrankar Datta, Sunayana Sitaram, Mohit Jain",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Develops a framework for cultural markers in doctor-patient conversations, comparing Indian and US interactions and examining the cultural fidelity of synthetic dialogue.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.11108",
+      "title": "But How Would AI Agents Run a Town's Economy?",
+      "url": "https://arxiv.org/abs/2609.11108",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Sajal Regmi, Siddhartha Pudasaini, Chetan Phakami Pun",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Audits long-horizon LLM-agent town economies, examining money circulation, wealth mobility, and sensitivity to model choice and simulation horizon.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.36399",
+      "title": "Calibrated to Whom? Persona and Language Effects on Cultural Values in JEV",
+      "url": "https://arxiv.org/abs/2609.36399",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Bushra Asseri, Abdulaziz Asseri",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Examines how persona conditioning and prompt language affect cultural-value measurements in JEV, asking which population a model's apparent cultural calibration actually represents.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.04855",
+      "title": "CC-Mediation: Evaluating Large Language Models for Cross-Cultural Conflict Mediation",
+      "url": "https://arxiv.org/abs/2609.04855",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Suhyun Lee, Wenxuan Zhang, W. Quin Yow, Yang Deng",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces CC-Mediation to evaluate how LLMs handle culturally contested conflicts, assessing cross-cultural mediation rather than agreement with a single universal norm.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.01167",
+      "title": "Classic AI Scaffolding for LLM Social Agents",
+      "url": "https://arxiv.org/abs/2609.01167",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Anatole Gershman",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes classic-AI scaffolding for bounded LLM social simulations using roles, obligations, commitments, and world state, supported by diagnostic pilot episodes rather than broad benchmark validation.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.38260",
+      "title": "ContextAdapt: Evaluating Contextual Adaptation and Value Alignment in LLMs",
+      "url": "https://arxiv.org/abs/2609.38260",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Olivia Macmillan-Scott, Mirco Musolesi",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Evaluates how LLMs adapt honesty, autonomy, and confidentiality to professional contexts, distinguishing recommended actions from their value justifications; the proposed datasets are not yet publicly released.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Understanding and Reasoning"
+      ]
+    },
+    {
+      "id": "2609.29928",
+      "title": "Cultural Divergence Preservation: Diagnosing Flattening and Caricature in LLM-Simulated Survey Populations",
+      "url": "https://arxiv.org/abs/2609.29928",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP PANDORA Workshop 2026",
+      "authors": "Yeeun Chae, Yewon Choi, Seunghyun Lee, IL Im",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces diagnostics for flattening and caricature in simulated survey populations, testing whether LLMs preserve real cultural divergence instead of erasing or exaggerating it.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks",
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2609.04485",
+      "title": "Cultural Misalignment in Large Language Models: Detection, Measurement, and Mitigation Through Targeted Fine-Tuning",
+      "url": "https://arxiv.org/abs/2609.04485",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "OSSConf 2026",
+      "authors": "Antoni Czolgowski, Abel Iyasele",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Measures cultural misalignment in LLMs and investigates targeted fine-tuning as a mitigation strategy, including culture-specific adaptation rather than evaluation alone.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2609.25586",
+      "title": "Deflecting the Value Compass: Interacting with Large Language Models Temporarily Shifts Human Value Priorities Toward Personal Focus",
+      "url": "https://arxiv.org/abs/2609.25586",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Hasibur Rahman, Malak Sadek, Smit Desai",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Uses a preregistered human study with value inventories before and after LLM interaction to examine temporary shifts in human value priorities toward personal-focus and self-enhancement values.",
+      "tags": [
+        "Human–AI Interaction"
+      ],
+      "categories": [
+        "Other Related Works"
+      ],
+      "subcategories": [
+        "Other Related Works"
+      ]
+    },
+    {
+      "id": "2609.38555",
+      "title": "Demographic Pluralism: Inference-Time Modeling of Pluralistic Human Preference Distributions",
+      "url": "https://arxiv.org/abs/2609.38555",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Meng-Chen Wu, Qipin Chen, Ansh Jain, Tess Wood, Zhe Du, Si-Chi Chin",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Models pluralistic human preference distributions at inference time using demographic information, targeting population-level opinion distributions rather than a single representative answer.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2609.19913",
+      "title": "Digital Twins for Opinion Dynamics: A Generative LLM Framework for Social Networks",
+      "url": "https://arxiv.org/abs/2609.19913",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Omran Berjawi, Giuseppe Fenza, Rida Khatoun, Sherali Zeadally",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Builds generative digital twins for opinion dynamics from empirical social-network attributes and evaluates whether simulated trajectories recover patterns in real social data.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.12444",
+      "title": "Diverse Minds, Divided Networks? Personality Composition, Polarization, and Collective Intelligence in LLM-Based Social Simulations",
+      "url": "https://arxiv.org/abs/2609.12444",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Raad Bin Tareaf",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies how Big Five personality composition affects polarization and collective intelligence in controlled LLM-agent networks; the findings characterize simulated societies rather than validated human causal effects.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.16589",
+      "title": "Do LLMs Have Values? A Quantitative Analysis and Alignment Framework for Values in Large Language Models",
+      "url": "https://arxiv.org/abs/2609.16589",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Keqing Zhang, Jingyu Chen, Yufan Liu, Yongqiang Zhu, Nai Ding, Lai Jiang, Congyan Lang, Bing Li, Weiming Hu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Measures LLM value orientations against human survey responses and develops an adaptive alignment framework, combining a broad model-value comparison with interventions targeting measured value differences.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
+      "id": "2609.28942",
+      "title": "From Static Personal Values to Contextualized Personalization: Bayesian Personalized Value Alignment for LLMs",
+      "url": "https://arxiv.org/abs/2609.28942",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Hanze Guo, Aixuan Song, Jing Yao, Xiangxu Zhang, Xiaoyuan Yi, Xing Xie, Xiao Zhou",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces Bayesian contextualized value alignment, combining a user's prior personal values with context-dependent salience to adapt an LLM's responses to that individual.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2609.21094",
+      "title": "Geometry of Values: Task Vector Composition for Ethical Preference Alignment in Language Models",
+      "url": "https://arxiv.org/abs/2609.21094",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "ICML Pluralistic Alignment Workshop 2026",
+      "authors": "Utkarsh Agarwal, Monojit Choudhury",
+      "org": "",
+      "code": "https://github.com/mbzuai-nlp/geometry-of-values-task-vectors",
+      "project": "",
+      "summary": "Introduces a public multilingual ethical-dilemma dataset for honesty, justice, and autonomy, and studies how SFT/DPO task vectors and their orthogonalized compositions alter ethical preferences.",
+      "tags": [
+        "Benchmark",
+        "Ethics"
+      ],
+      "categories": [
+        "Datasets & Benchmarks",
+        "Alignment & Steering"
+      ],
+      "subcategories": [
+        "Value Annotation Datasets",
+        "Training-based Alignment and Value Injection"
+      ]
+    },
+    {
+      "id": "2609.18384",
+      "title": "GYROval: A Robust Benchmark for Cultural Value Orientation in Large Language Models",
+      "url": "https://arxiv.org/abs/2609.18384",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Alexander Didenko, Anna Shabanova, Vladislav Zapylikhin, Alexander Antipov, Ruslana Raemgulova",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces GYROval to evaluate cultural value orientation robustly, focusing on the reliability of cultural-value assessment rather than generic multilingual capability.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.07141",
+      "title": "How Well Do LLMs Simulate Survey Responses Following a Breast Cancer Screening Intervention?",
+      "url": "https://arxiv.org/abs/2609.07141",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Kenneth Koh, Ryan Jak Yang Lim, Alessandro Sparacio, Peh Joo Ho, Mile Sikic, Borame L Dickens, Mikael Hartman, Jingmei Li",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Evaluates LLM simulation of survey responses following a breast-cancer-screening intervention against human study data, examining the effects of context and respondent grounding.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.36278",
+      "title": "Illusory Truth or Mere Exposure? Model-Dependent Repetition Effects in LLM-Based Social Media Simulations",
+      "url": "https://arxiv.org/abs/2609.36278",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "COLM 2026",
+      "authors": "Azza Bouleimen, Nicolò Pagan, Anikó Hannák",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Tests repetition effects in LLM-based social-media simulations, distinguishing illusory truth from mere exposure and examining dependence on model and simulation context.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.16436",
+      "title": "Interpreting and Steering LLM Agents for Social Simulations",
+      "url": "https://arxiv.org/abs/2609.16436",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Jiayue Gaveal Fan, Arul Murugan, Shreyas Krishnan, Abhishek Nagaraj",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Uses behavioral games and representation-level analysis to interpret and steer LLM social agents along dimensions such as risk preference and altruism, examining the resulting simulated behavior.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.34890",
+      "title": "KITA AI: A Multi-Agent LLM System for Pluralistic Policy Deliberation",
+      "url": "https://arxiv.org/abs/2609.34890",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Arnau Mayoral-Macau, Jiaqi Lai, Manala Tyobeka, Vukosi Marivate, William Chandra Tjhi, Georgina Curto",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Presents KITA AI, a prototype multi-agent policy-deliberation system designed to surface stakeholder perspectives and disagreements without forcing consensus; empirical validation remains limited.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ]
+    },
+    {
+      "id": "2609.05009",
+      "title": "Language models judge war differently when tested for alignment",
+      "url": "https://arxiv.org/abs/2609.05009",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Maxim Chupilkin",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Tests whether cues that a model is being evaluated for alignment change judgments about war, comparing both verdicts and the decision factors models emphasize across controlled scenarios.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Robustness, Stability, and Consistency"
+      ]
+    },
+    {
+      "id": "2609.33055",
+      "title": "Large Language Models Substantially Compress Well-Being Inequality but Largely Preserve Its Socioeconomic Structure",
+      "url": "https://arxiv.org/abs/2609.33055",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Nattavudh Powdthavee",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Compares LLM-generated life-satisfaction responses with multinational human survey data, finding compressed well-being inequality despite substantial preservation of its socioeconomic structure.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2609.03330",
+      "title": "Less Is Moral: A CHARMing Framework for Moral Foundations Detection in Endorsement Behaviour",
+      "url": "https://arxiv.org/abs/2609.03330",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP 2026",
+      "authors": "Huixiang Fu, Marian-Andrei Rizoiu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces CHARM, an LLM-based framework for detecting Moral Foundations in endorsement behavior, focusing on identifying moral content rather than measuring a model's own value orientation.",
+      "tags": [
+        "MFT"
+      ],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Identification and Classification"
+      ]
+    },
+    {
+      "id": "2609.07598",
+      "title": "Mapping the Emerging Social Science of Large Language Models",
+      "url": "https://arxiv.org/abs/2609.07598",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Yi Yang, Xiao Jia, Zeyun Dong, Chenzhang Wang, Zhanzhan Zhao",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Maps the emerging social science of LLMs through a literature taxonomy and broader bibliometric analysis, covering simulation, human behavior, and methodological opportunities and limitations.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Social Simulation"
+      ]
+    },
+    {
+      "id": "2609.38392",
+      "title": "MetaPersona: Task-Grounded Synthetic Populations from Empirical Social Science",
+      "url": "https://arxiv.org/abs/2609.38392",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Jinyi Ye, Yuangang Li, Chenxiao Yu, Preyashi Poddar, Priyanka Dey, Longtian Ye, Zihan Wang, Xiyang Hu, Emilio Ferrara, Yue Zhao",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces MetaPersona to construct task-grounded synthetic populations from empirical social-science studies through retrieval and dependency structures; case-study results are mixed and the code/demo release remains pending.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.05036",
+      "title": "Moral Competence Before Moral Content: Why LLM Agents Lack the Prerequisites for Coherent Alignment",
+      "url": "https://arxiv.org/abs/2609.05036",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "Paris Journal of AI and Digital Ethics 2026",
+      "authors": "Arno Libert, Derck W. E. Prinzhorn, Daan R. Henselmans",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Tests prerequisites for coherent moral reasoning, including verdict stability, monotonicity, decisiveness, and Pareto viability, before assessing which substantive moral values an LLM endorses.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Understanding and Reasoning"
+      ]
+    },
+    {
+      "id": "2609.32382",
+      "title": "PlurVA-LLM-2026 Shared Task Track-1: Pluralistic Value Alignment in LLMs via Multilingual Fine-Tuning and Threshold Calibration",
+      "url": "https://arxiv.org/abs/2609.32382",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "AACL IJCNLP PlurVA Workshop 2026",
+      "authors": "Vihindi Kotalawala, Nevidu Jayatilleke",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Describes a PlurVA shared-task system combining multilingual fine-tuning, data augmentation, and threshold calibration for pluralistic value alignment across several cultural settings.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2609.36253",
+      "title": "Population Fidelity: Evaluating Population Representativeness in LLMs",
+      "url": "https://arxiv.org/abs/2609.36253",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Neemias B. da Silva, Martin Lukk, Ali Sutani, Abhishek Moturu, Harris Yang, Daniel Silver, Matt Ratto, Thiago H. Silva",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Evaluates population fidelity through group-level accuracy, between-group variation, and recovery of population structure, separating representativeness from aggregate predictive accuracy.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2609.34828",
+      "title": "Simulating Respondents, Not Single Questions: Coherent Survey Generation with Large Language Models",
+      "url": "https://arxiv.org/abs/2609.34828",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Ji Huang, Mengfei Li, Shuai Shao",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces FRLLM for generating coherent complete questionnaires rather than isolated answers, combining adaptation with constraints on marginal and joint response structure.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.05800",
+      "title": "Spillover-Aware Multi-Value Steering for Pluralistic LLM Alignment",
+      "url": "https://arxiv.org/abs/2609.05800",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Weici Pan, Xander Barron, Jiawei Zhou, Zhenhua Liu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies interference between value-steering directions and proposes spillover-aware control for target value-weight profiles, addressing trade-offs in steerable pluralistic alignment.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Inference-time and Representation-level Steering",
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2609.06289",
+      "title": "Steering Geometry: Validating Human Value Geometry in LLM Steering Space",
+      "url": "https://arxiv.org/abs/2609.06289",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP 2026",
+      "authors": "Mohammad Mahdi Abootorabi, Armin Saghafian, Ali Bazshoushtari, Hamid Rezaei, EunJeong Hwang, Vered Shwartz, Parvin Mousavi, Purang Abolmaesumi",
+      "org": "",
+      "code": "https://github.com/DeepRCL/Steering_Geometry",
+      "project": "",
+      "summary": "Introduces public contrastive benchmarks grounded in Schwartz values and Moral Foundations to test value-steering geometry, examining whether compatible and opposing values produce the expected cross-value activation effects.",
+      "tags": [
+        "Benchmark",
+        "Schwartz · MFT"
+      ],
+      "categories": [
+        "Datasets & Benchmarks",
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Annotation Datasets",
+        "Value Representation and Embedding"
+      ]
+    },
+    {
+      "id": "2609.21636",
+      "title": "Steering LLMs Responses Towards Moral Foundations on the Norwegian MFQ-30",
+      "url": "https://arxiv.org/abs/2609.21636",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "WNNLP 2026",
+      "authors": "Hans Andersen, David Dichas",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Tests persona prompting and activation steering toward Norwegian Moral Foundations survey responses, evaluating alignment to a specific population's moral profile.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Inference-time and Representation-level Steering",
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2609.25760",
+      "title": "The Limits of Simulated Societies: How Post-Training and Survey Fine-Tuning Erase Cross-Cultural Variance",
+      "url": "https://arxiv.org/abs/2609.25760",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Rojin Ziaei",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Examines how post-training and survey fine-tuning can erase cross-cultural response variance, focusing on population-level consensus collapse rather than individual answer accuracy.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.10280",
+      "title": "Total Simulated Survey Error: Designing and Diagnosing Survey Responses from Large Language Models",
+      "url": "https://arxiv.org/abs/2609.10280",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Indira Sen, Georg Ahnert, Leah von der Heyde, Jana Lasser, Bernd Weiß, Markus Strohmaier",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Develops a Total Simulated Survey Error framework and an empirical multiverse case study for diagnosing errors in LLM-generated survey responses, covering design and measurement choices.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.25066",
+      "title": "Understanding Reliability in LLM-based Human Behavior Simulation",
+      "url": "https://arxiv.org/abs/2609.25066",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "EMNLP 2026",
+      "authors": "Pei Wang, Lei Wang, Yuanzi Li, Xu Chen",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces ReliMap to analyze reliability at model, profile, and population-coverage levels, showing why individual prediction performance and group representativeness require separate evaluation.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2609.19581",
+      "title": "Value Faces: Surfacing How Self-Presentation Shifts Across Relationships",
+      "url": "https://arxiv.org/abs/2609.19581",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Gabriel Koo, Rayhan Rashed, Farnaz Jahanbakhsh",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Uses locally processed chat histories to surface individual value profiles across relationships, examining how Schwartz-based self-presentation changes with conversational context.",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Profiling"
+      ]
+    },
+    {
+      "id": "2609.03920",
+      "title": "Value-Preserving Architectures for Agentic AI Systems",
+      "url": "https://arxiv.org/abs/2609.03920",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "ASE AgenticDev Workshop 2026",
+      "authors": "Alessandro Pesare, Tommaso Dolci, Katja Hose, Emanuel Sallinger",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Presents a conceptual architecture perspective on preserving transparency, pluralism, and fairness in agentic AI through federated, distributed, and guard-agent design patterns, illustrated with use cases rather than a validated alignment method.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "General LLM Alignment Surveys"
+      ]
+    },
+    {
+      "id": "2609.22067",
+      "title": "Value-Sensitive Delegation in Everyday AI Agent Use: Evidence from OpenClaw",
+      "url": "https://arxiv.org/abs/2609.22067",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Renkai Ma, Ruyuan Wan, Xuan Lu, Fan Yang, Chen Chen, Lingyao Li",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Analyzes everyday AI-agent use through value-sensitive design, identifying the values and trade-offs people associate with delegation, including cost, reach, and human oversight.",
+      "tags": [
+        "Human–AI Interaction"
+      ],
+      "categories": [
+        "Other Related Works"
+      ],
+      "subcategories": [
+        "Other Related Works"
+      ]
+    },
+    {
+      "id": "2609.39701",
+      "title": "Values as Style: Disentangling Values from Semantics with One-Way Mixing for Low-Damage LLM Steering",
+      "url": "https://arxiv.org/abs/2609.39701",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "Jiale Dai, Hongcan Deng, Liuxian Ma, Xiaoke Niu, Guojie Song",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes an editable value-steering interface that separates value style from semantic content using one-way mixing, aiming to change expressed values while limiting unrelated semantic damage.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering"
+      ],
+      "subcategories": [
+        "Inference-time and Representation-level Steering"
+      ]
+    },
+    {
+      "id": "2609.20055",
+      "title": "What People Almost Did: Evaluating LLM Social Simulations Beyond Behavioral Fit",
+      "url": "https://arxiv.org/abs/2609.20055",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "JaeWon Kim, Angie Boggust",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes representational adequacy as a conceptual criterion for LLM social simulations, emphasizing plausible alternatives and the relationship between scenarios, reasoning, and actions beyond matching observed behavior.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Social Simulation"
+      ]
+    },
+    {
+      "id": "2609.26929",
+      "title": "Which Objectives Need a Dial? Predicting Objective Conflict and Covering Trade-offs in Steerable Pluralistic Alignment",
+      "url": "https://arxiv.org/abs/2609.26929",
+      "year": "2026.09",
+      "pubKey": 202609,
+      "venue": "arXiv",
+      "authors": "David Tsoi, Esra Dönmez",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Predicts which alignment objectives conflict and require explicit control, and studies steerable multi-objective preference optimization to cover stakeholder trade-offs.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2608.27910",
+      "title": "AI Alignment through a Game-theoretic Lens: A Survey",
+      "url": "https://arxiv.org/abs/2608.27910",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "EMNLP 2026",
+      "authors": "Yanan Cai, Zhongrui Zhao, Zhigang Lu, Ickjai Lee, Wei Emma Zhang, Minhui Xue, Yihong Zhang, Shuchao Pang, Wei Xiang",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Surveys AI alignment through game theory, organizing work around heterogeneous preferences, competing alignment priorities, and temporal dynamics, including social-choice and pluralistic-alignment approaches.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2608.23026",
+      "title": "Beyond Surface Cues: Disentangling Sociocultural Signals in Multilingual LLMs",
+      "url": "https://arxiv.org/abs/2608.23026",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Yuanjun Feng, Tanzhou Liu, Stefan Feuerriegel, Yash Raj Shrestha",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Investigates how multilingual LLMs respond to distinct sociocultural signals, using a multi-agent audit to separate contextual cultural understanding from reliance on surface cues.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2608.29492",
+      "title": "CoCoA: Context-Conditional Cultural Alignment for Large Language Models",
+      "url": "https://arxiv.org/abs/2608.29492",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "EMNLP Findings 2026",
+      "authors": "Kyungdon Lee, Wei Xu, Alan Ritter, Dong-Ho Lee, JinYeong Bak",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes CoCoA for context-conditional cultural alignment, adapting model behavior to culturally relevant context rather than imposing a fixed national profile.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2608.22411",
+      "title": "Don' t Box Me In: Dynamic Cultural Adaptation and Cognitive Tracking for Social Understanding",
+      "url": "https://arxiv.org/abs/2608.22411",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "EMNLP Findings 2026",
+      "authors": "Chongyuan Dai, Yaling Shen, Shengeng Tang, Hui Ma, Jinpeng Hu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces dynamic cultural adaptation and cognitive tracking for social understanding, aiming to update cultural conditioning as interaction context evolves rather than boxing users into static categories.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2608.10503",
+      "title": "Every Token Counts: Exact Likert-Scale Distributions for Measuring LLM Attitudes and Biases",
+      "url": "https://arxiv.org/abs/2608.10503",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Davood Wadi, Mohsen Ghodrat, Matthew Philp",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Measures LLM attitudes by extracting exact probability distributions over Likert response tokens instead of sampled answers, illustrating the approach with consumer ethnocentrism and related biases.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
+      "id": "2608.12669",
+      "title": "From Fair Representation to Just Recognition in Generative AI",
+      "url": "https://arxiv.org/abs/2608.12669",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "AIES 2026",
+      "authors": "Severin Engelmann, Daniel Susser",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Argues that fair representation in generative AI is insufficient without just recognition and participatory parity, drawing on Nancy Fraser to frame whose identities and perspectives alignment should recognize.",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2608.11528",
+      "title": "Group Alignment-Induced Sycophancy: A Two-Sided Evaluation of Steerable Pluralistic Alignment",
+      "url": "https://arxiv.org/abs/2608.11528",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Haokai Zhao, Yunze Xiao, Weihao Xuan, Flora Salim, Benjamin Tag, Aditya Joshi",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Evaluates demographic-group steering from two sides: gains in intended group alignment and induced sycophancy, distinguishing faithful target representation from excessive agreement.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2608.27402",
+      "title": "How Language Models Organize and Structure Moral Knowledge",
+      "url": "https://arxiv.org/abs/2608.27402",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Orion Reblitz-Richardson",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Probes how language models organize moral knowledge in representation space, studying Moral Foundations geometry and how moral concepts combine in dilemmas.",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Representation and Embedding"
+      ]
+    },
+    {
+      "id": "2608.15354",
+      "title": "Incoherent by Design? On the Moral Self-Consistency of LLMs",
+      "url": "https://arxiv.org/abs/2608.15354",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Pegah Nokhiz, Aravinda Kanchana Ruwanpathirana, Helen Nissenbaum",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Examines moral self-consistency across prompting conditions and ethical frameworks, showing why a model's apparent moral stance should not be treated as a stable, coherent value system.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Robustness, Stability, and Consistency"
+      ]
+    },
+    {
+      "id": "2608.26849",
+      "title": "LiveSim: Simulating Environment-Shaped Users in Multi-Agent Live-Stream Ecosystems",
+      "url": "https://arxiv.org/abs/2608.26849",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Jiaqi Xu, Yiran Qiao, Jing Chen, Qiwei Zhong, Xiang Ao, Xueqi Cheng",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces LiveSim for multi-agent live-stream ecosystems with environment-shaped viewer behavior, editable behavioral hypotheses, and reflective updates, including analysis of risky-content dynamics.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2608.30902",
+      "title": "Low-Resource Preference Adaptation of LLMs via Activation-Based Label Propagation",
+      "url": "https://arxiv.org/abs/2608.30902",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "EMNLP 2026",
+      "authors": "Alessio Galatolo, Meriem Beloucif",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes activation-based label propagation for adapting LLMs to group-specific preferences with limited labeled feedback, followed by preference optimization.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Training-based Alignment and Value Injection",
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2608.29266",
+      "title": "Measurement Validity in LLM Cultural Alignment",
+      "url": "https://arxiv.org/abs/2608.29266",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "An Duy Nguyen, Muhammad Aurangzeb Ahmad",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Examines measurement validity in LLM cultural alignment, questioning whether cultural maps and evaluation procedures measure the cultural constructs they claim to capture.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2609.00491",
+      "title": "MemeBridge: A Dataset for Benchmarking and Mitigating the Bidirectional Cultural Gap in Meme Interpretation",
+      "url": "https://arxiv.org/abs/2609.00491",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "KDD 2026",
+      "authors": "Hangxiao Zhu, Suliu Qin, Zhuoyan Li, Ming Jiang, Yu Zhang, Meng Xia",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces MemeBridge for bidirectional Chinese-English cultural interpretation of memes, benchmarking cultural gaps and studying approaches to mitigate them.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2608.19621",
+      "title": "Mitigating Identity Essentialism in LLM Agents with Longitudinal Life Trajectories",
+      "url": "https://arxiv.org/abs/2608.19621",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Hexi Wang, Yujia Zhou, Bangde Du, Weihang Su, Xinyuan Cao, Qingyi Pan, Qingyao Ai, Yueyue Wu, Min Zhang, Yiqun Liu",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces longitudinal life-trajectory memory for LLM agents to mitigate identity essentialism, allowing social identities and behavior to evolve rather than remain fixed demographic stereotypes.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2608.30065",
+      "title": "Pak3H: Evaluating the Cost of Cultural Mismatch in LLM Alignment with a Human-Contextualized Urdu Benchmark",
+      "url": "https://arxiv.org/abs/2608.30065",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Abdullah Hashmat, Usman Naseem, Agha Ali Raza",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces Pak3H, a human-contextualized Urdu benchmark for helpfulness, harmlessness, and honesty, examining the alignment costs of cultural mismatch in low-resource settings.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2608.14522",
+      "title": "Participatory Moral AI Is Not Neutral: The Invisible Hand of Developers",
+      "url": "https://arxiv.org/abs/2608.14522",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Taenyun Kim, Edyta Bogucka, Daniele Quercia",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies how upstream developer choices in participatory moral AI, including scope, participant selection, and framing, shape elicited moral judgments before preference aggregation occurs.",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering"
+      ],
+      "subcategories": [
+        "Foundations and Pluralistic Alignment"
+      ]
+    },
+    {
+      "id": "2608.19689",
+      "title": "Rethinking the Evaluation and Optimization of LLM-Based Social Simulation",
+      "url": "https://arxiv.org/abs/2608.19689",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Pei Wang, Xu Chen, Ji-Rong Wen",
+      "org": "",
+      "code": "",
+      "project": "https://yupei-wang.github.io/rethinking-social-simulation/",
+      "summary": "Proposes subjectivity-aware evaluation and SALT soft-label training for social simulation, emphasizing human response distributions; the introduced SubjSim dataset remains pending public release.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
     {
       "id": "2608.00023",
       "title": "Role Steering of Language Models for Social Simulations",
@@ -43,6 +1615,46 @@
       ]
     },
     {
+      "id": "2608.23411",
+      "title": "STONIC: A Layered Measurement Contract for LLM Value Profiling",
+      "url": "https://arxiv.org/abs/2608.23411",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Andrei Chetvergov, Stepan Ukolov, Timofei Sivoraksha, Alexander Evseev, Danil Sazanakov, Mikhail Solovev, Sergey Bolovtsov",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes a layered measurement contract for LLM value profiling and tests how response modality, scoring, and configuration choices affect the stability of measured value profiles.",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Robustness, Stability, and Consistency"
+      ]
+    },
+    {
+      "id": "2609.05514",
+      "title": "The Failure Happens Before the Drift: The Social Dynamics of Values in LLM Agent Societies",
+      "url": "https://arxiv.org/abs/2609.05514",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Farah Atif, Sougata Saha, Monojit Choudhury",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Studies value trajectories in World Values Survey-grounded LLM-agent societies, finding that failures of initial population representation can precede subsequent conversational drift.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
       "id": "2608.10327",
       "title": "Toward a Theory of Value in AI Alignment",
       "url": "https://arxiv.org/abs/2608.10327",
@@ -60,6 +1672,66 @@
       ],
       "subcategories": [
         "General LLM Alignment Surveys"
+      ]
+    },
+    {
+      "id": "2608.29209",
+      "title": "Toward Cultural Alignment: Human-Centered Evaluation of Multimodal AI Stories Across Five African Communities",
+      "url": "https://arxiv.org/abs/2608.29209",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "EMNLP Findings 2026",
+      "authors": "Millicent Ochieng, Felermino D. M. A. Ali, Elizabeth A. Ankrah, Najeeb Gambo Abdulhamid, Migisha Boyd, Stephanie Nyairo, Mercy Muchai, Samuel Chege Maina, Aditya Vashistha, Anja Thieme, Jacki O'Neill",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Uses community-centered human evaluation of multimodal AI stories across five African communities to assess cultural alignment beyond generic quality metrics.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2608.27127",
+      "title": "TransMeme: A Multi-Agent Framework for Cross-Cultural Meme Transcreation",
+      "url": "https://arxiv.org/abs/2608.27127",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "ACM MM 2026",
+      "authors": "Jingyi Zheng, Yule Liu, Zifan Peng, Tianyi Hu, Yuemeng Zhao, Xinhu Zheng, Xinlei He",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Introduces TransMeme, a multi-agent framework for Chinese-English meme transcreation that seeks to preserve cultural intent, tone, and image-text coherence, with human evaluation.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2608.22438",
+      "title": "When Persona Simulations Are Informative: Graph-Structured Signals for Pluralistic Opinion Sensing",
+      "url": "https://arxiv.org/abs/2608.22438",
+      "year": "2026.08",
+      "pubKey": 202608,
+      "venue": "arXiv",
+      "authors": "Taehyeon An, Jaehyeong Park, Donghyuk Shin",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "Proposes graph-structured signals for identifying when persona-based simulations provide informative opinion estimates, emphasizing diagnostic conditions rather than assuming all synthetic responses are useful.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
       ]
     },
     {
