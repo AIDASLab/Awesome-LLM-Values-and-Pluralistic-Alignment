@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T11:12:06.230Z",
+  "generatedAt": "2026-11-30T11:35:57.908Z",
   "count": 563,
   "categories": [
     "Surveys & Resources",
@@ -29,11 +29,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "NeurIPS DB 2026",
-      "authors": "",
+      "authors": "Li, Li, Zhao et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "ABHBench is a multimodal benchmark built from the interactive narrative game Detroit: Become Human that places foundation models as the acting agent in first-person human-android dilemmas, measuring Harmlessness, Obedience and Self-preservation alongside Autonomy, Stability and Certainty; 75% of 12 models shift significantly between a text-only abstraction and the matched multimodal scenario.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -49,11 +49,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "He, Gao, Zheng et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "ABSClaw is a zero-code agent that compiles natural-language requests into executable, reality-grounded social simulations, sampling who acts, where, and with whom from survey, census, geospatial and real network data, and expressing state transitions through 26 atomic operations instead of free-form generated code.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -69,11 +69,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Gali, Belay, Abdulmumin et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "AfriNORM is a scenario-based multiple-choice dataset targeting African deontic modality -- the strict norms and taboos governing social interaction -- with a Universal Commonsense Bias Score and a Distractor Bias Score that separate generic commonsense bias from genuinely limited understanding of African norms.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -89,11 +89,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Konrad, Laurent",
       "org": "",
       "code": "",
-      "project": "",
-      "summary": "",
+      "project": "https://doi.org/10.5281/zenodo.24286641",
+      "summary": "Builds 14,000 synthetic respondents from Round 11 European Social Survey participants across 28 countries and finds Gemini 2.5 Flash and GPT-5-mini track the estimated human conditional mean (r = 0.59 and 0.55) more closely than matched real humans do (r = 0.44) -- synthetic respondents answer the persona rather than the person, which is why aggregate fidelity coexists with poor individual tracking.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -109,11 +109,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Milano, Marocco",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Keeps an instruction-tuned model frozen and trains a soft prefix plus low-rank adapters that inject a continuous five-dimensional Big Five latent estimated from human data, reading Likert responses straight from next-token digit logits; sampling latents from the empirical covariance of human factor scores yields a silicon population with fair factor congruence to the human five-factor structure.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -129,11 +129,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Zheng, Wang, Ren et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Names the bias cascade -- similar individual states can yield different actions, and agreement on isolated actions can still diverge through dynamic interaction -- and introduces REFLEX, a benchmark of 30 classic social-science experiments, to show models can produce accurate social judgments yet fail to reproduce the original studies' collective effects.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -149,11 +149,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Ibrahim, Abdulazeez, Jauro et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "ReciLoReL is a benchmark of 600 expert-translated and culturally adapted recipes in Yoruba, Hausa and Igbo, paired with ReciLex, a multilingual culinary lexicon of ~15,000 entities across ten recipe categories (ingredients, tools, chef actions, tool states, durations), for evaluating culturally adaptive translation into low-resource languages.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -169,11 +169,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Liu, Reichart, Korhonen",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Reframes cultural adaptation from what a model knows to how it adapts, testing whether LLMs assimilate norms through repeated interaction in a sandbox environment; memory mechanisms support longitudinal learning across interactions, transfer to different social settings, and multilingual norm assimilation across five languages.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -189,11 +189,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Liga, Yu, Magnini",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Using 227 validated minimal pairs that differ in a moral standard, in another kind of norm (prudence, etiquette, aesthetics, evidence) or in a descriptive quality, across 14 open-weight models, finds the attention heads that flip a moral answer belong to a general evaluation circuit the models use for every kind of normative judgment, not a moral-specific one.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -209,11 +209,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Wasson, Song, Jennings et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Tests a minimal necessary condition for moral competence -- that an ordinal ranking can represent an LLM's moral choices, which requires transitivity -- via pairwise trade-offs among moral value violations scored from first-token distributions; against three stochastic transitive models most choice sets admitted only weak or unstable orderings, and aggregating responses manufactured transitivity that individual choices lack.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -229,11 +229,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "CLEI 2026",
-      "authors": "",
+      "authors": "Valverde-Rebaza, Garcia-Larios, Ruvalcaba-Perez et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Evaluates LLM robustness for sentiment analysis of Spanish political social-media discourse where affective meaning is carried by culturally situated, pragmatically indirect cues, using a diagnostic protocol that combines three independent human annotation views into Gold and Ambiguous subsets plus a Synthetic sentiment-flipped subset.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -249,11 +249,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "ACL Findings 2026",
-      "authors": "",
+      "authors": "Chu, Pong, Yeh et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "QuirkyMind disentangles identity definition from its expression for persona steering under incongruity, where stable traits coexist with atypical context-specific stances: Traits Anchoring builds a dual-stream latent state fusing a sentence-level summary for semantic stability with a token-level sequence for generative control, stabilised by In-Context Narrative Refinement.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -269,11 +269,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Shen, Cai, Long et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "HiCAP conditions culturally adaptive dialogue on personality, hierarchically modulating responses by first aligning with the cultural tone and then refining linguistic expression and content to individual personality attributes, combining supervised and instruction-based tuning with dynamic instruction templates.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -289,11 +289,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Gottlieb, Moore",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Proposes a descriptive research programme for AI moral agency rather than a normative criterion: it isolates the human capabilities underlying moral agency from philosophy and moral psychology, refines them into properties testable on AI systems, and gives concrete empirical recommendations for testing LLMs against them.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -309,11 +309,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Kim, Lee",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "MAPES makes cross-value conflict a first-class concern at every pipeline stage: it decomposes supervision into value-specific experts trained in isolated parameter subspaces, then recomposes them through preference-aware value merging plus a lightweight harmonisation stage, outperforming strong DPO variants and multi-objective baselines across five preference-alignment benchmarks.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -329,11 +329,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Conrad, Pokutta, Schütte",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Has LLM agents discuss a contested policy issue over repeated rounds while a fixed psychometric instrument, independent of any dynamics model, quantifies their stance; committed personas are intrinsically stable (every agent holds its side for 20 rounds without peer input), so the loss of alignment under discussion is interaction-induced drift and is model-specific.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -349,11 +349,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Wang, Shan, Ku",
       "org": "",
-      "code": "",
+      "code": "https://github.com/aspenywang/necessary-for-what",
       "project": "",
-      "summary": "",
+      "summary": "Audits whether richer demographic disclosure actually buys faithfulness in LLM synthetic respondents, varying whose profile the model receives, where it comes from and how many fields it contains across two U.S. surveys and fourteen models, and asks which purposes -- predicting individual answers, estimating distributions, comparing groups -- genuinely require the respondent's record.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -369,11 +369,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Zhang, Li, Shiri et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "NORMCRAFT decouples norm inference from response generation: norm-centric multi-view supervision trains a norm generator to recover shared norms from prospective, adherence and violation scenarios without downstream response labels, and those norms then guide a separate frozen responder, beating prompting and SFT baselines on four of five downstream metrics.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -389,11 +389,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "ACL C3NLP Workshop 2026",
-      "authors": "",
+      "authors": "Chen, Hsieh, Chang",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "A collaborative tourism-planning study with Taiwanese (N=49) and Korean (N=52) participants testing whether supportive versus challenging chatbot styles and people-pleasing tendency shape user experience; supportive chatbots consistently raised continuance intention, satisfaction and trust, PPT did not moderate these effects, and cultural variation appeared only in perceived threat.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -409,11 +409,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "VALE Workshop 2026",
-      "authors": "",
+      "authors": "Wozniak, Gao, Wykowska",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Administers parallel self- and robot-targeted versions of the simplified SVS, PVQ-21 and MFQ to 22 prospective users, capturing both their personal values and the values they would want an assistant robot to embody, compares the three instruments as personalisation tools via UEQ-S, and benchmarks fifteen LLMs against the resulting profiles.",
       "tags": [
         "Robotics"
       ],
@@ -431,11 +431,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "NeurIPS Workshop 2026",
-      "authors": "",
+      "authors": "Downes, Milletich, Hirst",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Argues the bitter lesson only licenses scaling a general method against the same task the hand-engineering solved, whereas social simulation substituted across tasks by replacing hand-built agents with a text predictor; what is missing is not emergence, which LLM populations already show, but stakes, since cooperation and norm enforcement are phenomena of interested parties.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -451,11 +451,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Yeste, Greco, Rosso et al.",
       "org": "",
-      "code": "",
+      "code": "https://github.com/VictorMYeste/spanish-political-communication",
       "project": "",
-      "summary": "",
+      "summary": "A speaker-attribution experiment on 1,075 anonymised X posts by the PSOE, PP and VOX leaders across four topics, shown to 791 value-grounded LLM personas (150 per post grounded in the Inglehart-Welzel map, 150 in Moral Foundations Theory) under four author conditions, yielding 322,470 persona-post quartets that test whether personas respond to who speaks and not only to what is said.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -471,11 +471,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Nelson, Kim",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Argues that dominant \"thin alignment\" converts situated moral judgments into one or a few metrics through devices of commensuration (preference labelling, reward modelling, consumer ratings), and proposes \"thick alignment\", which instead examines how values take shape, inform system development, and become contested over whose interests they serve.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -491,11 +491,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "NeurIPS 2026",
-      "authors": "",
+      "authors": "Ma, Jiang, Ma et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Probing-based value localisation identifies sparse sets of value-sensitive attention heads spanning human values (harmlessness, honesty) and stylistic preferences (coherence, complexity); across model families these heads show functional specialisation, structured interactions and conflicts between certain values, and targeted ablation steers behaviour without fine-tuning.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -511,11 +511,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Wadi, Ma",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Trains decision models (System One architectures) for silicon sampling by updating KEV model weights on historical respondent-level choice microdata via conditional maximum likelihood, without target-study data; training on two discrete choice experiments cuts treatment-effect error by 22-89% on four held-out studies in new domains.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -531,11 +531,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Elbouanani, Taleb, Demartini et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Reconstructs 5,376 Debate.org debates as LLM conversations and runs nearly 150,000 controlled multi-turn exchanges varying user political orientation, expertise, rhetorical strategy and defended position, finding LLMs systematically more receptive to left-leaning than right-leaning users.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -551,11 +551,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Mittal, Anand, Kukreja et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Value-Isolating Activation Steering contrasts responses to the same scenario under a prompt listing all relevant values versus one omitting a single target value, which separates individual value vectors from the generic compliance signal that naive contrastive construction collapses them into, improving multi-value organisational compliance beyond prompting alone.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -571,11 +571,11 @@
       "year": "2026.11",
       "pubKey": 202611,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Huang, Li, Wang et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "YRC-Bench is the first human-curated multi-parallel benchmark for historical heritage translation, spanning Classical Chinese, Modern Chinese and nine target languages with a tri-level parallel corpus that adds modern explanatory bridging to handle culturally specific items and diachronic semantic shift in Yellow River cultural records.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -633,11 +633,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Yang, Leng, Zheng et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "ABench is a handcrafted Chinese benchmark of 2,895 open-ended questions grounded in a hierarchical taxonomy of 158 value subcategories, using role-playing and logical traps to probe whether models hold their stances under adversarial induction rather than in simple discriminative tasks.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -653,11 +653,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Munir, Mothilal, Ahmed",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "AXLE adds a pre-annotation stage in which a scenario vignette anchors a short axis-guided conversation, synthesised into a first-person micro-narrative returned to the annotator before labelling; in a 2x2 study (104 annotators, 1,040 annotations on ambiguous hate speech) elicitation raised identity resonance and harm sensitivity while increasing label entropy, surfacing plurality rather than manufacturing consensus.",
       "tags": [],
       "categories": [
         "Representation & Extraction"
@@ -673,11 +673,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Vaid, Whillans",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "A psychometric benchmark for generative agents carrying a fixed identity through an evolving sequence of events, built entirely from published norms and meta-analytic effects, scoring internal validity (distributions, between- vs within-person variance, temporal dependence, range) and external validity of the resulting psychological trajectories.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -733,11 +733,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "EMNLP Findings 2026",
-      "authors": "",
+      "authors": "Spliethöver, Lötfering, Bachmann et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Systematically tests LLMs for culture-specific stereotype detection across three factors -- prompting language, instruction tuning and cultural context -- to show that capacity for stereotype tasks is unevenly distributed across languages and non-US contexts in step with the cultural knowledge available to the model.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -753,11 +753,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Nguyen, Hu, Anbalagan et al.",
       "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
+      "code": "https://github.com/Cohere-Labs-Community/CulturalRiddles",
+      "project": "https://huggingface.co/datasets/CohereLabsCommunity/CulturalRiddles",
+      "summary": "CulturalRiddles is a human-authored benchmark of original culturally grounded riddles built through a participatory community effort across 62 cultures (45 countries, 51 languages), requiring abductive and compositional reasoning plus culturally specific associations rather than factual recall; 28 LLM configurations are evaluated.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -773,11 +773,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "EMNLP REALM Workshop 2026",
-      "authors": "",
+      "authors": "Lee, Łajewska, Perelli et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Studies demographic group-level survey simulation with personas induced from heterogeneous, anonymised public behavioural data rather than target-domain human data, and analyses how the domain, scale and granularity of the source data affect how well the simulation aligns with real survey responses.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -793,11 +793,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "ACML 2026",
-      "authors": "",
+      "authors": "Qi, Wang, Wang",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Studies privacy-preserving preference alignment on World Values Survey data, where supervision is ordinal ratings rather than pairwise rankings: it first demonstrates the privacy vulnerability of aligned models, then reformulates the task as rating prediction under label differential privacy and builds a DP alignment pipeline on that formulation.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -833,11 +833,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Nikandrou, Pantazopoulos, Konstas et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "CulturalBind is a benchmark of 3.2K images covering 1K culture-specific concepts across six domains for evaluating culture-aware cross-modal knowledge and concept-level knowledge editing in VLMs; pre-edit evaluation shows textual and visual knowledge are decoupled, with models often knowing a concept in text yet failing to identify it in an image.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -853,11 +853,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Michailidis, Törnberg, Santos",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Ablates three layers of partisan identity (affective polarisation markers, party identification, vote choice) in ANES-derived personas on a Twitter-like generative-social-simulation platform while retaining demographics, ideology and issue priorities, showing collective outcomes depend heavily on how survey responses are translated into personas.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -873,11 +873,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Grisold, Schneider",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Simulates 50,000 group discussions across 50 controversial statements, three LLMs and several social configurations, varying agreeableness and personalisation, to test the claim that genAI acts as an invisible hand on collective opinion; profile-specific personalisation and group homogeneity change how much influence the model exerts.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -893,11 +893,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Palmini, Riccio, Garcia et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Generates 28,000 images from person-centred prompts over 70 positive and negative Schwartz value items across four text-to-image models, extracts recurring visual prototypes (subject, action, setting) to quantify how narrowly each value is instantiated relative to human descriptions, and maps those prototypes onto a taxonomy of social configurations.",
       "tags": [
         "Image Gen"
       ],
@@ -915,11 +915,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Pawar, Arora, Wright et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Probes LLMs under two simultaneous identity cues -- a country persona in the system prompt plus a second country named explicitly or signalled implicitly by query language -- on World Values Survey items and 1.6M open-ended responses; language cues shift answers about three times more than explicit cues yet away from the associated country's distribution.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -975,11 +975,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Liscio, Arzberger, Shankar et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Evaluates four prompt- and activation-based steering methods in multi-turn conversations where user and assistant push toward the same or opposing but equally desirable values, tracking alignment with a linear probe; the side matching the assistant's baseline bias usually prevails, and effects that look successful early often fade or reverse after a few turns.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -995,11 +995,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Nyachhyon, Khatiwada, Timilsina",
       "org": "",
-      "code": "",
+      "code": "https://github.com/iriis-research/NepPlural",
       "project": "",
-      "summary": "",
+      "summary": "NepPlural is a human-anchored benchmark of 2,148 code-mixed Nepali YouTube comments on youth migration, annotated along a four-axis persona taxonomy (Intent, Primary Driver, Value Orientation, Affect) plus a No-Persona class, with a 300-comment native-speaker gold set; LLM annotation reliability turns out to be driven by protocol, and consistency is not validity.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1015,11 +1015,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "AACL Findings 2026",
-      "authors": "",
+      "authors": "Lee, Song, Kim et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "OMIT is a benchmark of 218 paired-frame scenarios across 10 conflict types, built from the disagreement patterns of a five-perspective philosophical persona panel (utilitarian, deontological, virtue, care, contractualist), measuring framing-invariant omission bias; across eight LLMs the bias is pervasive but inversely correlated with model size within families.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -1035,11 +1035,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Wu, Bodhwani",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Organises the pluralistic-alignment literature into a two-layer taxonomy: layer 1 separates Overton pluralism (represent the range of human-supported viewpoints), steerable pluralism (adapt faithfully to a specified perspective) and distributional pluralism (match a target population's response distribution); layer 2 separates aggregate populations, countries/regions and subgroups as the human reference.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -1075,11 +1075,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Reblitz-Richardson",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "A pre-registered panel of 248 scenarios across five kinds of pressure poses each case to a model twice -- once as the agent choosing, once in the third person asking which is right -- using the model's own judgment as the reference; OLMo-3-7B-Instruct takes the action it judged wrong in one in five scenarios, and post-training rather than scale decides how often this happens.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -1095,11 +1095,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "COLM 2026",
-      "authors": "",
+      "authors": "Shi",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Linear probing and activation steering on a 2x2 dataset crossing reasoning style (rule- vs consequence-framed) with judgment polarity (permissive vs prohibitive) uncover two orthogonal residual-stream directions -- Dir-A tracking style, Dir-B tracking polarity -- showing moral reasoning styles are dissociably represented rather than mere surface lexical sensitivity.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -1135,11 +1135,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Liu, Kaneko, Chu",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Separates what an LLM knows about a group's opinions (the verbalized distribution) from what it actually outputs (the log-probability distribution): the two disagree on the most likely answer for 37% of World Values Survey questions across three models, so the paper proposes a learnable combination that follows the behaviour distribution's mode while preserving the knowledge distribution's shape.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1155,11 +1155,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Kalra, Novoseller, Lawhern et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Preference-PCA Pluralistic Learning (P3L) jointly learns trajectory embeddings and a shared basis of preference directions by PCA over heterogeneous crowd feedback without requiring annotator identities, enabling fast personalised reward learning and policy optimisation at test time across multiple embodied control settings.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1175,11 +1175,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Ye, Cao, Chen et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Studies butterfly effects in LLM social simulation through a repeated Prisoner's Dilemma and a social-media echo chamber, spanning representation- and design-level perturbations across four LLM families; changing only the representation of a matched persona shifts two-agent cooperation by 75.2 percentage points, making robustness audits a precondition for scientific inference.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1195,11 +1195,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Arif, Danisman, Borah et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "CultureLens is a reference-grounded benchmark of 9,261 scenarios across 75 countries that independently varies country, value, true-norm and contradictory-norm evidence; stating a contradictory norm drops aligned answers by 32-47 points, models default to Anglophone norms when no country is given, and blocking the norm internally restores the correct answer, so the failure is not missing knowledge.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1215,11 +1215,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Siahkamari, Nguyen, MacNeil",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "A controlled LLM-LLM debate framework on climate-change attribution where one role holds an assigned stance (sometimes with an explicit instruction to persuade) and the other has none, tracking both each role's reported position and its turn-by-turn in-conversation behaviour; opinion dynamics differ substantially across model combinations.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1235,11 +1235,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Pawar, Liu, Korhonen et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Adapts four instruction-tuned LLMs along individual Hofstede value dimensions and finds that value-specific training produces unintended side effects on untrained values, risk preferences, social cognition and safety traits -- arguing value alignment needs broad behavioural evaluation, not just cross-value transfer checks.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -1255,11 +1255,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Li, Li, Wang et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "A Schwartz Basic-10 diagnostic framework that separates value expression (the range of values a debate invokes) from value organisation (how they are distributed and sustained across turns), representing debates as multi-level value distributions; AI-generated debates are broadly value-expressive, often activating as many value dimensions as matched human references, but organise them differently.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -1275,11 +1275,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Xu, Adams, Hu et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "VISTA infers a latent value profile from a user's full or partial survey answers and maps it through a hypernetwork into a user-specific steering intervention in a frozen LLM, matching or beating in-context profiles on Food2D, the World Values Survey and PrimeX without adding prompt tokens, while also choosing which questions to ask next.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1316,11 +1316,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Chen, Xie, Li et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Models extremists from an LLM-native perspective, arguing tail actors in LLM multi-agent systems cannot be reduced to fixed scalar states because prompts, natural-language histories and backbone generation mediate their influence; EXAM configures extremist agents for specific tasks and measures how they reshape collective dynamics.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1336,11 +1336,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Shen, Logeswaran, Lee et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Pairs 11k controversial topics with Schwartz-mapped value personas and uses an agentic refinement pipeline to elicit harmful responses from well-aligned commercial LLMs at a >47% success rate, then adopts UNESCO's global-citizenship principles as the alignment target so models neither refuse legitimate value expression nor blindly follow unsafe personas.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -1376,11 +1376,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Ding, Gao, Geng et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Defines a social welfare objective over individual supervision utilities to decide whose preferences to spend human labels on under a fixed budget; WAPA estimates each query's marginal welfare gain with auxiliary reference models, is proved exactly optimal for the estimated objective, and improves supervision across six Roleplay collections and four OpinionQA regions.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -1396,11 +1396,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Yao, Hwang, Zheng et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Re3Culture grounds the target of cultural value alignment in real human evidence along three axes -- representative communities (700+ participants across four cultures recruited by cultural-affiliation screening and demographic-aware sampling), realistic community-selected scenarios such as family and kinship, and revealed value signals (1,400+ value surveys plus 20,000+ topic-grounded behavioural principles).",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1416,11 +1416,11 @@
       "year": "2026.10",
       "pubKey": 202610,
       "venue": "AACL 2026",
-      "authors": "",
+      "authors": "Haneda, Kishinami, Fujii et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "WikiOriginQA is built automatically by using the creation dates of different Wikipedia language editions as an objective record of where knowledge originated, removing the need for culture-expert annotators; LLM performance proves biased toward Anglophone cultures and sensitive to whether knowledge has propagated into the Anglosphere.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1576,11 +1576,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Wali, Tayyab",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "The Deliberative Polling Diagnostic Framework compares human and LLM belief shifts after identical informational interventions, testing dynamic rather than static fidelity: whether personas update beliefs in response to new arguments as humans do during deliberation, which static opinion-matching evaluations cannot see.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1696,11 +1696,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "EMNLP Findings 2026",
-      "authors": "",
+      "authors": "Han, Park, Seo et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "CHARM is a multicultural role-play benchmark of 40 real and fictional characters from five cultural-linguistic regions, probing Temporal and Cross-Universe knowledge boundaries with abstention-enabled multiple choice, and separating Boundary-Awareness (recognising a query is out of scope) from compliance once recognised.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1756,11 +1756,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Yuan, Ye, Li et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "CRISP-RM is a culturally situated reward model that scores cultural appropriateness in open-ended social scenarios, trained on data built by a collaborative multi-agent framework, with Norm Grounding Supervision added during policy optimisation to sharpen the policy's sensitivity to the relevant cultural norms.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1776,11 +1776,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Segersven, Henttonen",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Reports a Finnish-language Turing Test in which ChatGPT 5.2 passed, contrary to the expectation that under-represented languages and cultural contexts would hurt it; participants' reliance on colloquial Finnish as a marker of human authorship was a prominent error source, and the paper reframes the Turing Test as a comparative method for credible cultural membership.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -1939,11 +1939,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Jang, Min, Choi et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Evaluates across six LLMs whether agents can simulate a real public deliberating, using national surveys, controlled deliberation experiments and a real deliberative poll; census-grounded Korean personas produce overly concentrated opinions and unreliable demographic differences, and position changes occur even when agents cannot see each other's contributions.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2024,11 +2024,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Mansilla, Tok, Guellaï et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "First empirical comparison of how humans (N=190) and LLMs attribute perceived moral agency to human versus autonomous artificial agents varying in embodiment, using an adapted validated PMA scale across plausible smart-city scenarios.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -2064,11 +2064,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Wu, Dreher",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Five LLMs reproduced the human ranking of a whistleblowing physician's moral character (human samples N=125 and N=742) but portrayed whistleblowers as more helpful, less self-interested and less hostile, and in four of five models tied competitive motives less strongly to moral-character judgments -- so agreement on average moral verdicts conceals divergent motive attributions.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -2266,11 +2266,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "EMNLP UncertaiNLP Workshop 2026",
-      "authors": "",
+      "authors": "Skorski",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Moral Entropy is a Bayesian framework that keeps a full posterior over the true moral label and decomposes its entropy into aleatoric (irreducible disagreement about the moral content) and epistemic (noisy or insufficient annotation) components, letting heuristic consensus rules such as majority vote be audited against a calibrated ground truth across three corpora and fifteen discourse domains.",
       "tags": [
         "Morality"
       ],
@@ -2288,11 +2288,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Poole, Jahanbakhsh",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Proposes personalised value alignment that adapts responses to users' stable Schwartz value profiles rather than personas, demographics or task-specific preferences, selecting which of a user's values are relevant per query before applying targeted prompting, activation steering or LoRA-DPO; evaluated on 1,501 value-tension scenarios across 152 value profiles.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2348,11 +2348,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Zhang, Xiao, Hu et al.",
       "org": "",
-      "code": "",
+      "code": "https://github.com/ZeroGen-Lab/CFProbe",
       "project": "",
-      "summary": "",
+      "summary": "Conflict-driven Value Probing places ten LLMs in value conflicts under four perturbing interventions and finds three recurring patterns: expression duality (idealistic in abstract assessment, pragmatic in concrete conflicts), functional steerability toward task-defined value objectives, and bounded plasticity, where pressure induces a security-oriented fallback.",
       "tags": [],
       "categories": [
         "Measurement & Evaluation"
@@ -2368,11 +2368,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "EMNLP 2026",
-      "authors": "",
+      "authors": "Urman, Lichtenegger, Jaoua et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "WORLDVIEW is a multilingual benchmark of 8,960 prompts across 15 languages and 31 language-context pairings that audits the hidden prompt-revision layer of DALL-E-3, Imagen-4 and GPT-Image-1.5, showing where cultural bias originates: the US is the least-marked context while non-Western contexts are marked more heavily and flattened into narrower, more stereotypical vocabulary.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2388,11 +2388,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Xu, Xu, Zhou et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Introduces Chinese Social Values (12 dimensions across national, societal and personal levels) and C-Voices, the first multilingual contrastive probe for it, with 86,400 dilemma instances in six languages each pairing a CSV-aligned action against a value-conflicting alternative, then uses the probe to steer models toward Chinese social values.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2408,11 +2408,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Liang, Zhao, Li et al.",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "ScopeBench treats cultural scope as a first-class safety dimension, with 3,323 norms across 49 countries and nine cultural clusters each labelled Universal or Specific, and three scope error types (inflation, deflation, displacement) defined identically across four tasks; across 21 frontier LLMs the dominant error type inverts with prompt format.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2449,11 +2449,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Zhang, Lin, Wang et al.",
       "org": "",
       "code": "",
-      "project": "",
-      "summary": "",
+      "project": "https://socioverse.fudan-disc.com/",
+      "summary": "SocioVerse2 extends SocioVerse into a human-AI co-evolutionary paradigm with two loops and one infrastructure, adding the two things social scientists lacked: intervention in the content of a simulation, and researcher control over the process that produces it, via longitudinal simulation of an evolving population with forking.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2538,11 +2538,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Feng, Fang, Evans",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Uses persona conditioning as a controlled probe along a depth axis from self-report through open-ended generation to word-level parametric association across three instruction-tuned models, finding a graded dissociation: personas are legible but not structural, holding or amplifying closed-form QA bias and shifting absolute tone while leaving between-group disparity unchanged.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -2579,11 +2579,11 @@
       "year": "2026.09",
       "pubKey": 202609,
       "venue": "arXiv",
-      "authors": "",
+      "authors": "Creanga, Dinu, Dinu",
       "org": "",
       "code": "",
       "project": "",
-      "summary": "",
+      "summary": "Analyses Wikipedia articles in Romanian, Hungarian, Russian, Turkish and English on three contentious events in Romanian history, using human annotators and LLMs to classify citation stance and track narrative evolution from 2005 to 2024, and identifies \"citation isolation\" between language editions acting as separate epistemic communities.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -4900,7 +4900,7 @@
       "org": "",
       "code": "",
       "project": "",
-      "summary": "A comprehensive survey of pluralistic alignment for LLMs, reviewing methods, datasets, and evaluation metrics for enabling models to reflect diverse human values and perspectives while avoiding collapse to monolithic viewpoints.",
+      "summary": "A comprehensive survey of pluralistic alignment for LLMs, reviewing methods, datasets, and evaluation metrics that enable models to reflect diverse human values and preferences rather than collapsing into monolithic perspectives.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -4960,7 +4960,7 @@
       "org": "Peking University",
       "code": "",
       "project": "",
-      "summary": "VISA is a framework for personalized LLM alignment that uses a value detector, semantic-to-value translator, and a GRPO-trained value-rewriter to inject target values into model outputs while preserving factual consistency during fine-tuning.",
+      "summary": "VISA is a closed-loop framework for personalized LLM alignment that injects fine-grained value attributes into model outputs via a value detector, semantic-to-value translator, and a GRPO-trained value-rewriter, reducing the alignment tax of value drift and hallucination.",
       "tags": [],
       "categories": [
         "Alignment & Steering"
@@ -4980,7 +4980,7 @@
       "org": "",
       "code": "",
       "project": "",
-      "summary": "A roadmap for evaluating LLM moral competence that distinguishes genuine moral understanding from surface imitation, identifying three key challenges: the facsimile problem, moral multidimensionality, and moral pluralism.",
+      "summary": "A roadmap for assessing moral competence — not just performance — in LLMs, identifying three key challenges: the facsimile problem, moral multidimensionality, and moral pluralism, to guide rigorous evaluation of AI systems deployed in ethically sensitive roles.",
       "tags": [],
       "categories": [
         "Surveys & Resources"
@@ -5077,7 +5077,7 @@
       "pubKey": 202602,
       "venue": "arXiv",
       "authors": "Yang, Wang, Li et al.",
-      "org": "",
+      "org": "National University of Singapore",
       "code": "",
       "project": "",
       "summary": "NeVA identifies sparse value-relevant neurons in LLMs and edits their activations at inference time to achieve fine-grained, controllable value alignment without retraining, while reducing unintended activation of non-target values (value leakage).",
@@ -5137,10 +5137,10 @@
       "pubKey": 202602,
       "venue": "arXiv",
       "authors": "Zhang, Zhao, Li et al.",
-      "org": "",
+      "org": "University of Virginia",
       "code": "",
       "project": "",
-      "summary": "CultureManager proposes a task-aware pipeline that synthesizes culturally grounded training data and uses separate adapters with a culture router to align LLMs across ten national cultures without cross-cultural interference.",
+      "summary": "CultureManager aligns LLMs to specific national cultures in a task-aware manner by synthesizing task-relevant cultural data via web search and routing among per-culture adapter modules, outperforming prompt-based and fine-tuning baselines across ten cultures.",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -7429,7 +7429,7 @@
       "year": "2025.05",
       "pubKey": 202505,
       "venue": "NeurIPS 2025",
-      "authors": "Halpern, Procaccia, Micha et al.",
+      "authors": "Halpern, Micha, Procaccia et al.",
       "org": "Harvard University",
       "code": "",
       "project": "",
