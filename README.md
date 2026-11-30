@@ -102,7 +102,7 @@
 • <a href="#2️⃣-value-representation-and-extraction">Representation & Extraction</a><br/>
 • <a href="#3️⃣-value-measurement-and-evaluation">Measurement & Evaluation</a><br/>
 • <a href="#4️⃣-value-alignment-and-steering">Alignment & Steering</a><br/>
-&nbsp;<br/>
+• <a href="#5️⃣-other-related-works">Other Related Works</a><br/>
 &nbsp;<br/>
 &nbsp;
 </sub>
@@ -127,9 +127,9 @@
 • <a href="#1️⃣-theoretical-foundations">Theoretical Foundations</a><br/>
 • <a href="#2️⃣-multicultural-alignment">Multicultural Alignment</a><br/>
 • <a href="#3️⃣-overton-pluralism">Overton Pluralism</a><br/>
-• <a href="#4-steerable-pluralism">Steerable Pluralism</a><br/>
-• <a href="#5-distributional-pluralism">Distributional Pluralism</a><br/>
-• <a href="#6-social-simulation">Social Simulation</a><br/>
+• <a href="#4️⃣-steerable-pluralism">Steerable Pluralism</a><br/>
+• <a href="#5️⃣-distributional-pluralism">Distributional Pluralism</a><br/>
+• <a href="#6️⃣-social-simulation">Social Simulation</a><br/>
 &nbsp;<br/>
 &nbsp;
 </sub>
@@ -481,6 +481,7 @@
 <br/>
 
 <a id="content-c"></a>
+<a id="1️⃣-value-theory"></a>
 ## 1️⃣ Value Theory
  
 > Foundational theories that define value structures across individuals, cultures, and political traditions.
@@ -550,6 +551,7 @@
 </details>
 <br/>
 
+<a id="2️⃣-value-representation-and-extraction"></a>
 ## 2️⃣ Value Representation and Extraction
  
 > Methods for identifying, representing, and modeling values in language data and LLM internals.
@@ -649,6 +651,7 @@
 </details>
 <br/>
 
+<a id="3️⃣-value-measurement-and-evaluation"></a>
 ## 3️⃣ Value Measurement and Evaluation
 
 > Benchmarks and evaluation frameworks for measuring value orientation, reasoning, robustness, and behavioral alignment.
@@ -782,6 +785,7 @@
 </details>
 <br/>
 
+<a id="4️⃣-value-alignment-and-steering"></a>
 ## 4️⃣ Value Alignment and Steering
 
 > Approaches for aligning and controlling LLM behavior through training-time and inference-time value interventions.
@@ -885,7 +889,7 @@
 </details>
 <br/>
 
-<a id="5-other-related-works"></a>
+<a id="5️⃣-other-related-works"></a>
 ## 5️⃣ Other Related Works
 
 > Related studies that extend value alignment to adjacent domains such as embodied and human-robot systems, and to human-AI interaction.
@@ -1151,11 +1155,12 @@
  
 </details>
 <br/>
-<a id="4-steerable-pluralism"></a>
+<a id="4️⃣-steerable-pluralism"></a>
 ## 4️⃣ Steerable Pluralism
 
 > On demand, faithfully steer an LLM to represent a specific person, group, persona, or value profile.
 
+<a id="41-steerable-alignment--persona-steering"></a>
 <details open>
 <summary><b>4.1 Steerable Alignment & Persona Steering</b></summary>
 
@@ -1185,11 +1190,12 @@
 </details>
 <br/>
 <br/>
-<a id="5-distributional-pluralism"></a>
+<a id="5️⃣-distributional-pluralism"></a>
 ## 5️⃣ Distributional Pluralism
 
 > Match the model output distribution to a target population distribution of opinions and values.
 
+<a id="51-distributional-alignment"></a>
 <details open>
 <summary><b>5.1 Distributional Alignment</b></summary>
 
@@ -1218,11 +1224,12 @@
 </details>
 <br/>
 <br/>
-<a id="6-social-simulation"></a>
+<a id="6️⃣-social-simulation"></a>
 ## 6️⃣ Social Simulation
 
 > Use LLM agents to simulate people, opinions, and societies (silicon sampling, opinion dynamics, generative-agent societies).
 
+<a id="61-opinion--population-simulation"></a>
 <details open>
 <summary><b>6.1 Opinion & Population Simulation</b></summary>
 
