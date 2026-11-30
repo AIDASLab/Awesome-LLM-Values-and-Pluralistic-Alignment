@@ -1155,6 +1155,7 @@
  
 </details>
 <br/>
+
 <a id="4️⃣-steerable-pluralism"></a>
 ## 4️⃣ Steerable Pluralism
 
@@ -1190,6 +1191,7 @@
 </details>
 <br/>
 <br/>
+
 <a id="5️⃣-distributional-pluralism"></a>
 ## 5️⃣ Distributional Pluralism
 
@@ -1224,6 +1226,7 @@
 </details>
 <br/>
 <br/>
+
 <a id="6️⃣-social-simulation"></a>
 ## 6️⃣ Social Simulation
 
