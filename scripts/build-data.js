@@ -62,9 +62,14 @@ function firstLink(row) {
 }
 
 function parseYear(row) {
-  const m = row.match(/`(\d{4})\.(\d{2})`/);
-  if (!m) return { year: "", pubKey: 0 };
-  return { year: m[1] + "." + m[2], pubKey: Number(m[1]) * 100 + Number(m[2]) };
+  let m = row.match(/`(\d{4})\.(\d{2})`/);
+  if (m) return { year: m[1] + "." + m[2], pubKey: Number(m[1]) * 100 + Number(m[2]) };
+  // Classics tables (Value Theory, Value Pluralism, Social Choice) and some dataset rows
+  // carry a plain un-backticked year. Without this branch they land with year:"" / pubKey:0,
+  // render dateless, and sink to the bottom of "Newest".
+  m = row.match(/\|\s*`?(\d{4})`?\s*\|/);
+  if (m) return { year: m[1], pubKey: Number(m[1]) * 100 };
+  return { year: "", pubKey: 0 };
 }
 
 function parseVenue(row) {
