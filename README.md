@@ -905,6 +905,7 @@
 | [Brief chatbot interactions produce lasting changes in human moral values](https://arxiv.org/abs/2604.21430) | `2026.04` | ![arXiv](https://img.shields.io/badge/arXiv-B31B1B?style=flat-square&logo=arxiv&logoColor=white) | 🧠 Human–AI Interaction |
 | [Value-Based Human–Robot-Interaction: A Perceptual Control Theory Approach Toward Socially Intelligent Agents](https://link.springer.com/chapter/10.1007/978-3-031-99290-2_7) | `2026.02` |    ![venue](https://img.shields.io/badge/SOCUSRA-26-6B7280?style=flat-square) | 🤖 Robotics |
 | [If they disagree, will you conform? Exploring the role of robots’ value awareness in a decision-making task](https://www.jbe-platform.com/content/journals/10.1075/is.25030.pus) | `2025.12` |    ![venue](https://img.shields.io/badge/Interaction_Studies-25-6B7280?style=flat-square) | 🤖 Robotics |
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - |
  
 <br/>
 <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,20&height=2" width="100%"/>
