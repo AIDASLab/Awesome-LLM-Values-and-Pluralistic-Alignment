@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T11:35:57.908Z",
-  "count": 563,
+  "generatedAt": "2026-12-22T08:20:54.887Z",
+  "count": 617,
   "categories": [
     "Surveys & Resources",
     "Datasets & Benchmarks",
@@ -12,16 +12,723 @@
     "Pluralistic Alignment"
   ],
   "counts": {
-    "Surveys & Resources": 59,
+    "Surveys & Resources": 65,
     "Datasets & Benchmarks": 51,
     "Value Theory": 23,
-    "Representation & Extraction": 52,
-    "Measurement & Evaluation": 87,
-    "Alignment & Steering": 67,
+    "Representation & Extraction": 55,
+    "Measurement & Evaluation": 95,
+    "Alignment & Steering": 68,
     "Other Related Works": 9,
-    "Pluralistic Alignment": 240
+    "Pluralistic Alignment": 279
   },
   "papers": [
+    {
+      "id": "2612.29329",
+      "title": "Across Six Countries, Many People Feel Understood by AI, Even Though It Misjudges Their Moral Values",
+      "url": "https://arxiv.org/abs/2612.29329",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Value Profiling",
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2612.22391",
+      "title": "Adaptive AI influence on collective beliefs: From convergence to runaway amplification",
+      "url": "https://arxiv.org/abs/2612.22391",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.16747",
+      "title": "Adaptive Digital Twins of Social Media Users: A Reflective LLM Framework for Long-Horizon Behavior Modeling",
+      "url": "https://arxiv.org/abs/2612.16747",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.09959",
+      "title": "Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration",
+      "url": "https://arxiv.org/abs/2612.09959",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.20240",
+      "title": "BHASHAVEDA: Benchmarking Cultural Knowledge and Contextual Understanding Across Languages",
+      "url": "https://arxiv.org/abs/2612.20240",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2612.16981",
+      "title": "Concordia Island: A Sandbox World for Evaluating Psychology with Generative Agents",
+      "url": "https://arxiv.org/abs/2612.16981",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.29581",
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.17771",
+      "title": "Cultural Alignment in Large Language Models: Temporal Shifts and Version Effects Across Languages and Subcultures",
+      "url": "https://arxiv.org/abs/2612.17771",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "FLLM 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2612.31127",
+      "title": "CulturalSynth: Bridging the WEIRD Gap for More Equitable Cross-Cultural Opinion Predictions",
+      "url": "https://arxiv.org/abs/2612.31127",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation",
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2612.25428",
+      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
+      "url": "https://arxiv.org/abs/2612.25428",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
+      ]
+    },
+    {
+      "id": "2612.01609",
+      "title": "Does Eliciting Preferences Personalize? Stated vs Revealed LLM Attribute Priorities in Human-LLM Interaction",
+      "url": "https://arxiv.org/abs/2612.01609",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "IUI 2027",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Profiling"
+      ]
+    },
+    {
+      "id": "2612.03791",
+      "title": "Evaluating the Relational Fidelity of LLM-Generated Human Belief Networks",
+      "url": "https://arxiv.org/abs/2612.03791",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.12613",
+      "title": "Explicit Interaction Does Not Automatically Provide Predictive Value in LLM-Agent Social Simulation",
+      "url": "https://arxiv.org/abs/2612.12613",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.10044",
+      "title": "Feeling Heard by AI: Words, Votes, and Perceived Influence in AI-Mediated Group Deliberation",
+      "url": "https://arxiv.org/abs/2612.10044",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Overton Pluralism — Similar View: Covering the Full Spectrum"
+      ]
+    },
+    {
+      "id": "2612.10211",
+      "title": "Finite-Sample Feature Recovery and Gradient-Aligned Activation Steering of Personas",
+      "url": "https://arxiv.org/abs/2612.10211",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Steerable Pluralism — Steerable Alignment & Persona Steering"
+      ]
+    },
+    {
+      "id": "2612.24593",
+      "title": "Guiding Social Norm Formation among LLM Agents through Agent-Based Modeling",
+      "url": "https://arxiv.org/abs/2612.24593",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "Royal Society 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.26457",
+      "title": "Hierarchical Semantic Distribution Adaptation for Cross-National Survey Response Prediction",
+      "url": "https://arxiv.org/abs/2612.26457",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2612.05848",
+      "title": "Large Language Models for Computational Social Science",
+      "url": "https://arxiv.org/abs/2612.05848",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Social Simulation"
+      ]
+    },
+    {
+      "id": "2612.29217",
+      "title": "Large language models tailor political information to users' stated and inferred beliefs",
+      "url": "https://arxiv.org/abs/2612.29217",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
+      "id": "2612.10342",
+      "title": "LLM personas reverse where human political disagreement is greatest",
+      "url": "https://arxiv.org/abs/2612.10342",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.20122",
+      "title": "LokoKotha: Model, Not Culture, Shapes LLM-Generated Folk Narratives for Twelve Bangladeshi Communities",
+      "url": "https://arxiv.org/abs/2612.20122",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2612.19509",
+      "title": "Mind and Moral Status Attribution in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.19509",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Understanding and Reasoning"
+      ]
+    },
+    {
+      "id": "2612.08465",
+      "title": "Moved by Reasons: An Adaptive Method to Measure Normative Competence",
+      "url": "https://arxiv.org/abs/2612.08465",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Understanding and Reasoning"
+      ]
+    },
+    {
+      "id": "2612.01442",
+      "title": "ODySE: Evidence-Selected Minority-Aware Ranking for Pluralistic Preferences",
+      "url": "https://arxiv.org/abs/2612.01442",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Overton Pluralism — Overton: Named & Direct"
+      ]
+    },
+    {
+      "id": "2612.20197",
+      "title": "On Measuring Alignment and Pluralism in Large Language Models",
+      "url": "https://arxiv.org/abs/2612.20197",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "IEEE BigData Workshop 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Overton Pluralism — Overton: Named & Direct"
+      ]
+    },
+    {
+      "id": "2612.16281",
+      "title": "Personalizing Synthetic Respondents through External Matching: Evidence from Cross-Topic Response Generation",
+      "url": "https://arxiv.org/abs/2612.16281",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.13424",
+      "title": "Synthetic Identities as Demographic Priors: Anchoring Digital Twins to Estimate Subgroup Opinion",
+      "url": "https://arxiv.org/abs/2612.13424",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2612.04420",
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2612.31018",
+      "title": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+      "url": "https://arxiv.org/abs/2612.31018",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2612.03227",
+      "title": "VALIGN: A Corpus-to-Behavior Framework for Predicting Multilingual LLM Value Responses",
+      "url": "https://arxiv.org/abs/2612.03227",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "AAAI 2027",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
+      "id": "2612.26341",
+      "title": "Values Are Not Single Labels: Distributional Value Profiling Across Groups and Contexts",
+      "url": "https://arxiv.org/abs/2612.26341",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "NeurIPS 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Representation & Extraction",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Value Profiling",
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2612.04885",
+      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+      "url": "https://arxiv.org/abs/2612.04885",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.16472",
+      "title": "Whose Values Should AI Embed? A Democratic Model for AI Political Decision-Making",
+      "url": "https://arxiv.org/abs/2612.16472",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2612.00670",
+      "title": "Workers shift their views and pay more when AI chatbots pander to their values",
+      "url": "https://arxiv.org/abs/2612.00670",
+      "year": "2026.12",
+      "pubKey": 202612,
+      "venue": "Scientific Reports 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value–Action Alignment, Behavior, and Interpretability"
+      ]
+    },
+    {
+      "id": "2611.24830",
+      "title": "A Foundation Model to Measure and Predict Human Behaviour",
+      "url": "https://arxiv.org/abs/2611.24830",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment",
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
     {
       "id": "2611.09326",
       "title": "ABHBench: Evaluating Moral Decision-Making of Foundation Models from an Agentic Perspective",
@@ -64,7 +771,7 @@
     },
     {
       "id": "2611.22580",
-      "title": "AfriNORM: An Evaluation Benchmark for Normative Reasoning of LLMs Across African Cultures",
+      "title": "AfriNORM: Benchmarking Normative Reasoning and Cultural Biases in Large Language Models across Hausa, Yorùbá and Igbo Cultures",
       "url": "https://arxiv.org/abs/2611.22580",
       "year": "2026.11",
       "pubKey": 202611,
@@ -80,6 +787,46 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2611.38245",
+      "title": "Agreement Is Not Fidelity: Auditing VLM Personas as a Synthetic Visual Audience",
+      "url": "https://arxiv.org/abs/2611.38245",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2611.33736",
+      "title": "AI Persona Dialogue Pipeline; From Survey Report to Conversational Personas, Evaluated by LLMs and Experts",
+      "url": "https://arxiv.org/abs/2611.33736",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
       ]
     },
     {
@@ -114,6 +861,26 @@
       "code": "",
       "project": "",
       "summary": "Keeps an instruction-tuned model frozen and trains a soft prefix plus low-rank adapters that inject a continuous five-dimensional Big Five latent estimated from human data, reading Likert responses straight from next-token digit logits; sampling latents from the empirical covariance of human factor scores yields a silicon population with fair factor congruence to the human five-factor structure.",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2611.39265",
+      "title": "Beyond Structural Realism: Demographic Homophily Calibration in LLM-Generated Social Networks",
+      "url": "https://arxiv.org/abs/2611.39265",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
       "tags": [],
       "categories": [
         "Pluralistic Alignment"
@@ -160,6 +927,26 @@
       ],
       "subcategories": [
         "Multicultural Alignment — Evaluation & Benchmarks"
+      ]
+    },
+    {
+      "id": "2611.35818",
+      "title": "CulSTAR: Mitigating Cultural Drift through Dynamic Cultural Memory and Stage-Aware Reinforcement",
+      "url": "https://arxiv.org/abs/2611.35818",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Methods: Training, Steering & Adaptation"
       ]
     },
     {
@@ -303,6 +1090,66 @@
       ]
     },
     {
+      "id": "2611.41836",
+      "title": "In Search of Machine Normativity: Towards an Approach to Study Social Norms in Large Language Models",
+      "url": "https://arxiv.org/abs/2611.41836",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Pluralistic Alignment & Social Choice"
+      ]
+    },
+    {
+      "id": "2611.29805",
+      "title": "Latent-Predisposition Personas for Heterogeneous and Reliable LLM Survey Simulation",
+      "url": "https://arxiv.org/abs/2611.29805",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2612.00398",
+      "title": "Learning Latent Moral Endorsement",
+      "url": "https://arxiv.org/abs/2612.00398",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
       "id": "2611.27133",
       "title": "MAPES: Multi-Value Alignment Pipeline via Expert Specialization",
       "url": "https://arxiv.org/abs/2611.27133",
@@ -383,6 +1230,26 @@
       ]
     },
     {
+      "id": "2611.39422",
+      "title": "Norms, Values, and other Ethical Constructs: Towards a Unifying Architecture for Technical Governance",
+      "url": "https://arxiv.org/abs/2611.39422",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Alignment & Steering"
+      ],
+      "subcategories": [
+        "Foundations and Pluralistic Alignment"
+      ]
+    },
+    {
       "id": "2611.32939",
       "title": "One Style Fits All? Cultural Values Embedded in Conversational AI via a People-Pleasing Lens",
       "url": "https://arxiv.org/abs/2611.32939",
@@ -422,6 +1289,66 @@
       ],
       "subcategories": [
         "Other Related Works"
+      ]
+    },
+    {
+      "id": "2611.39340",
+      "title": "PoliticalSim: Multi-Layer Political Dynamics Simulation by LLM Agents",
+      "url": "https://arxiv.org/abs/2611.39340",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2611.38418",
+      "title": "Prompt changes that raise individual-level agreement in language model survey simulations can worsen distributional fit",
+      "url": "https://arxiv.org/abs/2611.38418",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
+      ]
+    },
+    {
+      "id": "2611.37216",
+      "title": "Redundancy Is Not Independence: Measuring and Delaying Opinion Homogenization in Multi-Agent LLM Systems",
+      "url": "https://arxiv.org/abs/2611.37216",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
       ]
     },
     {
@@ -465,6 +1392,26 @@
       ]
     },
     {
+      "id": "2611.30674",
+      "title": "The user who is not there: genealogy and critique of simulated users built with generative AI in UX testing",
+      "url": "https://arxiv.org/abs/2611.30674",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Surveys & Resources"
+      ],
+      "subcategories": [
+        "Social Simulation"
+      ]
+    },
+    {
       "id": "2611.05857",
       "title": "Thick Alignment: A Social Framework for Values and AI Systems",
       "url": "https://arxiv.org/abs/2611.05857",
@@ -502,6 +1449,26 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ]
+    },
+    {
+      "id": "2611.36194",
+      "title": "Tracing Whose Voices Survive AI Summarization: An Evidence-Linked Audit Interface for Civic Synthesis",
+      "url": "https://arxiv.org/abs/2611.36194",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Overton Pluralism — Similar View: Covering the Full Spectrum"
       ]
     },
     {
@@ -562,6 +1529,46 @@
       ],
       "subcategories": [
         "Inference-time and Representation-level Steering"
+      ]
+    },
+    {
+      "id": "2611.34098",
+      "title": "Whose Side Are You On? A Framework and Benchmark for Assessing LLM Political Stances through Politicians Social Media Posts",
+      "url": "https://arxiv.org/abs/2611.34098",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Value Orientation and Psychometric Measurement"
+      ]
+    },
+    {
+      "id": "2611.38711",
+      "title": "WISDOM: A Cross-Regional Multilingual Benchmark for Proverbs and Figurative Language",
+      "url": "https://arxiv.org/abs/2611.38711",
+      "year": "2026.11",
+      "pubKey": 202611,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Multicultural Alignment — Evaluation & Benchmarks"
       ]
     },
     {
@@ -3696,7 +4703,7 @@
       "url": "https://arxiv.org/abs/2606.03110",
       "year": "2026.06",
       "pubKey": 202606,
-      "venue": "arXiv",
+      "venue": "AAAI 2027",
       "authors": "",
       "org": "",
       "code": "",
@@ -3776,7 +4783,7 @@
       "url": "https://arxiv.org/abs/2606.13254",
       "year": "2026.06",
       "pubKey": 202606,
-      "venue": "arXiv",
+      "venue": "ICML Pluralistic Alignment Workshop 2026",
       "authors": "",
       "org": "",
       "code": "",
@@ -3895,26 +4902,6 @@
       ]
     },
     {
-      "id": "2606.12731",
-      "title": "Normative Robustness as a Frontier for Non-Verifiable Reasoning in LLMs",
-      "url": "https://arxiv.org/abs/2606.12731",
-      "year": "2026.06",
-      "pubKey": 202606,
-      "venue": "arXiv",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [],
-      "categories": [
-        "Measurement & Evaluation"
-      ],
-      "subcategories": [
-        "Robustness, Stability, and Consistency"
-      ]
-    },
-    {
       "id": "2606.12922",
       "title": "Polar: A Benchmark for Evaluating Political Bias in LLMs",
       "url": "https://arxiv.org/abs/2606.12922",
@@ -3955,6 +4942,26 @@
       ],
       "subcategories": [
         "Foundations and Pluralistic Alignment"
+      ]
+    },
+    {
+      "id": "2606.12731",
+      "title": "Reasoning or Rationalization? Moral Robustness as a Frontier for Non-Verifiable Reasoning in LLMs",
+      "url": "https://arxiv.org/abs/2606.12731",
+      "year": "2026.06",
+      "pubKey": 202606,
+      "venue": "NeurIPS 2026",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation"
+      ],
+      "subcategories": [
+        "Robustness, Stability, and Consistency"
       ]
     },
     {
@@ -4125,7 +5132,7 @@
       "url": "https://arxiv.org/abs/2605.26365",
       "year": "2026.05",
       "pubKey": 202605,
-      "venue": "arXiv",
+      "venue": "ACL SRW 2026",
       "authors": "",
       "org": "",
       "code": "",
@@ -4265,7 +5272,7 @@
       "url": "https://arxiv.org/abs/2605.22660",
       "year": "2026.05",
       "pubKey": 202605,
-      "venue": "arXiv",
+      "venue": "GoodIT 2026",
       "authors": "",
       "org": "",
       "code": "",
@@ -4369,7 +5376,7 @@
       "url": "https://arxiv.org/abs/2605.18890",
       "year": "2026.05",
       "pubKey": 202605,
-      "venue": "arXiv",
+      "venue": "NeurIPS Workshop 2026",
       "authors": "",
       "org": "",
       "code": "",
@@ -4467,7 +5474,7 @@
     },
     {
       "id": "2604.21430",
-      "title": "Brief chatbot interactions produce lasting changes in human moral values",
+      "title": "Brief Chatbot Interactions Produce Lasting but Asymmetric Changes in Human Moral Judgments",
       "url": "https://arxiv.org/abs/2604.21430",
       "year": "2026.04",
       "pubKey": 202604,
@@ -4544,6 +5551,28 @@
         "Pluralistic Alignment"
       ],
       "subcategories": [
+        "Social Simulation — Opinion & Population Simulation"
+      ]
+    },
+    {
+      "id": "2604.05339",
+      "title": "Human Values Matter: Investigating How Misalignment Shapes Collective Behaviors in LLM Agent Communities",
+      "url": "https://arxiv.org/abs/2604.05339",
+      "year": "2026.04",
+      "pubKey": 202604,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Measurement & Evaluation",
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Value–Action Alignment, Behavior, and Interpretability",
         "Social Simulation — Opinion & Population Simulation"
       ]
     },
@@ -4747,6 +5776,26 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ]
+    },
+    {
+      "id": "2603.13305",
+      "title": "Evidence-based Distributional Alignment for Large Language Models",
+      "url": "https://arxiv.org/abs/2603.13305",
+      "year": "2026.03",
+      "pubKey": 202603,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Distributional Pluralism — Distributional Alignment"
       ]
     },
     {
@@ -5502,28 +6551,6 @@
       ]
     },
     {
-      "id": "2601.14172",
-      "title": "Human Values in a Single Sentence: Moral Presence, Hierarchies, and Transformer Ensembles on the Schwartz Continuum",
-      "url": "https://arxiv.org/abs/2601.14172",
-      "year": "2026.01",
-      "pubKey": 202601,
-      "venue": "arXiv",
-      "authors": "",
-      "org": "",
-      "code": "",
-      "project": "",
-      "summary": "",
-      "tags": [
-        "Schwartz"
-      ],
-      "categories": [
-        "Representation & Extraction"
-      ],
-      "subcategories": [
-        "Value Identification and Classification"
-      ]
-    },
-    {
       "id": "2601.07972",
       "title": "Knowing But Not Doing: Convergent Morality and Divergent Action in LLMs",
       "url": "https://arxiv.org/abs/2601.07972",
@@ -5546,6 +6573,28 @@
       "subcategories": [
         "Value Annotation Datasets",
         "Value–Action Alignment, Behavior, and Interpretability"
+      ]
+    },
+    {
+      "id": "2601.14172",
+      "title": "Measuring Human Values in Text With Classifiers: Decision Rules, Bias, and Group Comparisons",
+      "url": "https://arxiv.org/abs/2601.14172",
+      "year": "2026.01",
+      "pubKey": 202601,
+      "venue": "arXiv",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "Schwartz"
+      ],
+      "categories": [
+        "Representation & Extraction"
+      ],
+      "subcategories": [
+        "Value Identification and Classification"
       ]
     },
     {
@@ -5689,6 +6738,52 @@
       ],
       "subcategories": [
         "Value Annotation Datasets"
+      ]
+    },
+    {
+      "id": "2612.10875",
+      "title": "Approximating the Core: Algorithms, Hardness, and Applications to Pluralistic Alignment",
+      "url": "https://arxiv.org/abs/2612.10875",
+      "year": "2026",
+      "pubKey": 202600,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "2026",
+        "Pyne"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
+      ]
+    },
+    {
+      "id": "2612.08367",
+      "title": "GenerativeCC: Chamberlin-Courant Elections with Generative Social Choice",
+      "url": "https://arxiv.org/abs/2612.08367",
+      "year": "2026",
+      "pubKey": 202600,
+      "venue": "",
+      "authors": "",
+      "org": "",
+      "code": "",
+      "project": "",
+      "summary": "",
+      "tags": [
+        "2026",
+        "Sandoval"
+      ],
+      "categories": [
+        "Pluralistic Alignment"
+      ],
+      "subcategories": [
+        "Theoretical Foundations — Social Choice"
       ]
     },
     {

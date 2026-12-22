@@ -16,6 +16,10 @@ const ROOT = path.join(__dirname, "..");
 const README = path.join(ROOT, "README.md");
 const OUT = path.join(ROOT, "docs", "data.json");
 const ENRICH = path.join(ROOT, "docs", "enrichment.json");
+// Static, crawlable mirror of the board. The board itself renders client-side from
+// data.json, so search engines index almost none of it; this page is the indexable copy.
+const OUT_HTML = path.join(ROOT, "docs", "papers.html");
+const SITE = "https://aidaslab.github.io/Awesome-LLM-Values-and-Pluralistic-Alignment/";
 
 // Top-level categories shown as tabs, in display order.
 const CATEGORY_ORDER = [
@@ -255,6 +259,90 @@ function main() {
   const withYear = papers.filter((p) => p.year).length;
   const withVenue = papers.filter((p) => p.venue).length;
   console.log("with year: " + withYear + ", with venue: " + withVenue);
+
+  writeStaticPage(papers, counts);
+}
+
+function esc(s) {
+  return String(s == null ? "" : s)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+/* Plain HTML listing every paper, grouped by category. No JavaScript, so crawlers
+ * (and anyone with JS off) get the full content that the board only renders at runtime. */
+function writeStaticPage(papers, counts) {
+  const title = "All Papers — Awesome LLM Values & Pluralistic Alignment";
+  const desc =
+    "Complete list of " +
+    papers.length +
+    " papers on human values in large language models (LLMs), value alignment and " +
+    "pluralistic alignment: value theory, benchmarks, measurement, alignment and steering, " +
+    "multicultural alignment, Overton and distributional pluralism, and LLM social simulation.";
+
+  const h = [];
+  h.push("<!doctype html>");
+  h.push('<html lang="en">');
+  h.push("<head>");
+  h.push('<meta charset="UTF-8" />');
+  h.push('<meta name="viewport" content="width=device-width, initial-scale=1.0" />');
+  h.push("<title>" + esc(title) + "</title>");
+  h.push('<meta name="description" content="' + esc(desc) + '" />');
+  h.push('<link rel="canonical" href="' + SITE + 'papers.html" />');
+  h.push('<meta property="og:type" content="website" />');
+  h.push('<meta property="og:title" content="' + esc(title) + '" />');
+  h.push('<meta property="og:description" content="' + esc(desc) + '" />');
+  h.push('<meta property="og:url" content="' + SITE + 'papers.html" />');
+  h.push('<link rel="stylesheet" href="./app.css" />');
+  h.push("</head>");
+  h.push("<body>");
+  h.push('<main class="static-list">');
+  h.push("<h1>" + esc(title) + "</h1>");
+  h.push("<p>" + esc(desc) + "</p>");
+  h.push(
+    '<p>This is a static, text-only mirror for search engines and offline reading. ' +
+      'For search, filters and sorting use the <a href="./">interactive paper board</a>, ' +
+      'or browse the source list on ' +
+      '<a href="https://github.com/AIDASLab/Awesome-LLM-Values-and-Pluralistic-Alignment">GitHub</a>.</p>'
+  );
+
+  h.push("<nav><ul>");
+  for (const c of CATEGORY_ORDER) {
+    if (!counts[c]) continue;
+    h.push(
+      '<li><a href="#' + slug(c) + '">' + esc(c) + "</a> (" + counts[c] + ")</li>"
+    );
+  }
+  h.push("</ul></nav>");
+
+  for (const c of CATEGORY_ORDER) {
+    const inCat = papers.filter((p) => p.categories.indexOf(c) !== -1);
+    if (!inCat.length) continue;
+    h.push('<section id="' + slug(c) + '">');
+    h.push("<h2>" + esc(c) + " <small>(" + inCat.length + ")</small></h2>");
+    h.push("<ul>");
+    for (const p of inCat) {
+      const meta = [p.year, p.venue].filter(Boolean).join(" &middot; ");
+      let li = '<li><a href="' + esc(p.url) + '">' + esc(p.title) + "</a>";
+      if (meta) li += " <span>" + meta + "</span>";
+      if (p.subcategories && p.subcategories.length)
+        li += " <em>" + esc(p.subcategories.join("; ")) + "</em>";
+      if (p.authors) li += "<br /><span>" + esc(p.authors) + "</span>";
+      if (p.summary) li += "<p>" + esc(p.summary) + "</p>";
+      h.push(li + "</li>");
+    }
+    h.push("</ul>");
+    h.push("</section>");
+  }
+
+  h.push("</main>");
+  h.push("</body>");
+  h.push("</html>");
+
+  fs.writeFileSync(OUT_HTML, h.join("\n"));
+  console.log("Wrote static mirror to docs/papers.html");
 }
 
 main();
